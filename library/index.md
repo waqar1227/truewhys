@@ -227,3 +227,16 @@ All original (TrueWhys). One episode = `episodes/<ep>/make.py` (`sheet` | `big <
   sets `lecture_1927`, `hall` (corridor by era/night), `niche`, `expo`, `bench_close`, `storm_room`, `stage`, `dublin_lab`, `world_map`; cast parnell, john/john_old,
   stu1/stu2, ivy, fair1/fair2; expressions `sad`, `sleepy`. `from flat_pitch import *` (TW_FLAT_SIZE first).
 
+
+## Added 29 Nov 2026 (A-036 knuckle test, Style T)
+- **`lib/sets36.py` (3D toon sets, Kaggle plates via episodes/A-036-knuckle-test/plates.py):** `kitchen` (1950s, rose stripe wallpaper, cream cupboards, rounded fridge,
+  cobalt checker floor; FG table layer for standing 2D cast), `office` day|dusk (cobalt doctor's office, wall calendar, bookshelf, diplomas; FG desk + lamp),
+  `xray` (dark reading room with a glowing two-panel lightbox), `mri` (white ring scanner + patient table, glowing bore ring), `joint` closed|bubble (giant finger-joint
+  cutaway: bone ends, cartilage caps, fluid lens, rose capsule ring, gas bubble), `hall` (tiered lecture hall facing a big blank screen). Helpers `_checker`, `_stripes`, `_glass`.
+  Camera marks in the module docstring (9:16). TrueWhys original.
+- **lib/cast2.py:** `hal_young` (butter knit vest over a white shirt, `vest=` option), `hal_old` (same + white coat, grey hair, glasses, moustache), `mum` (rose dress + apron);
+  arm poses `clasp`, `push` (laced hands / knuckle crack), `wag` (raised index finger).
+- **episodes/A-036-knuckle-test/make.py** reusable by copy: `hand()` big drawn back-of-hand insert (side, finger bend, glow, X-ray mode, cuff/knit sleeve), `pops()` crack burst,
+  `check()` ✓/✗ badge, `cpush()` push camera clamped to the plate (no empty band at the frame edge).
+- **`tools/trim_pauses.py`:** shortens over-long pauses inside voiced lines (no new TTS request), keeps "..." beats a little longer; run before tools/tempo_lines.py.
+- SFX (Freesound CC0, library/sfx/real/foley): `knuckle_crack`, `finger_crack`.

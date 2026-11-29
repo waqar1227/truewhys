@@ -1,0 +1,325 @@
+{
+ "fps": 30,
+ "resolution": [
+  1080,
+  1920
+ ],
+ "style": "F",
+ "episode": "A-036",
+ "duration": 35.266666666666666,
+ "shots": [
+  {
+   "id": "A-036_00",
+   "kind": "3d",
+   "start": 0.0,
+   "dur": 2.7666666666666666,
+   "line": "H1",
+   "line_start": 0.07,
+   "sfx": [
+    [
+     0.0,
+     "knuckle_crack",
+     0.9
+    ],
+    [
+     0.1785542168674699,
+     "finger_crack",
+     0.6
+    ]
+   ],
+   "music": "curious/onion_capers",
+   "amb": null
+  },
+  {
+   "id": "A-036_01",
+   "kind": "3d",
+   "start": 2.7666666666666666,
+   "dur": 2.2333333333333334,
+   "line": "L01",
+   "line_start": 2.775,
+   "sfx": [
+    [
+     0.04477611940298508,
+     "tap_table",
+     0.25
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-036_02",
+   "kind": "3d",
+   "start": 5.0,
+   "dur": 1.5666666666666664,
+   "line": "L01",
+   "line_start": 2.775,
+   "sfx": [
+    [
+     0.7174468085106382,
+     "cloth_rustle",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": "amb_office"
+  },
+  {
+   "id": "A-036_03",
+   "kind": "3d",
+   "start": 6.566666666666666,
+   "dur": 2.9000000000000004,
+   "line": "L02",
+   "line_start": 6.577,
+   "sfx": [
+    [
+     0.2528735632183908,
+     "knuckle_crack",
+     0.7
+    ],
+    [
+     0.6332183908045979,
+     "finger_crack",
+     0.5
+    ]
+   ],
+   "music": null,
+   "amb": "amb_office"
+  },
+  {
+   "id": "A-036_04",
+   "kind": "3d",
+   "start": 9.466666666666667,
+   "dur": 1.5666666666666664,
+   "line": "L03",
+   "line_start": 9.483,
+   "sfx": [
+    [
+     0.668510638297873,
+     "tap_table",
+     0.35
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-036_05",
+   "kind": "3d",
+   "start": 11.033333333333333,
+   "dur": 1.9666666666666668,
+   "line": "L04",
+   "line_start": 11.034,
+   "sfx": [
+    [
+     0.1271186440677966,
+     "page_flip",
+     0.4
+    ],
+    [
+     0.4576271186440678,
+     "page_flip",
+     0.3
+    ],
+    [
+     0.3918644067796621,
+     "clock_tick",
+     0.35
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-036_06",
+   "kind": "3d",
+   "start": 13.0,
+   "dur": 2.7333333333333325,
+   "line": "L05",
+   "line_start": 13.008,
+   "sfx": [
+    [
+     0.043902439024390255,
+     "finger_crack",
+     0.55
+    ],
+    [
+     0.7291463414634156,
+     "knuckle_crack",
+     0.6
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-036_07",
+   "kind": "3d",
+   "start": 15.733333333333333,
+   "dur": 1.866666666666669,
+   "line": "L06",
+   "line_start": 15.729,
+   "sfx": [
+    [
+     0.13392857142857126,
+     "switch_light",
+     0.45
+    ],
+    [
+     0.2678571428571425,
+     "paper_rustle",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": "amb_hospital"
+  },
+  {
+   "id": "A-036_08",
+   "kind": "3d",
+   "start": 17.6,
+   "dur": 2.799999999999997,
+   "line": "L07",
+   "line_start": 17.609,
+   "sfx": [
+    [
+     0.15464285714285725,
+     "tap_glass",
+     0.35
+    ],
+    [
+     0.7185714285714294,
+     "tap_glass",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-036_09",
+   "kind": "3d",
+   "start": 20.4,
+   "dur": 2.2666666666666693,
+   "line": "L08",
+   "line_start": 20.403,
+   "sfx": [
+    [
+     0.044117647058823484,
+     "page_flip",
+     0.3
+    ],
+    [
+     0.6750000000000013,
+     "hand_clap",
+     0.25
+    ]
+   ],
+   "music": null,
+   "amb": "amb_classroom"
+  },
+  {
+   "id": "A-036_10",
+   "kind": "3d",
+   "start": 22.666666666666668,
+   "dur": 2.2666666666666657,
+   "line": "L09",
+   "line_start": 22.655,
+   "sfx": [],
+   "music": null,
+   "amb": "amb_hospital"
+  },
+  {
+   "id": "A-036_11",
+   "kind": "3d",
+   "start": 24.933333333333334,
+   "dur": 2.833333333333332,
+   "line": "L09",
+   "line_start": 22.655,
+   "sfx": [
+    [
+     0.02811764705882405,
+     "rope_stretch",
+     0.35
+    ]
+   ],
+   "music": null,
+   "amb": "amb_room_quiet"
+  },
+  {
+   "id": "A-036_12",
+   "kind": "3d",
+   "start": 27.766666666666666,
+   "dur": 1.6999999999999993,
+   "line": "L09",
+   "line_start": 22.655,
+   "sfx": [
+    [
+     0.0,
+     "pop_cork",
+     0.55
+    ],
+    [
+     0.011764705882352946,
+     "bubbles_water",
+     0.25
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-036_13",
+   "kind": "3d",
+   "start": 29.466666666666665,
+   "dur": 2.600000000000005,
+   "line": "L10",
+   "line_start": 29.472,
+   "sfx": [
+    [
+     0.2693589743589751,
+     "clock_tick",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-036_14",
+   "kind": "3d",
+   "start": 32.06666666666667,
+   "dur": 1.4666666666666615,
+   "line": "L11",
+   "line_start": 32.053,
+   "sfx": [
+    [
+     0.06818181818181843,
+     "tap_table",
+     0.25
+    ]
+   ],
+   "music": null,
+   "amb": "amb_kitchen"
+  },
+  {
+   "id": "A-036_15",
+   "kind": "3d",
+   "start": 33.53333333333333,
+   "dur": 1.7333333333333343,
+   "line": "L11",
+   "line_start": 32.053,
+   "sfx": [
+    [
+     0.6090384615384615,
+     "knuckle_crack",
+     0.8
+    ]
+   ],
+   "music": null,
+   "amb": null
+  }
+ ],
+ "music": "curious/onion_capers",
+ "amb": "amb_kitchen"
+}

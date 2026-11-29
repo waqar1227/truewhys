@@ -184,9 +184,10 @@ def office(g, c, era=0.0, hal="hal_young", expr="smug", pl="down", pr="down", ca
 
 
 def o_test(g, c):
-    office(g, c, expr="smug", pl=pose_at(c.t, [(0, "down"), (wd(c, "himself") - 0.3, "up")]), pr="hip")
+    # his LEFT hand = the screen-right arm (he faces us)
+    office(g, c, expr="smug", pl="hip", pr=pose_at(c.t, [(0, "down"), (wd(c, "himself") - 0.3, "up")]))
     if c.t > wd(c, "himself"):
-        x, y = 540 - 175, 1640 - 1080 * 0.98
+        x, y = 540 + 175, 1640 - 1080 * 0.98
         g.glow(x, y, 120, ICE, a=0.5 * ease_out(seg(c.t, wd(c, "himself"), 0.3)))
 
 
@@ -342,7 +343,7 @@ S("L05", (0, 1), h_count, [(0.12, "finger_crack", 0.55), ("cracks", "knuckle_cra
 S("L06", (0, 1), x_compare, [(0.25, "switch_light", 0.45), (0.5, "paper_rustle", 0.3)], cam=cpush(1.0, 1.05, (520, 960)), amb="amb_hospital", tr="cut")
 S("L07", (0, 1), x_verdict, [("No", "tap_glass", 0.35), ("either", "tap_glass", 0.3)], cam=cpush(1.08, 1.16, (550, 960)))
 S("L08", (0, 1), hall, [(0.1, "page_flip", 0.3), ("Same", "hand_clap", 0.25)], cam=cpush(1.1, 1.16, (540, 1010)), amb="amb_classroom", tr="cut")
-S("L09", (0, "pull"), mri, [(0.05, "switch_light", 0.3)], cam=cpush(1.0, 1.08, (480, 1000)), amb="amb_hospital", tr="cut")
+S("L09", (0, "pull"), mri, [], cam=cpush(1.0, 1.08, (480, 1000)), amb="amb_hospital", tr="cut")
 S("L09", ("pull", "bubble"), j_pull, [("pull", "rope_stretch", 0.35)], cam=cpush(1.0, 1.06), amb="amb_room_quiet", tr="cut")
 S("L09", ("bubble", 1), j_bubble, [(0.0, "pop_cork", 0.55), (0.02, "bubbles_water", 0.25)], cam=cpush(1.06, 1.14))
 S("L10", (0, 1), j_wait, [("twenty", "clock_tick", 0.4)], cam=cpush(1.0, 1.05))

@@ -581,5 +581,12 @@
   "style": "R: realistic 3D (Blender/Cycles)",
   "synthetic": true,
   "reason": "Yes by the docs/ai_disclosure.md test (unsure -> Yes): realistic CG shots (paper macro close-ups, a dusk city skyline, the Earth and Moon from space, a long corridor) could be mistaken at a glance for real camera footage of real places, even though no real footage, real person, voice clone or AI music is used (CG built in Blender, stylised MPFB character, generic TTS narrator, real-instrument CC BY music). 27 Nov 2026."
+ },
+ "ka5Lt5BxeYE": {
+  "episode": "A-036",
+  "title": "This Doctor Cracked One Hand 36,500 Times to Test a Myth 🖐️",
+  "style": "T: 3D toon sets (Blender/Cycles on Kaggle) + 2D cast v2.2",
+  "synthetic": false,
+  "reason": "No by the docs/ai_disclosure.md test: clearly animated 3D toon sets with 2D cartoon characters; no photoreal people, places or events; the real doctor from the study is not drawn or named on screen (an original cartoon stand-in); no real footage, no voice clone (generic Gemini TTS narrator), real-instrument CC BY music. 29 Nov 2026."
  }
 }
