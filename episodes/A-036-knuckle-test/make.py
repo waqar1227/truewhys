@@ -127,7 +127,7 @@ def check(g, x, y, k, good=True, r=70):
 
 
 # ------------------------------------------------------------------ shots
-V = Video(EP, title=("ARTHRITIS?",), keys=set(), music="curious/onion_capers", amb="amb_kitchen", title_out=1.45, badge=0.7, captions=False)
+V = Video(EP, title=("ARTHRITIS?",), keys=set(), gap=0.12, music="curious/onion_capers", amb="amb_kitchen", title_out=1.45, badge=0.7, captions=False)
 V.title_y = 0.155
 
 HAL = (680, 1560, 960)        # kitchen: x, feet y, height
@@ -272,6 +272,9 @@ def hall(g, c):
 
 def mri(g, c):
     plate(g, "mri")
+    # scanner running: the bore ring pulses ice blue
+    k = 0.5 + 0.5 * math.sin(c.t * 7.0)
+    g.glow(668, 880, 230, ICE, a=0.25 + 0.3 * k)
     label(g, "2015 · MRI", W / 2, 420, 100, k=pop(c.t, wd(c, "MRI") - 0.1), col=BUTTER)
 
 
