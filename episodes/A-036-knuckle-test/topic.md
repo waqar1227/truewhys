@@ -1,7 +1,7 @@
 # A-036 — This Doctor Cracked One Hand 36,500 Times to Test a Myth 🖐️
 
 - **Type:** A (standalone Short), **Style T** (3D toon sets rendered on Kaggle GPU + cast v2.2 composited), 1080×1920, target ~30 s.
-  Slot: **Sun 6 Dec 2026 16:00 UTC** if QA-passed by 6 Dec 15:00 (owner 29 Nov: A-036 takes A-016's slot, A-016 → Sun 10 Jan 18:00);
+  Slot: **Sun 6 Dec 2026 18:00 UTC** if QA-passed and uploaded by 6 Dec 15:00 (owner 29 Nov: upload A-036 first, then move A-016 pwVCqe756X8 from Sun 6 Dec 16:00 to Sun 10 Jan 18:00);
   otherwise the planned **Sun 10 Jan 2027 18:00 UTC**.
 - **Studio pattern 3** (research/studio_patterns_2026-11-25.md): person spotlight + one vivid number ("36,500 cracks", "50 years"), told as a
   **myth-vs-fact self-test** (the warning → the one-hand experiment → the verdict → the science). Not a "Why …?" explainer.
