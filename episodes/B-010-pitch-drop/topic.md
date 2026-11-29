@@ -25,9 +25,9 @@
 - **Cut Short (re-composed vertical, own hook):** C1 "He Waited 3 Nights for One Drop. Then He Took a Shower." (the near misses) → Thu 14 Jan 2027 18:00 UTC.
 - **Evidence-based change vs L8/L9:** L8 countdown + L9 journey list both risk "list fatigue"; L10 tests ONE continuous story with a human emotional arc
   (hope → near miss → loss → payoff) and a visible counter, plus a timely 100th-anniversary angle; ONE thumbnail with a human face + the drop.
-- **Production design (owner rule 27 Nov):** style **F** (flat 2D, new "Slow Light" look: tar/jacaranda/sage/glass/bougainvillea; look.md) — L9 is T and A-035
-  (the upload right before) is R, so F keeps the 3-in-a-row rule and a visibly different look. Characters: all new stand-ins (Parnell, John young/mid/old,
-  1927 students, Expo visitors, Ivy). Voice: **Gemini Achird** (warm, friendly storyteller; Charon was L9, Puck A-035), per-line moods, scene takes
+- **Production design (owner rule 27 Nov):** style **F** (flat 2D, new "Slow Light" look: tar/jacaranda/sage/glass/bougainvillea; look.md) — uploads before it: L8-C1 F, L9-C1 T, A-010 F
+  (Fri 8 Jan after the 29 Nov swap) → F-T-F-F, never 3 in a row; L10 differs from A-010 in 7 of 8 variety points. Characters: all new stand-ins (Parnell, John young/mid/old,
+  1927 students, Expo visitors, Ivy). Voice: **Gemini Achird** (warm, friendly storyteller; Charon was L9), per-line moods, scene takes
   ("split": "scenes", 2 per chapter = 10 requests). Music by chapter, real instruments (MacLeod CC BY): mysterious (hook/today), curious (1927, explainer),
   warm (decades), tense (vigil, storm), upbeat brass fair (Expo), light (prize, Dublin), warm strings (death, ending). Ambience per place: night corridor,
   classroom, quiet room, crowd (Expo), rain on window (2000, Dublin), thunder. Real SFX: glass tap, hammer/stone, boil, page flips, saw, glass set down,

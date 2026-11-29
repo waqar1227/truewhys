@@ -1,9 +1,10 @@
 # B-010 (L10) look — "Slow Light" (owner rule 27 Nov: unique look per episode)
 
-- **Style:** F — code-drawn flat 2D (lib/flat_pitch.py + cast v2.2), CPU final. Chosen because the 3 uploads before L10 are L8-C1 (F, Tue 5 Jan),
-  L9-C1 (T, Thu 7 Jan) and A-035 (R, Fri 8 Jan): no style 3 in a row, and L10 differs from A-035 (R) and L9 (T). A-036 after it (Sun 10 Jan) is Style T.
+- **Style:** F — code-drawn flat 2D (lib/flat_pitch.py + cast v2.2), CPU final. The 3 uploads before L10 (calendar after the 29 Nov swap) are L8-C1 (F, Tue 5 Jan),
+  L9-C1 (T, Thu 7 Jan) and A-010 wrinkly fingers (F, Fri 8 Jan): F-T-F-F = never 3 of one style in a row; Sun 10 Jan after it is A-036 (T) or A-016 (R).
+  L10 differs from A-010 in lead, set, camera, music, structure, title shape and thumbnail (7 of 8).
 - **Palette (5):** tar black `#17110D` · jacaranda violet `#8467C4` · eucalyptus sage `#9DB8A0` · bell-jar glass cyan `#BFE3EA` · bougainvillea magenta `#C2306B`.
-  None is a main colour of the last 5 uploads (L9 indigo/amber/bone/petrol/red, A-034 brass/sepia, L8-C1 workshop orange/teal, L9-C1 = L9, A-035 forest/rust/plum/lime/paper).
+  None is a main colour of the last 5 uploads (L9 indigo/amber/bone/petrol/red, A-034 brass/sepia, L8-C1 workshop orange/teal, L9-C1 = L9, A-010 bathroom teal/cream + coral brand).
   Neutral walls are tints of the sage; the glass dome is the only bright cool object in every room, so the eye always finds the drop.
 - **Sets:** ONE place seen across 100 years — the physics corridor/cabinet in Brisbane — that ages around the funnel (1927 lecture room with louvred
   windows and a jacaranda outside → 1930s–60s cupboard and wall calendar → 1979 night vigil with a desk lamp → 1988 Expo stall under bunting and sun →
