@@ -1,0 +1,50 @@
+# id | chapter | text (captions) || say (pronunciation for the voice, optional)
+# B-010 v1 (29 Nov 2026). L10 long video, Style F "Slow Light" look (lib/flat_pitch.py). Studio pattern 3: one object spotlight + one vivid number.
+# Chapters = Gemini scene requests (max 2 per chapter): 0 cold open + 1927 setup, 1 first drops + Mainstone's 1979 vigil, 2 Expo 88 + why so slow,
+# 3 the camera, the prize, the ninth drop, 4 Dublin + today + ending. Clip candidate: C1 the near misses (ch1-3), cut Short Thu 14 Jan.
+H01|0|This drop has been falling for over twelve years. And it still hasn't landed.
+H02|0|It's part of the longest-running experiment in the world. Nine drops in almost a hundred years, and nobody has ever been in the room when one fell.
+H03|0|Two scientists looked after it for more than seventy years. One of them missed a drop by just a few minutes.
+H04|0|This is the story of the world's most patient experiment.
+P01|0|In 1927, Thomas Parnell, the first physics professor at the University of Queensland, in Brisbane, wanted to show his students something strange.
+P02|0|He took a lump of pitch. The black, tar-like stuff once used to waterproof ships.
+P03|0|At room temperature, it feels completely solid. Hit it with a hammer, and it shatters into pieces.
+P04|0|But Parnell believed it wasn't really a solid. He believed it was a liquid. Just a very, very slow one.
+P05|0|So he heated the pitch, and poured it into a glass funnel with a sealed stem. Then he let it settle. For three years.
+P06|0|In 1930, he cut the end of the stem. And the pitch began to flow.
+P07|0|He covered it with a glass dome, set a beaker underneath, and waited.
+D01|1|Eight years later, in December 1938, the first drop fell.
+D02|1|Nobody saw it. One day, the drop was hanging. The next day, it was sitting in the beaker.
+D03|1|The second drop fell in 1947. A year later, Parnell died. He never saw a drop fall.
+D04|1|Then the world moved on around it. And the funnel just kept dripping. 1954. 1962.
+M01|1|In 1961, a young physicist named John Mainstone took over as the experiment's new keeper.
+M02|1|He would look after it for fifty-two years.
+M03|1|In 1979, he could tell the sixth drop was about to fall. So he watched.
+M04|1|All Friday night. All day Saturday. All Saturday night, into Sunday morning.
+M05|1|Then he went home, had a shower, and came back on Monday morning.
+M06|1|The drop had fallen.
+E01|2|By 1988, the pitch drop was famous. It went on show at Brisbane's World Expo.
+E02|2|In July, the seventh drop was ready. And in the few minutes Mainstone left the room to get a drink, it fell.
+E03|2|Nine years of waiting. Missed by a few minutes.
+E04|2|So why is it so slow? Because pitch is more than a hundred billion times thicker than water.
+E05|2|And it's sensitive to heat. In hot Brisbane summers, it flows a little faster. When it's cool, it barely moves.
+E06|2|In the 1980s, the building got air conditioning. Scientists think the cooler air slowed it down even more.
+E07|2|The wait between drops grew from about eight years, to more than twelve.
+W01|3|So for the eighth drop, they weren't taking any chances. A camera was set up to record it, day and night.
+W02|3|On the twenty-eighth of November, 2000, the drop finally fell. At that exact moment, a storm caused a blackout.
+W03|3|The camera recorded nothing.
+W04|3|Five years later, Parnell and Mainstone won an Ig Nobel Prize. A prize for science that first makes you laugh, and then makes you think.
+W05|3|By then, it already held the world record, for the longest-running laboratory experiment.
+W06|3|Meanwhile, the ninth drop slowly stretched. Year after year.
+W07|3|In August 2013, John Mainstone died, at seventy-eight. The ninth drop was still hanging.
+W08|3|Like Parnell, he never saw a drop fall.
+W09|3|In April 2014, the team was changing the beaker. The platform wobbled, and the ninth drop broke free. Not quite the moment anyone had dreamed of.
+T01|4|But on the other side of the world, someone finally got lucky.
+T02|4|At Trinity College Dublin, another pitch drop had been running since 1944.
+T03|4|In 2013, physicists there saw a drop forming, and pointed a webcam at it. On the eleventh of July, it fell. The first pitch drop ever caught on camera.
+T04|4|Back in Brisbane, the tenth drop is forming right now. Cameras stream it live, and people all over the world check in.
+T05|4|Its keeper today hopes to see it fall in the next couple of years. But he says he'd settle for a really good recording.
+T06|4|In 2027, the experiment turns one hundred years old. And it proved Parnell right. The black stuff that shatters under a hammer is a liquid.
+T07|4|Two men spent their careers waiting for a moment they never got to see. And they kept waiting anyway.
+T08|4|Would you have the patience to watch it? Tell me in the comments.
+T09|4|Because right now, in a quiet hallway in Brisbane, a drop is hanging. It could fall tomorrow. Or in five years.

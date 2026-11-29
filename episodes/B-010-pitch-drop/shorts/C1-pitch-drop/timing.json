@@ -1,0 +1,511 @@
+[
+ {
+  "id": "H1",
+  "chapter": 0,
+  "text": "He stayed up three nights to watch one drop fall. Then he went home for a shower.",
+  "dur": 4.737,
+  "words": [
+   {
+    "w": "He",
+    "s": 0.0,
+    "e": 0.12
+   },
+   {
+    "w": "stayed",
+    "s": 0.12,
+    "e": 0.34
+   },
+   {
+    "w": "up",
+    "s": 0.34,
+    "e": 0.54
+   },
+   {
+    "w": "three",
+    "s": 0.54,
+    "e": 0.82
+   },
+   {
+    "w": "nights",
+    "s": 0.82,
+    "e": 1.08
+   },
+   {
+    "w": "to",
+    "s": 1.08,
+    "e": 1.3
+   },
+   {
+    "w": "watch",
+    "s": 1.3,
+    "e": 1.54
+   },
+   {
+    "w": "one",
+    "s": 1.54,
+    "e": 1.88
+   },
+   {
+    "w": "drop",
+    "s": 1.88,
+    "e": 2.22
+   },
+   {
+    "w": "fall.",
+    "s": 2.22,
+    "e": 2.62
+   },
+   {
+    "w": "Then",
+    "s": 3.18,
+    "e": 3.28
+   },
+   {
+    "w": "he",
+    "s": 3.28,
+    "e": 3.42
+   },
+   {
+    "w": "went",
+    "s": 3.42,
+    "e": 3.56
+   },
+   {
+    "w": "home",
+    "s": 3.56,
+    "e": 3.82
+   },
+   {
+    "w": "for",
+    "s": 3.82,
+    "e": 4.06
+   },
+   {
+    "w": "a",
+    "s": 4.06,
+    "e": 4.18
+   },
+   {
+    "w": "shower.",
+    "s": 4.18,
+    "e": 4.4
+   }
+  ],
+  "heard": "He stayed up three nights to watch one drop fall. Then he went home for a shower."
+ },
+ {
+  "id": "L01",
+  "chapter": 0,
+  "text": "It's the pitch drop. A funnel of tar so slow, one drop falls about once a decade.",
+  "dur": 5.845,
+  "words": [
+   {
+    "w": "It's",
+    "s": 0.0,
+    "e": 0.2
+   },
+   {
+    "w": "the",
+    "s": 0.2,
+    "e": 0.34
+   },
+   {
+    "w": "pitch",
+    "s": 0.34,
+    "e": 0.56
+   },
+   {
+    "w": "drop.",
+    "s": 0.56,
+    "e": 0.98
+   },
+   {
+    "w": "A",
+    "s": 1.48,
+    "e": 1.62
+   },
+   {
+    "w": "funnel",
+    "s": 1.62,
+    "e": 1.86
+   },
+   {
+    "w": "of",
+    "s": 1.86,
+    "e": 2.1
+   },
+   {
+    "w": "tar",
+    "s": 2.1,
+    "e": 2.4
+   },
+   {
+    "w": "so",
+    "s": 2.4,
+    "e": 2.72
+   },
+   {
+    "w": "slow,",
+    "s": 2.72,
+    "e": 3.22
+   },
+   {
+    "w": "one",
+    "s": 3.68,
+    "e": 3.74
+   },
+   {
+    "w": "drop",
+    "s": 3.74,
+    "e": 4.08
+   },
+   {
+    "w": "falls",
+    "s": 4.08,
+    "e": 4.44
+   },
+   {
+    "w": "about",
+    "s": 4.44,
+    "e": 4.76
+   },
+   {
+    "w": "once",
+    "s": 4.76,
+    "e": 5.02
+   },
+   {
+    "w": "a",
+    "s": 5.02,
+    "e": 5.2
+   },
+   {
+    "w": "decade.",
+    "s": 5.2,
+    "e": 5.42
+   }
+  ],
+  "heard": "It's the pitch drop. A funnel of tar so slow, one drop falls about once a decade."
+ },
+ {
+  "id": "L02",
+  "chapter": 0,
+  "text": "John Mainstone looked after it for fifty-two years. In 1979, the drop fell while he was home.",
+  "dur": 7.654,
+  "words": [
+   {
+    "w": "John",
+    "s": 0.0,
+    "e": 0.34
+   },
+   {
+    "w": "Mainstone",
+    "s": 0.34,
+    "e": 0.96
+   },
+   {
+    "w": "looked",
+    "s": 0.96,
+    "e": 1.24
+   },
+   {
+    "w": "after",
+    "s": 1.24,
+    "e": 1.72
+   },
+   {
+    "w": "it",
+    "s": 1.72,
+    "e": 1.88
+   },
+   {
+    "w": "for",
+    "s": 1.88,
+    "e": 2.08
+   },
+   {
+    "w": "fifty-two",
+    "s": 2.08,
+    "e": 2.68
+   },
+   {
+    "w": "years.",
+    "s": 2.68,
+    "e": 3.12
+   },
+   {
+    "w": "In",
+    "s": 3.76,
+    "e": 3.86
+   },
+   {
+    "w": "1979,",
+    "s": 3.86,
+    "e": 4.86
+   },
+   {
+    "w": "the",
+    "s": 5.68,
+    "e": 5.84
+   },
+   {
+    "w": "drop",
+    "s": 5.84,
+    "e": 6.14
+   },
+   {
+    "w": "fell",
+    "s": 6.14,
+    "e": 6.48
+   },
+   {
+    "w": "while",
+    "s": 6.48,
+    "e": 6.74
+   },
+   {
+    "w": "he",
+    "s": 6.74,
+    "e": 6.9
+   },
+   {
+    "w": "was",
+    "s": 6.9,
+    "e": 7.02
+   },
+   {
+    "w": "home.",
+    "s": 7.02,
+    "e": 7.4
+   }
+  ],
+  "heard": "John Mainstone looked after it for fifty -two years. In 1979, the drop fell while he was home."
+ },
+ {
+  "id": "L03",
+  "chapter": 0,
+  "text": "In 1988, he stepped out for a few minutes to get a drink. It fell.",
+  "dur": 5.109,
+  "words": [
+   {
+    "w": "In",
+    "s": 0.0,
+    "e": 0.18
+   },
+   {
+    "w": "1988,",
+    "s": 0.18,
+    "e": 1.08
+   },
+   {
+    "w": "he",
+    "s": 1.66,
+    "e": 1.86
+   },
+   {
+    "w": "stepped",
+    "s": 1.86,
+    "e": 2.1
+   },
+   {
+    "w": "out",
+    "s": 2.1,
+    "e": 2.38
+   },
+   {
+    "w": "for",
+    "s": 2.38,
+    "e": 2.6
+   },
+   {
+    "w": "a",
+    "s": 2.6,
+    "e": 2.72
+   },
+   {
+    "w": "few",
+    "s": 2.72,
+    "e": 2.84
+   },
+   {
+    "w": "minutes",
+    "s": 2.84,
+    "e": 3.1
+   },
+   {
+    "w": "to",
+    "s": 3.1,
+    "e": 3.3
+   },
+   {
+    "w": "get",
+    "s": 3.3,
+    "e": 3.42
+   },
+   {
+    "w": "a",
+    "s": 3.42,
+    "e": 3.56
+   },
+   {
+    "w": "drink.",
+    "s": 3.56,
+    "e": 3.82
+   },
+   {
+    "w": "It",
+    "s": 4.4,
+    "e": 4.54
+   },
+   {
+    "w": "fell.",
+    "s": 4.54,
+    "e": 4.84
+   }
+  ],
+  "heard": "In 1988, he stepped out for a few minutes to get a drink. It fell."
+ },
+ {
+  "id": "L04",
+  "chapter": 0,
+  "text": "In 2000, a camera was watching. A storm cut the power.",
+  "dur": 4.272,
+  "words": [
+   {
+    "w": "In",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "2000,",
+    "s": 0.16,
+    "e": 0.74
+   },
+   {
+    "w": "a",
+    "s": 1.06,
+    "e": 1.14
+   },
+   {
+    "w": "camera",
+    "s": 1.14,
+    "e": 1.46
+   },
+   {
+    "w": "was",
+    "s": 1.46,
+    "e": 1.7
+   },
+   {
+    "w": "watching.",
+    "s": 1.7,
+    "e": 2.2
+   },
+   {
+    "w": "A",
+    "s": 2.72,
+    "e": 2.8
+   },
+   {
+    "w": "storm",
+    "s": 2.8,
+    "e": 3.18
+   },
+   {
+    "w": "cut",
+    "s": 3.18,
+    "e": 3.5
+   },
+   {
+    "w": "the",
+    "s": 3.5,
+    "e": 3.68
+   },
+   {
+    "w": "power.",
+    "s": 3.68,
+    "e": 4.04
+   }
+  ],
+  "heard": "In 2000, a camera was watching. A storm cut the power."
+ },
+ {
+  "id": "L05",
+  "chapter": 0,
+  "text": "He never saw one fall. And right now, the next drop is hanging. Waiting.",
+  "dur": 4.465,
+  "words": [
+   {
+    "w": "He",
+    "s": 0.0,
+    "e": 0.14
+   },
+   {
+    "w": "never",
+    "s": 0.14,
+    "e": 0.34
+   },
+   {
+    "w": "saw",
+    "s": 0.34,
+    "e": 0.64
+   },
+   {
+    "w": "one",
+    "s": 0.64,
+    "e": 0.88
+   },
+   {
+    "w": "fall.",
+    "s": 0.88,
+    "e": 1.26
+   },
+   {
+    "w": "And",
+    "s": 1.66,
+    "e": 1.74
+   },
+   {
+    "w": "right",
+    "s": 1.74,
+    "e": 1.92
+   },
+   {
+    "w": "now,",
+    "s": 1.92,
+    "e": 2.22
+   },
+   {
+    "w": "the",
+    "s": 2.32,
+    "e": 2.4
+   },
+   {
+    "w": "next",
+    "s": 2.4,
+    "e": 2.6
+   },
+   {
+    "w": "drop",
+    "s": 2.6,
+    "e": 2.9
+   },
+   {
+    "w": "is",
+    "s": 2.9,
+    "e": 3.06
+   },
+   {
+    "w": "hanging.",
+    "s": 3.06,
+    "e": 3.38
+   },
+   {
+    "w": "Waiting.",
+    "s": 3.94,
+    "e": 4.16
+   }
+  ],
+  "heard": "He never saw one fall. And right now, the next drop is hanging. Waiting."
+ }
+]

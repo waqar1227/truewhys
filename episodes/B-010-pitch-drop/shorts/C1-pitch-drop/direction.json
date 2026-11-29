@@ -1,0 +1,15 @@
+{
+ "0": "A YouTube Short: start instantly, no breath. A true story told to a friend, amused and a little heartbroken for the man.",
+ "voice": "Achird",
+ "split": "scenes",
+ "max_takes": 3,
+ "scenes": [["H1", "L01"], ["L02", "L03", "L04"], ["L05"]],
+ "lines": {
+  "H1": "hushed and gripped, then a deflated comic drop at the end",
+  "L01": "curious, quick, a little amazed",
+  "L02": "warm, then rueful",
+  "L03": "building, then a groan of disbelief",
+  "L04": "quick, then flat deadpan",
+  "L05": "soft and tender, then hushed and intimate, slow"
+ }
+}

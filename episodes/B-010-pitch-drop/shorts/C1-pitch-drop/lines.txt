@@ -1,0 +1,7 @@
+# B-010 C1 (cut Short, re-written for vertical). Frame 1: night, the drop trembling under the dome, John nodding off beside it, "3 NIGHTS. 1 DROP?". Loops to the drop.
+H1|0|He stayed up three nights to watch one drop fall. Then he went home for a shower.
+L01|0|It's the pitch drop. A funnel of tar so slow, one drop falls about once a decade.
+L02|0|John Mainstone looked after it for fifty-two years. In 1979, the drop fell while he was home.
+L03|0|In 1988, he stepped out for a few minutes to get a drink. It fell.
+L04|0|In 2000, a camera was watching. A storm cut the power.
+L05|0|He never saw one fall. And right now, the next drop is hanging. Waiting.
