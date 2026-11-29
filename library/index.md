@@ -220,4 +220,10 @@ All original (TrueWhys). One episode = `episodes/<ep>/make.py` (`sheet` | `big <
   `row_top` (recline/tray gap), `window_big` (+ breather hole, fog), `pane_cut` (3-pane cross-section), `meal_tray`, `chamber`, `taste_bars`, `tomato`,
   `juice_glass`, `mask_panel`/`mask_on`, `alt_chart`, `tuc_clock`, `landing_night`, `dark_door`, `eye_big`, `icon`/`flight_strip` (7-icon journey), `number_card`.
   `from flat_flight import *` (TW_FLAT_SIZE set before import). Music moods `travel`, `cruise` (lib/music.py); SFX `cabin_chime`, `jet_hum` (lib/sfxgen.py).
+- **Slow science `lib/flat_pitch.py` (B-010, 29 Nov 2026, TrueWhys original):** `rig` (pitch-drop funnel on a stand: hanging drop `stretch` 0..1, `beads` fallen,
+  bell-jar `dome` with `lift`/`dust`, `falling` drop, `wobble`, `broken`), `bead_counter`, `spec_tag` (specimen label on a string), `date_stamp`, `big_word`, `drop_shape`,
+  `drip_wipe`, `louvres` (+ jacaranda, night), `sun_stripes`, `wall_clock`, `calendar` (+ page flip), `desk_lamp`, `armchair` (part back/front, draped cardigan),
+  `mug`, `video_cam`, `crt`, `webcam`, `phone_live`, `aircon`, `thermo`, `trophy` (generic), `certificate`, `bunting`, `kiosk`, `pitch_lump`/`shards`/`hammer`;
+  sets `lecture_1927`, `hall` (corridor by era/night), `niche`, `expo`, `bench_close`, `storm_room`, `stage`, `dublin_lab`, `world_map`; cast parnell, john/john_old,
+  stu1/stu2, ivy, fair1/fair2; expressions `sad`, `sleepy`. `from flat_pitch import *` (TW_FLAT_SIZE first).
 

@@ -620,6 +620,14 @@ def P(lid, fn, part=(0, 1), **kw):
 
 
 Z = lambda z0, z1, f: push(z0, z1, f)
+
+
+def DW(fn):
+    """Chapter opener: the scene with a drip wipe over its first 0.55 s."""
+    def f(g, c):
+        fn(g, c); drip_wipe(g, c)
+    return f
+
 DROPF = (RX, 640)
 
 # ch0: hook + 1927
@@ -627,7 +635,7 @@ P("H01", s_hook, cam=Z(1.0, 1.12, (1000, 560)), tr="cut", music="mysterious/aqua
 P("H02", s_record, cam=Z(1.04, 1.0, (960, 560)), tr="cut")
 P("H03", s_keepers, cam=Z(1.0, 1.06, (960, 540)), tr="cut", amb="amb_room_quiet", sfx=[("minutes", "door_close", 0.3)])
 P("H04", s_title, cam=Z(1.0, 1.15, DROPF), tr="cut", amb="amb_night")
-P("P01", s_class, cam=Z(1.0, 1.05, (900, 540)), tr="cut", music="curious/thinking_music", amb="amb_classroom", sfx=[("strange", "chalk_board", 0.3)])
+P("P01", DW(s_class), cam=Z(1.0, 1.05, (900, 540)), tr="cut", music="curious/thinking_music", amb="amb_classroom", sfx=[("strange", "chalk_board", 0.3)])
 P("P02", s_lump, cam=Z(1.06, 1.0, (960, 560)), amb="amb_room_quiet", sfx=[("pitch", "wood_thud", 0.4)])
 P("P03", s_hammer, cam=Z(1.0, 1.06, (960, 560)), tr="cut", sfx=[("shatters", "stone_drop", 0.55)])
 P("P04", s_liquid, cam=Z(1.0, 1.06, (1000, 540)), amb="amb_classroom")
@@ -636,7 +644,7 @@ P("P05", s_pour, ("Then", 1), cam=Z(1.04, 1.08, (760, 480)), tr="cut", sfx=[("th
 P("P06", s_cut, cam=Z(1.0, 1.1, (960, 700)), tr="cut", sfx=[("cut", "saw_hand", 0.35)])
 P("P07", s_dome, cam=Z(1.0, 1.05, (1000, 540)), tr="cut", sfx=[("beaker", "glass_set_down", 0.45), ("dome", "glass_clink", 0.3)])
 # ch1: decades + vigil
-P("D01", s_first, cam=Z(1.0, 1.08, (1100, 560)), tr="cut", music="warm/morning", sfx=[("fell", "drip", 0.5)])
+P("D01", DW(s_first), cam=Z(1.0, 1.08, (1100, 560)), tr="cut", music="warm/morning", sfx=[("fell", "drip", 0.5)])
 P("D02", s_daynight, cam=Z(1.45, 1.35, (1180, 560)), tr="cut")
 P("D03", s_parnell, cam=Z(1.0, 1.05, (900, 540)), tr="cut", music="warm/evening")
 P("D04", s_decades, cam=Z(1.0, 1.04, (1000, 540)), tr="cut", sfx=[("1954", "page_flip", 0.35), ("1962", "page_flip", 0.35)])
@@ -647,7 +655,7 @@ P("M04", s_vigil, cam=Z(1.0, 1.06, (960, 560)), tr="cut", amb="amb_night", sfx=[
 P("M05", s_home, cam=Z(1.0, 1.04, (1100, 540)), tr="cut", amb="amb_room_quiet", sfx=[("came", "door_open", 0.4)])
 P("M06", s_fallen, cam=Z(1.35, 1.5, (1300, 640)), tr="cut", sfx=[])
 # ch2: Expo + why so slow
-P("E01", s_expo, cam=Z(1.0, 1.05, (960, 520)), tr="cut", music="upbeat/galway", amb="amb_crowd")
+P("E01", DW(s_expo), cam=Z(1.0, 1.05, (960, 520)), tr="cut", music="upbeat/galway", amb="amb_crowd")
 P("E02", s_drink, cam=Z(1.0, 1.04, (900, 540)), tr="cut", sfx=[("drink", "can_open", 0.4), ("fell", "drip", 0.5)])
 P("E03", s_missed, cam=Z(1.02, 1.08, (1000, 540)), tr="cut")
 P("E04", s_race, cam=Z(1.0, 1.05, (960, 540)), tr="cut", music="curious/industrious_ferret", amb="amb_room_quiet", sfx=[(0.5, "pour_water", 0.35)])
@@ -655,7 +663,7 @@ P("E05", s_seasons, cam=Z(1.0, 1.05, (960, 540)), tr="cut")
 P("E06", s_aircon, cam=Z(1.0, 1.06, (900, 520)), tr="cut", sfx=[("air", "fan", 0.3)])
 P("E07", s_gaps, cam=Z(1.0, 1.03, (960, 540)), tr="cut")
 # ch3: camera, prize, ninth drop
-P("W01", s_camera, cam=Z(1.0, 1.05, (960, 540)), tr="cut", music="tense/drums_of_the_deep", amb="amb_rain_window", sfx=[("record", "camera_shutter", 0.35)])
+P("W01", DW(s_camera), cam=Z(1.0, 1.05, (960, 540)), tr="cut", music="tense/drums_of_the_deep", amb="amb_rain_window", sfx=[("record", "camera_shutter", 0.35)])
 P("W02", s_storm, cam=Z(1.0, 1.06, (1050, 540)), tr="cut", amb="amb_thunder", sfx=[("blackout", "switch_light", 0.55)])
 P("W03", s_nothing, cam=Z(1.0, 1.04, (960, 540)), tr="cut", amb="amb_rain_light")
 P("W04", s_prize, cam=Z(1.0, 1.05, (960, 540)), tr="cut", music="light/island_meet_and_greet", amb="amb_crowd", sfx=[("Prize", "hand_clap", 0.45)])
@@ -665,7 +673,7 @@ P("W07", s_chair, cam=Z(1.0, 1.05, (900, 560)), tr="cut")
 P("W08", s_never, cam=Z(1.5, 1.9, DROPF), tr="cut")
 P("W09", s_wobble, cam=Z(1.0, 1.05, (1100, 540)), tr="cut", sfx=[("wobbled", "wood_creak", 0.4), ("free", "drip", 0.45)])
 # ch4: Dublin + today + ending
-P("T01", s_globe, cam=Z(1.0, 1.08, (960, 480)), tr="cut", music="light/cheery_monday", amb="amb_room_quiet", sfx=[("lucky", "whoosh_paper", 0.3)])
+P("T01", DW(s_globe), cam=Z(1.0, 1.08, (960, 480)), tr="cut", music="light/cheery_monday", amb="amb_room_quiet", sfx=[("lucky", "whoosh_paper", 0.3)])
 P("T02", s_dublin, cam=Z(1.0, 1.05, (960, 540)), tr="cut", amb="amb_rain_window")
 P("T03", s_dublin_cam, cam=Z(1.0, 1.06, (900, 600)), tr="cut", sfx=[("fell", "drip", 0.5), ("camera", "hand_clap", 0.35)])
 P("T04", s_live, cam=Z(1.0, 1.05, (960, 540)), tr="cut", amb="amb_room_quiet", sfx=[("stream", "phone_vibrate", 0.25)])
