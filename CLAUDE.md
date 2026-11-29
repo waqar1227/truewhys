@@ -125,7 +125,7 @@ Never copy their videos, titles, characters or art. Current rules only; older/re
   characters (arms, left/right turns) and the QA gate. Week shape (from research 22 Nov, audience US/UK/PH/CA/AU, docs/posting_times.md):
   **(owner 26 Nov, applies from 1 Dec 2026; calendar rescheduled 26 Nov)** long **Sat 17:00 UTC**; Shorts **Sun, Tue, Thu, Fri 18:00 UTC**; Mon + Wed free; ≥ 23 h between any two posts. **30-DAY BUFFER (owner 29 Nov 2026, replaces the 37-day rolling buffer):** keep exactly ~30 days of content scheduled ahead, no more.
   Finish videos already in production, but start NO new video while the last scheduled post is 30+ days away. When it drops below 30 days,
-  make ONE new video for the next empty slot in calendar order (Sat long / Sun-Tue-Thu-Fri Shorts, 1 long + 4 Shorts a week); the daily heartbeat
+  make ONE new video for the next empty slot in calendar order (Sat long / Sun-Tue-Thu-Fri Shorts, 1 long + 4 Shorts a week); the twice-weekly heartbeat
   checks this (days from today to the last scheduled post) and starts only what is needed (long → own fresh session). **Never change a video that is already scheduled**, with ONE
   exception (owner 22 Nov): **trend swap** — when a topic is going viral (a competitor's video exploding, a big news/game/sport moment), make our own
   original Short on it and publish it the SAME day (publishAt ≥ 1 h after upload); if a video is already scheduled that day, move that one to the
@@ -212,7 +212,7 @@ Never copy their videos, titles, characters or art. Current rules only; older/re
 - **Scheduled jobs wake a SMALL dedicated session that has the repo attached** (create_session with source_url + outcome_branch, then a scheduled task with
   persistent_session_id). Never bind them to a long chat (it re-reads its whole history on every wake). Do NOT use create_new_session_on_fire: those
   sessions start without the repo, and the server stops main-model runs there (found 18–19 Nov). Start a new episode session for each episode.
-- Production heartbeat: **once a day, 08:20 UTC** (right after the YouTube quota reset; normal model). It first does the "AFTER YOUTUBE QUOTA RESET" list,
+- Production heartbeat: **twice a week, Sunday 02:00 and Wednesday 02:00 Pakistan time (Sat + Tue 21:00 UTC)** (owner 29 Nov; no daily check; normal model). It fills any buffer gap and does everything due since the last check. It first does the "AFTER YOUTUBE QUOTA RESET" list,
   then only the NEXT list at the top of `STATUS.md`. **If nothing is due, stop within 3 tool calls** (no reports, no edits). Twice a day only while a
   Kaggle render or a QA-passed upload is waiting (then add a one-shot reminder, not a second daily run).
 - Growth review: fresh Sonnet session, 07:13 UTC, reads only its listed files.
