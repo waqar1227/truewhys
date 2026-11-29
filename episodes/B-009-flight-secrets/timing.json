@@ -3353,57 +3353,57 @@
   "id": "F01",
   "chapter": 4,
   "text": "Strange thing number five. Food on a plane tastes bland.",
-  "dur": 4.12,
+  "dur": 4.16,
   "words": [
    {
     "w": "Strange",
     "s": 0.0,
-    "e": 0.48
+    "e": 0.34
    },
    {
     "w": "thing",
-    "s": 0.48,
-    "e": 0.8
+    "s": 0.34,
+    "e": 0.62
    },
    {
     "w": "number",
-    "s": 0.8,
-    "e": 1.02
+    "s": 0.62,
+    "e": 0.9
    },
    {
     "w": "five.",
-    "s": 1.02,
-    "e": 1.4
+    "s": 0.9,
+    "e": 1.36
    },
    {
     "w": "Food",
-    "s": 2.08,
-    "e": 2.18
-   },
-   {
-    "w": "on",
-    "s": 2.18,
+    "s": 2.26,
     "e": 2.36
    },
    {
-    "w": "a",
+    "w": "on",
     "s": 2.36,
-    "e": 2.5
+    "e": 2.54
+   },
+   {
+    "w": "a",
+    "s": 2.54,
+    "e": 2.66
    },
    {
     "w": "plane",
-    "s": 2.5,
-    "e": 2.76
+    "s": 2.66,
+    "e": 2.98
    },
    {
     "w": "tastes",
-    "s": 2.76,
-    "e": 3.2
+    "s": 2.98,
+    "e": 3.4
    },
    {
     "w": "bland.",
-    "s": 3.2,
-    "e": 3.84
+    "s": 3.4,
+    "e": 4.16
    }
   ],
   "heard": "Strange thing number five. Food on a plane tastes bland.",
@@ -3413,212 +3413,212 @@
   "id": "F02",
   "chapter": 4,
   "text": "And it's not only the cooking. It's you.",
-  "dur": 2.67,
+  "dur": 3.64,
   "words": [
    {
     "w": "And",
-    "s": 0.05,
-    "e": 0.25
+    "s": 0.0,
+    "e": 0.86
    },
    {
     "w": "it's",
-    "s": 0.25,
-    "e": 0.51
+    "s": 0.86,
+    "e": 1.36
    },
    {
     "w": "not",
-    "s": 0.51,
-    "e": 0.67
+    "s": 1.36,
+    "e": 1.5
    },
    {
     "w": "only",
-    "s": 0.67,
-    "e": 0.91
+    "s": 1.5,
+    "e": 1.74
    },
    {
     "w": "the",
-    "s": 0.91,
-    "e": 1.05
+    "s": 1.74,
+    "e": 1.88
    },
    {
     "w": "cooking.",
-    "s": 1.05,
-    "e": 1.33
+    "s": 1.88,
+    "e": 2.08
    },
    {
     "w": "It's",
-    "s": 1.93,
-    "e": 2.15
+    "s": 2.7,
+    "e": 3.0
    },
    {
     "w": "you.",
-    "s": 2.15,
-    "e": 2.47
+    "s": 3.0,
+    "e": 3.42
    }
   ],
-  "heard": "And it's not only the cooking. It's you.",
-  "match": 1.0
+  "heard": "It's not only the cooking. It's you.",
+  "match": 0.933
  },
  {
   "id": "F03",
   "chapter": 4,
   "text": "In 2010, the airline Lufthansa asked scientists at Germany's Fraunhofer Institute to test it, inside a real airplane cabin, in a chamber with the same thin, dry air as a flight.",
-  "dur": 11.2,
+  "dur": 10.36,
   "words": [
    {
     "w": "In",
     "s": 0.08,
-    "e": 0.18
+    "e": 0.24
    },
    {
     "w": "2010,",
-    "s": 0.18,
-    "e": 0.68
+    "s": 0.24,
+    "e": 0.78
    },
    {
     "w": "the",
-    "s": 1.1,
-    "e": 1.14
+    "s": 1.16,
+    "e": 1.18
    },
    {
     "w": "airline",
-    "s": 1.14,
-    "e": 1.52
+    "s": 1.18,
+    "e": 1.46
    },
    {
     "w": "Lufthansa",
-    "s": 1.52,
-    "e": 2.16
+    "s": 1.46,
+    "e": 2.12
    },
    {
     "w": "asked",
-    "s": 2.16,
-    "e": 2.46
+    "s": 2.12,
+    "e": 2.42
    },
    {
     "w": "scientists",
-    "s": 2.46,
-    "e": 3.04
+    "s": 2.42,
+    "e": 2.88
    },
    {
     "w": "at",
-    "s": 3.04,
-    "e": 3.3
+    "s": 2.88,
+    "e": 3.1
    },
    {
     "w": "Germany's",
-    "s": 3.3,
-    "e": 3.9
+    "s": 3.1,
+    "e": 3.56
    },
    {
     "w": "Fraunhofer",
-    "s": 3.9,
-    "e": 4.44
+    "s": 3.56,
+    "e": 4.1
    },
    {
     "w": "Institute",
-    "s": 4.44,
-    "e": 4.92
+    "s": 4.1,
+    "e": 4.5
    },
    {
     "w": "to",
-    "s": 4.92,
-    "e": 5.16
+    "s": 4.5,
+    "e": 4.72
    },
    {
     "w": "test",
-    "s": 5.16,
-    "e": 5.38
+    "s": 4.72,
+    "e": 4.94
    },
    {
     "w": "it,",
-    "s": 5.38,
-    "e": 5.76
+    "s": 4.94,
+    "e": 5.24
    },
    {
     "w": "inside",
-    "s": 5.78,
-    "e": 6.08
+    "s": 5.5,
+    "e": 5.98
    },
    {
     "w": "a",
-    "s": 6.08,
-    "e": 6.26
+    "s": 5.98,
+    "e": 6.18
    },
    {
     "w": "real",
-    "s": 6.26,
-    "e": 6.56
+    "s": 6.18,
+    "e": 6.48
    },
    {
     "w": "airplane",
-    "s": 6.56,
-    "e": 6.96
+    "s": 6.48,
+    "e": 6.92
    },
    {
     "w": "cabin,",
-    "s": 6.96,
-    "e": 7.3
+    "s": 6.92,
+    "e": 7.2
    },
    {
     "w": "in",
-    "s": 7.78,
-    "e": 7.96
+    "s": 7.44,
+    "e": 7.6
    },
    {
     "w": "a",
-    "s": 7.96,
-    "e": 8.1
+    "s": 7.6,
+    "e": 7.74
    },
    {
     "w": "chamber",
-    "s": 8.1,
-    "e": 8.34
+    "s": 7.74,
+    "e": 7.96
    },
    {
     "w": "with",
-    "s": 8.34,
-    "e": 8.6
+    "s": 7.96,
+    "e": 8.2
    },
    {
     "w": "the",
-    "s": 8.6,
-    "e": 8.76
+    "s": 8.2,
+    "e": 8.34
    },
    {
     "w": "same",
-    "s": 8.76,
-    "e": 9.02
+    "s": 8.34,
+    "e": 8.5
    },
    {
     "w": "thin,",
-    "s": 9.02,
-    "e": 9.6
+    "s": 8.5,
+    "e": 8.94
    },
    {
     "w": "dry",
-    "s": 10.02,
-    "e": 10.1
+    "s": 9.0,
+    "e": 9.4
    },
    {
     "w": "air",
-    "s": 10.1,
-    "e": 10.4
+    "s": 9.4,
+    "e": 9.72
    },
    {
     "w": "as",
-    "s": 10.4,
-    "e": 10.6
+    "s": 9.72,
+    "e": 9.9
    },
    {
     "w": "a",
-    "s": 10.6,
-    "e": 10.72
+    "s": 9.9,
+    "e": 10.0
    },
    {
     "w": "flight.",
-    "s": 10.72,
-    "e": 10.98
+    "s": 10.0,
+    "e": 10.2
    }
   ],
   "heard": "In 2010, the airline Lufthansa asked scientists at Germany's Fraunhofer Institute to test it, inside a real airplane cabin, in a chamber with the same thin, dry air as a flight.",
@@ -3628,76 +3628,76 @@
   "id": "F04",
   "chapter": 4,
   "text": "Salt tasted twenty to thirty percent weaker. Sugar, fifteen to twenty percent weaker.",
-  "dur": 5.3,
+  "dur": 5.56,
   "words": [
    {
     "w": "Salt",
-    "s": 0.21,
-    "e": 0.37
+    "s": 0.26,
+    "e": 0.4
    },
    {
     "w": "tasted",
-    "s": 0.37,
-    "e": 0.75
+    "s": 0.4,
+    "e": 0.92
    },
    {
     "w": "twenty",
-    "s": 0.75,
-    "e": 1.27
+    "s": 0.92,
+    "e": 1.44
    },
    {
     "w": "to",
-    "s": 1.27,
-    "e": 1.47
+    "s": 1.44,
+    "e": 1.62
    },
    {
     "w": "thirty",
-    "s": 1.47,
-    "e": 1.81
+    "s": 1.62,
+    "e": 1.96
    },
    {
     "w": "percent",
-    "s": 1.81,
-    "e": 2.17
+    "s": 1.96,
+    "e": 2.3
    },
    {
     "w": "weaker.",
-    "s": 2.17,
-    "e": 2.43
+    "s": 2.3,
+    "e": 2.56
    },
    {
     "w": "Sugar,",
-    "s": 2.95,
-    "e": 3.13
+    "s": 3.38,
+    "e": 3.6
    },
    {
     "w": "fifteen",
-    "s": 3.59,
-    "e": 3.73
+    "s": 3.96,
+    "e": 4.22
    },
    {
     "w": "to",
-    "s": 3.73,
-    "e": 4.21
+    "s": 4.22,
+    "e": 4.5
    },
    {
     "w": "twenty",
-    "s": 4.21,
-    "e": 4.47
+    "s": 4.5,
+    "e": 4.84
    },
    {
     "w": "percent",
-    "s": 4.47,
-    "e": 4.81
+    "s": 4.84,
+    "e": 5.18
    },
    {
     "w": "weaker.",
-    "s": 4.81,
-    "e": 5.11
+    "s": 5.18,
+    "e": 5.38
    }
   ],
-  "heard": "Salt tasted twenty to thirty percent weaker. Sugar, fifteen to twenty percent weaker.",
-  "match": 1.0
+  "heard": "Salt tasted twenty to thirty percent weaker. Sugar, fifteen to twenty percent weaker. Straight up director.",
+  "match": 0.897
  },
  {
   "id": "F05",

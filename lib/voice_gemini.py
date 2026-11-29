@@ -102,9 +102,12 @@ def tts(text, out, acct="A"):
 ACCTS = ["A", "B"] if os.environ.get("GEMINI_API_KEY") else ["A"]
 
 
+DAY_FULL = set()   # accounts Google reported as out of daily quota in this run (other sessions/tools use them too)
+
+
 def pick_acct():
     """The account with the most requests left today (each has its own free 10/day), or None if both are at the cap."""
-    left = [(DAY_CAP - used_today(a), a) for a in ACCTS]
+    left = [(DAY_CAP - used_today(a), a) for a in ACCTS if a not in DAY_FULL]
     left = [x for x in left if x[0] > 0]
     return max(left)[1] if left else None
 
@@ -115,19 +118,23 @@ def tts_any(text, out, ep, name):
     while True:
         a = pick_acct()
         while a in tried:
-            rest = [x for x in ACCTS if x not in tried and used_today(x) < DAY_CAP]
+            rest = [x for x in ACCTS if x not in tried and x not in DAY_FULL and used_today(x) < DAY_CAP]
             a = rest[0] if rest else None
         if a is None:
             return False
         tried.add(a)
-        try:
-            tts(text, out, a); log_request(ep, name, len(text), True, a)
-            return True
-        except urllib.error.HTTPError as e:
-            log_request(ep, name, len(text), False, a)
-            print("HTTP", e.code, "account", a, e.read()[:200], flush=True)
-            if e.code != 429:
-                raise
+        for attempt in range(3):
+            try:
+                tts(text, out, a); log_request(ep, name, len(text), True, a)
+                return True
+            except urllib.error.HTTPError as e:
+                body = e.read().decode("utf-8", "replace")
+                log_request(ep, name, len(text), False, a)
+                if e.code != 429:
+                    print("HTTP", e.code, "account", a, body[:200], flush=True); raise
+                if "per day" in body.lower() or "PerDay" in body:
+                    print("account", a, "daily quota used up", flush=True); DAY_FULL.add(a); break
+                print("account", a, "per-minute limit: waiting 65 s", flush=True); time.sleep(65)
 
 
 EMO = ("# AUDIO PROFILE: The Narrator\nA real person, not an announcer: a curious, warm person telling ONE friend a true story "
