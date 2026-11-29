@@ -4,7 +4,7 @@
 (22 Nov) Read only: this list, CLAUDE.md, and the files a task names. Older notes: docs/status_archive_2026-11-22.md.
 Rules added 22 Nov (all in CLAUDE.md): 5 posts/week, 1 per day, Mon+Wed free, long Sun 17:00, Shorts Tue/Thu/Fri/Sat 18:00 UTC
 (docs/posting_times.md) · trend swap allowed · NO burned-in captions (SRT upload) · research/why_not_viral.md production rules ·
-docs/growth_strategy.md · docs/competitor_targeting.md (never creator names in metadata) · cast v2.2 (arms/turns) · ROLLING BUFFER (owner 26 Nov): each post that goes public → make 1 new video for the next empty slot (keep ~37 days ahead).
+docs/growth_strategy.md · docs/competitor_targeting.md (never creator names in metadata) · cast v2.2 (arms/turns) · 30-DAY BUFFER (owner 29 Nov): finish what is in production; start nothing new until the last scheduled post is < 30 days away, then 1 video per missing slot.
 
 CALENDAR (UTC, rescheduled 26 Nov to the owner's new week: long Sat 17:00, Shorts Sun/Tue/Thu/Fri 18:00): Fri 27 Nov A-018 · Sat 28 A-028 windshield (one-time) · Sun 29 17:00 L4 dgmYB0zPALw ·
 Tue 1 Dec L4-C1 PtETjFRHH24 · Thu 3 A-035 WXXfBNNTtJ0 (paper to the Moon, Style R; swapped 29 Nov) · Fri 4 L4-C2 cXgM0GJELw0 · SAT 5 17:00 L5 l_w8yDvCZiI · Sun 6 A-016 (16:00; owner 29 Nov: A-036 takes this slot if QA-passed by 6 Dec 15:00, A-016 → Sun 10 Jan) · Tue 8 L5-C1 7LX7R8f7GB4 · Thu 10 L5-C2 Ydk7QtOzx7M · Fri 11 A-022 VAUl6EfZebw ·
