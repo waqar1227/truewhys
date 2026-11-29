@@ -18,6 +18,8 @@ BAD = re.compile(r"synth|8.?bit|chiptune|retro game|video ?game|cartoon|arcade|b
 
 # name: (category, query, kind)  kind: s = short sfx, a = ambience bed
 WANT = {
+    # ---- A-036 (29 Nov 2026): body + clinic
+    "knuckle_crack": ("foley", "knuckle crack", "s"), "finger_crack": ("foley", "cracking knuckles", "s"),
     # ---- foley: hands / desk / paper / cloth
     "click_mouse": ("foley", "computer mouse click", "s"), "click_pen": ("foley", "ballpoint pen click", "s"),
     "switch_light": ("foley", "light switch click", "s"), "tap_table": ("foley", "finger tap wooden table", "s"),

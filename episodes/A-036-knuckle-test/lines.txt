@@ -1,0 +1,13 @@
+# A-036 v1 (29 Nov 2026), standalone Short, Style T. Studio pattern 3 person spotlight + vivid number, told as a myth-vs-fact self-test. Facts: sources.md.
+H1|0|Crack your knuckles... and you'll get arthritis?
+L01|0|One doctor heard that his whole life. So he tested it. On himself.
+L02|1|Only his left hand. Twice a day.
+L03|1|His right hand? Never.
+L04|1|For fifty years.
+L05|1|That's over thirty-six thousand cracks.
+L06|2|Then he compared them.
+L07|2|No arthritis. In either hand.
+L08|2|Bigger studies since? Same answer.
+L09|3|So what's the pop? An MRI caught it: pull the joint apart... and a gas bubble suddenly forms.
+L10|3|It needs about twenty minutes before it can pop again.
+L11|3|Next time someone warns you... tell them about the doctor's left hand.

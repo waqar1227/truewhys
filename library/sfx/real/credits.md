@@ -59,10 +59,12 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `click_pen` | foley | Pen Clicking | uEffects | 6.0 | https://freesound.org/people/uEffects/sounds/368785/ |
 | `cloth_flap` | foley | Comforter Cloth Pass.wav | RossBell | 6.0 | https://freesound.org/people/RossBell/sounds/389417/ |
 | `cloth_rustle` | foley | clothing movement | Kodack | 6.0 | https://freesound.org/people/Kodack/sounds/256310/ |
+| `finger_crack` | foley | Knuckles Cracking.wav | SMuntsinger | 5.94 | https://freesound.org/people/SMuntsinger/sounds/449608/ |
 | `finger_snap` | foley | Finger snaps #002 | bassimat | 5.41 | https://freesound.org/people/bassimat/sounds/824675/ |
 | `hand_clap` | foley | Clap-12.wav | Sorinious_Genious | 0.25 | https://freesound.org/people/Sorinious_Genious/sounds/561106/ |
 | `keyboard_typing` | foley | Keyboard typing sounds: modded Omnikey 101 | zrrion | 6.0 | https://freesound.org/people/zrrion/sounds/685984/ |
 | `knock_door` | foley | Door Knock - 15.wav | Ligidium | 0.98 | https://freesound.org/people/Ligidium/sounds/193831/ |
+| `knuckle_crack` | foley | Knuckle Cracking.wav | suspensiondigital | 1.71 | https://freesound.org/people/suspensiondigital/sounds/389709/ |
 | `page_flip` | foley | Page Turn - 26 | SpaceJoe | 1.19 | https://freesound.org/people/SpaceJoe/sounds/484946/ |
 | `paper_crumple` | foley | Paper crumpling and wadding into a ball softly 2 | leonelmail | 2.03 | https://freesound.org/people/leonelmail/sounds/461694/ |
 | `paper_rustle` | foley | Rustling Paper | HarpyHarpHarp | 6.0 | https://freesound.org/people/HarpyHarpHarp/sounds/449127/ |

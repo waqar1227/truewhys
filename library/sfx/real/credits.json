@@ -1091,6 +1091,19 @@
   "title": "FR ventilador 01.wav",
   "url": "https://freesound.org/people/wirebaby/sounds/246168/"
  },
+ "finger_crack": {
+  "author": "SMuntsinger",
+  "category": "foley",
+  "channels": 1,
+  "file": "foley/finger_crack.ogg",
+  "id": 449608,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "cracking knuckles",
+  "seconds": 5.94,
+  "title": "Knuckles Cracking.wav",
+  "url": "https://freesound.org/people/SMuntsinger/sounds/449608/"
+ },
  "finger_snap": {
   "author": "bassimat",
   "category": "foley",
@@ -1324,6 +1337,19 @@
   "seconds": 0.98,
   "title": "Door Knock - 15.wav",
   "url": "https://freesound.org/people/Ligidium/sounds/193831/"
+ },
+ "knuckle_crack": {
+  "author": "suspensiondigital",
+  "category": "foley",
+  "channels": 1,
+  "file": "foley/knuckle_crack.ogg",
+  "id": 389709,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "knuckle crack",
+  "seconds": 1.71,
+  "title": "Knuckle Cracking.wav",
+  "url": "https://freesound.org/people/suspensiondigital/sounds/389709/"
  },
  "lightbulb_buzz": {
   "author": "YouMightLikeThis",

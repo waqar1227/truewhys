@@ -105,6 +105,13 @@ CAST = {
                      legs="#3A3A44", shoes=INK, coat=True, jaw=0.2, prop=None),
     "betty":    dict(name="Betty", skin="#F1C9A8", iris="#5B3A29", face="round", hair="bun", hair_c="#3A2416", top="#E07A5F", top2="#FFF4E0",
                      legs="#3A4A6A", shoes=INK, jaw=0.0, prop=None, female=True),
+    # A-036 (29 Nov 2026): Hal (a doctor across 50 years; original, not a likeness of anyone) and his mum. Palette look.md A-036.
+    "hal_young": dict(name="Hal", skin="#EDC3A2", iris="#4A3A2C", face="long", hair="short", hair_c="#3A2416", top="#FBFAF6", top2="#FBFAF6",
+                      legs="#8C7B70", shoes="#3A2618", vest="#F6E7B0", jaw=0.3, prop=None),
+    "hal_old":  dict(name="Dr Hal", skin="#E8BC9C", iris="#4A3A2C", face="long", hair="short", hair_c="#D4D2CE", top="#F4F1EA", top2="#F6E7B0",
+                     legs="#8C7B70", shoes="#3A2618", coat=True, glasses=True, moustache="#C9C6C0", jaw=0.3, prop=None),
+    "mum":      dict(name="Mum", skin="#F1C9A8", iris="#4A3A2C", face="round", hair="bun", hair_c="#7A6A5A", top="#D98B8B", top2="#FBF3DF",
+                     legs="#D98B8B", shoes="#5A3A2C", gown=True, apron="#FBF3DF", jaw=0.0, prop=None, female=True),
 }
 
 # expressions: eyelid height (0 = fully open, 1 = closed), brow shapes (left, right) as (inner_dy, outer_dy), mouth
@@ -303,6 +310,10 @@ def _body(s):
     if not (s.get("coat") or s.get("hoodie") or s.get("gown")):
         p.append(f'<path d="M-24 -398 L0 -360 L24 -398" fill="{t2}" stroke-width="6"/>')
         p.append(f'<path d="M-{hw} -214 L{hw} -214" stroke="{shade(lg, 0.7)}" stroke-width="14"/>')
+    if s.get("vest"):      # A-036: knit V-neck vest over the shirt
+        p.append(f'<path d="M-{hw+8} -372 L-30 -396 L0 -330 L30 -396 L{hw+8} -372 L{hw} -210 L-{hw} -210 Z" fill="{s["vest"]}" stroke-width="6"/>')
+        for yy in (-300, -260):
+            p.append(f'<path d="M-{hw-8} {yy} L{hw-8} {yy}" stroke="{shade(s["vest"], 0.85)}" stroke-width="5"/>')
     if s.get("buttons"):
         for yy in (-370, -330, -290, -250):
             p.append(f'<circle cx="0" cy="{yy}" r="7" fill="{t2}" stroke-width="3"/>')
@@ -334,6 +345,9 @@ ARM = {
     "think":   ((40, 100), (-70, -26)),
     "reach_r": ((80, 34), (170, 39)),
     "reach_l": ((-80, 34), (-170, 39)),
+    "clasp":   ((52, 104), (-66, 74)),       # A-036: hands meet in front of the chest (fingers laced)
+    "push":    ((46, 70), (-58, 50)),        # A-036: laced hands pushed out (knuckle crack)
+    "wag":     ((58, 30), (60, -92)),        # A-036: raised index finger (warning wag)
 }
 PALM = {"wave", "shrug", "explain", "up"}          # open hand facing out
 
@@ -378,6 +392,9 @@ def _arm(s, side, pose):
             f'<path d="M{-side*15} 4 Q{-side*31} 8 {-side*23} 22" fill="{skin}" stroke-width="5"/>')
     hand += ('<path d="M-8 14 L-8 32 M0 15 L0 34 M8 14 L8 31" fill="none" stroke-width="3.5"/>' if not palm else
              f'<path d="M-6 16 Q0 22 6 16" fill="none" stroke="{shade(skin, 0.75)}" stroke-width="4"/>')
+    if name == "wag":          # index finger pointing along the forearm, past the fist
+        hand = (f'<path d="M-17 -4 Q-20 30 0 32 Q20 30 17 -4 Q0 -12 -17 -4 Z" fill="{skin}"/>'
+                f'<path d="M-5 26 L-5 66 Q0 74 6 66 L6 26 Z" fill="{skin}"/>')
     if name == "count":
         hand += f'<path d="M-4 -2 L-6 -40 Q0 -48 6 -40 L6 -2 Z" fill="{skin}"/>'
     p.append(f'<g transform="translate({hx:.1f},{hy:.1f}) rotate({ang:.1f})">{hand}</g>')

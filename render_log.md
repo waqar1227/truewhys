@@ -123,3 +123,4 @@
 - 28 Nov: b009 v2 COMPLETE (4/4 row_night/row_dim plates, 2xT4) → copied into episodes/B-009-flight-secrets/renders/plates (v1 copies in renders/plates_v1_backup; not in git).
 - 27 Nov 13:51 UTC: a035 v1 pushed (A-035 paper to the Moon, Style R, 9 shots / 1044 frames, 1080×1920, Cycles 64 spp + mblur, 2×T4). Dataset anam318/truewhys-ep-a035 (confirmed live before push), kernel truewhys-render-a035. RUNNING at once.
 - 27 Nov 15:30 UTC: a035 v1 COMPLETE (wall 89 min, 2×T4, 1044 frames 1080×1920 s64, ~3 h GPU across both workers). Frames OK, composed (make.py render), QA PASS, uploaded WXXfBNNTtJ0 for Fri 8 Jan 18:00 UTC.
+- 29 Nov 01:42 UTC: a036 v1 pushed (A-036 knuckle test, Style T, 11 static toon plates 1080×1920, Cycles 128 spp, 2×T4). Dataset anam318/truewhys-ep-a036 v1 (confirmed live before push), kernel truewhys-render-a036.

@@ -1,0 +1,47 @@
+{
+ "voice": "Charon",
+ "split": "scenes",
+ "max_takes": 4,
+ "0": "A YouTube Short. Start INSTANTLY, no breath: a playful, slightly mock-scary warning like a mum's old saying, rising into a doubtful question. Then a grin in the voice on the doctor who didn't buy it, a tiny pause before 'On himself.'",
+ "1": "A sly, conspiratorial experiment: crisp and short on the rules, a deadpan beat on 'Never.', then slow, heavy and impressed on 'For fifty years.', and real disbelief on the big number.",
+ "2": "Suspense on the reveal, then a satisfied, almost laughing verdict, warm and confident on 'Same answer.'",
+ "3": "Curious and lively on the science, a hushed build-up before 'a gas bubble suddenly forms', then light and amused about waiting twenty minutes, and a cheeky, knowing wink on the last line.",
+ "lines": {
+  "H1": "playful mock warning, rising doubtful question",
+  "L01": "amused, grinning, tiny pause before 'On himself'",
+  "L02": "sly, crisp, conspiratorial",
+  "L03": "deadpan, short",
+  "L04": "slow, heavy, impressed",
+  "L05": "disbelief, faster, wide-eyed",
+  "L06": "suspense, quiet",
+  "L07": "satisfied reveal, nearly laughing",
+  "L08": "warm, confident",
+  "L09": "curious, lively, hushed build-up, then surprised",
+  "L10": "light, amused",
+  "L11": "cheeky, knowing, smiling"
+ },
+ "scenes": [
+  [
+   "H1"
+  ],
+  [
+   "L01"
+  ],
+  [
+   "L02",
+   "L03",
+   "L04",
+   "L05"
+  ],
+  [
+   "L06",
+   "L07",
+   "L08"
+  ],
+  [
+   "L09",
+   "L10",
+   "L11"
+  ]
+ ]
+}

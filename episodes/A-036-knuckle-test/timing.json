@@ -1,0 +1,575 @@
+[
+ {
+  "id": "H1",
+  "chapter": 0,
+  "text": "Crack your knuckles... and you'll get arthritis?",
+  "dur": 2.547,
+  "words": [
+   {
+    "w": "Crack",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": "your",
+    "s": 0.26,
+    "e": 0.44
+   },
+   {
+    "w": "knuckles...",
+    "s": 0.44,
+    "e": 1.32
+   },
+   {
+    "w": "and",
+    "s": 1.32,
+    "e": 1.36
+   },
+   {
+    "w": "you'll",
+    "s": 1.36,
+    "e": 1.54
+   },
+   {
+    "w": "get",
+    "s": 1.54,
+    "e": 1.66
+   },
+   {
+    "w": "arthritis?",
+    "s": 1.66,
+    "e": 2.08
+   }
+  ],
+  "heard": "Crack your knuckles... and you'll get arthritis."
+ },
+ {
+  "id": "L01",
+  "chapter": 0,
+  "text": "One doctor heard that his whole life. So he tested it. On himself.",
+  "dur": 4.098,
+  "words": [
+   {
+    "w": "One",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "doctor",
+    "s": 0.24,
+    "e": 0.58
+   },
+   {
+    "w": "heard",
+    "s": 0.58,
+    "e": 0.88
+   },
+   {
+    "w": "that",
+    "s": 0.88,
+    "e": 1.08
+   },
+   {
+    "w": "his",
+    "s": 1.08,
+    "e": 1.2
+   },
+   {
+    "w": "whole",
+    "s": 1.2,
+    "e": 1.48
+   },
+   {
+    "w": "life.",
+    "s": 1.48,
+    "e": 1.86
+   },
+   {
+    "w": "So",
+    "s": 2.2,
+    "e": 2.22
+   },
+   {
+    "w": "he",
+    "s": 2.22,
+    "e": 2.36
+   },
+   {
+    "w": "tested",
+    "s": 2.36,
+    "e": 2.66
+   },
+   {
+    "w": "it.",
+    "s": 2.66,
+    "e": 2.96
+   },
+   {
+    "w": "On",
+    "s": 3.26,
+    "e": 3.36
+   },
+   {
+    "w": "himself.",
+    "s": 3.36,
+    "e": 3.66
+   }
+  ],
+  "heard": "One doctor heard that his whole life. So he tested it. On himself."
+ },
+ {
+  "id": "L02",
+  "chapter": 1,
+  "text": "Only his left hand. Twice a day.",
+  "dur": 2.167,
+  "words": [
+   {
+    "w": "Only",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": "his",
+    "s": 0.26,
+    "e": 0.48
+   },
+   {
+    "w": "left",
+    "s": 0.48,
+    "e": 0.7
+   },
+   {
+    "w": "hand.",
+    "s": 0.7,
+    "e": 1.14
+   },
+   {
+    "w": "Twice",
+    "s": 1.4,
+    "e": 1.54
+   },
+   {
+    "w": "a",
+    "s": 1.54,
+    "e": 1.76
+   },
+   {
+    "w": "day.",
+    "s": 1.76,
+    "e": 1.96
+   }
+  ],
+  "heard": "Only his left hand. Twice a day."
+ },
+ {
+  "id": "L03",
+  "chapter": 1,
+  "text": "His right hand? Never.",
+  "dur": 1.564,
+  "words": [
+   {
+    "w": "His",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "right",
+    "s": 0.16,
+    "e": 0.42
+   },
+   {
+    "w": "hand?",
+    "s": 0.42,
+    "e": 0.86
+   },
+   {
+    "w": "Never.",
+    "s": 1.12,
+    "e": 1.28
+   }
+  ],
+  "heard": "His right hand? Never."
+ },
+ {
+  "id": "L04",
+  "chapter": 1,
+  "text": "For fifty years.",
+  "dur": 1.166,
+  "words": [
+   {
+    "w": "For",
+    "s": 0.0,
+    "e": 0.18
+   },
+   {
+    "w": "fifty",
+    "s": 0.18,
+    "e": 0.54
+   },
+   {
+    "w": "years.",
+    "s": 0.54,
+    "e": 0.86
+   }
+  ],
+  "heard": "For fifty years."
+ },
+ {
+  "id": "L05",
+  "chapter": 1,
+  "text": "That's over thirty-six thousand cracks.",
+  "dur": 2.209,
+  "words": [
+   {
+    "w": "That's",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": "over",
+    "s": 0.26,
+    "e": 0.5
+   },
+   {
+    "w": "thirty-six",
+    "s": 0.5,
+    "e": 1.16
+   },
+   {
+    "w": "thousand",
+    "s": 1.16,
+    "e": 1.54
+   },
+   {
+    "w": "cracks.",
+    "s": 1.54,
+    "e": 1.9
+   }
+  ],
+  "heard": "That's over thirty -six thousand cracks."
+ },
+ {
+  "id": "L06",
+  "chapter": 2,
+  "text": "Then he compared them.",
+  "dur": 1.286,
+  "words": [
+   {
+    "w": "Then",
+    "s": 0.0,
+    "e": 0.2
+   },
+   {
+    "w": "he",
+    "s": 0.2,
+    "e": 0.4
+   },
+   {
+    "w": "compared",
+    "s": 0.4,
+    "e": 0.78
+   },
+   {
+    "w": "them.",
+    "s": 0.78,
+    "e": 1.12
+   }
+  ],
+  "heard": "Then he compared them."
+ },
+ {
+  "id": "L07",
+  "chapter": 2,
+  "text": "No arthritis. In either hand.",
+  "dur": 2.112,
+  "words": [
+   {
+    "w": "No",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": "arthritis.",
+    "s": 0.26,
+    "e": 0.78
+   },
+   {
+    "w": "In",
+    "s": 1.2,
+    "e": 1.26
+   },
+   {
+    "w": "either",
+    "s": 1.26,
+    "e": 1.48
+   },
+   {
+    "w": "hand.",
+    "s": 1.48,
+    "e": 1.86
+   }
+  ],
+  "heard": "No arthritis. In either hand."
+ },
+ {
+  "id": "L08",
+  "chapter": 2,
+  "text": "Bigger studies since? Same answer.",
+  "dur": 2.24,
+  "words": [
+   {
+    "w": "Bigger",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "w": "studies",
+    "s": 0.4,
+    "e": 0.62
+   },
+   {
+    "w": "since?",
+    "s": 0.62,
+    "e": 1.04
+   },
+   {
+    "w": "Same",
+    "s": 1.34,
+    "e": 1.56
+   },
+   {
+    "w": "answer.",
+    "s": 1.56,
+    "e": 1.98
+   }
+  ],
+  "heard": "Bigger studies since? Same answer."
+ },
+ {
+  "id": "L09",
+  "chapter": 3,
+  "text": "So what's the pop? An MRI caught it: pull the joint apart... and a gas bubble suddenly forms.",
+  "dur": 6.229,
+  "words": [
+   {
+    "w": "So",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "what's",
+    "s": 0.16,
+    "e": 0.42
+   },
+   {
+    "w": "the",
+    "s": 0.42,
+    "e": 0.56
+   },
+   {
+    "w": "pop?",
+    "s": 0.56,
+    "e": 0.88
+   },
+   {
+    "w": "An",
+    "s": 1.34,
+    "e": 1.42
+   },
+   {
+    "w": "MRI",
+    "s": 1.42,
+    "e": 1.86
+   },
+   {
+    "w": "caught",
+    "s": 1.86,
+    "e": 2.4
+   },
+   {
+    "w": "it:",
+    "s": 2.4,
+    "e": 2.6
+   },
+   {
+    "w": "pull",
+    "s": 2.6,
+    "e": 2.84
+   },
+   {
+    "w": "the",
+    "s": 2.84,
+    "e": 3.02
+   },
+   {
+    "w": "joint",
+    "s": 3.02,
+    "e": 3.28
+   },
+   {
+    "w": "apart...",
+    "s": 3.28,
+    "e": 4.24
+   },
+   {
+    "w": "and",
+    "s": 4.24,
+    "e": 4.26
+   },
+   {
+    "w": "a",
+    "s": 4.26,
+    "e": 4.38
+   },
+   {
+    "w": "gas",
+    "s": 4.38,
+    "e": 4.66
+   },
+   {
+    "w": "bubble",
+    "s": 4.66,
+    "e": 5.02
+   },
+   {
+    "w": "suddenly",
+    "s": 5.02,
+    "e": 5.4
+   },
+   {
+    "w": "forms.",
+    "s": 5.4,
+    "e": 5.9
+   }
+  ],
+  "heard": "So what's the pop? An MRI caught it pull the joint apart... and a gas bubble suddenly forms."
+ },
+ {
+  "id": "L10",
+  "chapter": 3,
+  "text": "It needs about twenty minutes before it can pop again.",
+  "dur": 2.932,
+  "words": [
+   {
+    "w": "It",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "needs",
+    "s": 0.16,
+    "e": 0.52
+   },
+   {
+    "w": "about",
+    "s": 0.52,
+    "e": 0.86
+   },
+   {
+    "w": "twenty",
+    "s": 0.86,
+    "e": 1.22
+   },
+   {
+    "w": "minutes",
+    "s": 1.22,
+    "e": 1.54
+   },
+   {
+    "w": "before",
+    "s": 1.54,
+    "e": 1.9
+   },
+   {
+    "w": "it",
+    "s": 1.9,
+    "e": 2.06
+   },
+   {
+    "w": "can",
+    "s": 2.06,
+    "e": 2.18
+   },
+   {
+    "w": "pop",
+    "s": 2.18,
+    "e": 2.46
+   },
+   {
+    "w": "again.",
+    "s": 2.46,
+    "e": 2.78
+   }
+  ],
+  "heard": "It needs about twenty minutes before it can pop again."
+ },
+ {
+  "id": "L11",
+  "chapter": 3,
+  "text": "Next time someone warns you... tell them about the doctor's left hand.",
+  "dur": 3.968,
+  "words": [
+   {
+    "w": "Next",
+    "s": 0.0,
+    "e": 0.22
+   },
+   {
+    "w": "time",
+    "s": 0.22,
+    "e": 0.54
+   },
+   {
+    "w": "someone",
+    "s": 0.54,
+    "e": 0.94
+   },
+   {
+    "w": "warns",
+    "s": 0.94,
+    "e": 1.3
+   },
+   {
+    "w": "you...",
+    "s": 1.3,
+    "e": 2.12
+   },
+   {
+    "w": "tell",
+    "s": 2.12,
+    "e": 2.22
+   },
+   {
+    "w": "them",
+    "s": 2.22,
+    "e": 2.38
+   },
+   {
+    "w": "about",
+    "s": 2.38,
+    "e": 2.58
+   },
+   {
+    "w": "the",
+    "s": 2.58,
+    "e": 2.72
+   },
+   {
+    "w": "doctor's",
+    "s": 2.72,
+    "e": 3.24
+   },
+   {
+    "w": "left",
+    "s": 3.24,
+    "e": 3.38
+   },
+   {
+    "w": "hand.",
+    "s": 3.38,
+    "e": 3.8
+   }
+  ],
+  "heard": "Next time someone warns you... tell them about the doctor's left hand."
+ }
+]
