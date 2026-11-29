@@ -33,3 +33,13 @@
 {"day": "2026-11-29", "t": "08:04", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "A-036-knuckle-test", "take": "ch1_L02_350bd5", "chars": 1470, "ok": true, "acct": "A"}
 {"day": "2026-11-29", "t": "08:04", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "A-036-knuckle-test", "take": "ch2_L06_47229f", "chars": 1331, "ok": true, "acct": "B"}
 {"day": "2026-11-29", "t": "08:04", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "A-036-knuckle-test", "take": "ch3_L09_1d5b69", "chars": 1569, "ok": true, "acct": "A"}
+{"day": "2026-11-29", "t": "08:08", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch0_H01_4306bf", "chars": 1914, "ok": true, "acct": "B"}
+{"day": "2026-11-29", "t": "08:08", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch0_P01_efd520", "chars": 2305, "ok": true, "acct": "A"}
+{"day": "2026-11-29", "t": "08:08", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch1_D01_b772ae", "chars": 1949, "ok": true, "acct": "B"}
+{"day": "2026-11-29", "t": "08:09", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch1_M03_82c2f6", "chars": 1685, "ok": true, "acct": "A"}
+{"day": "2026-11-29", "t": "08:09", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch2_E01_6b84c7", "chars": 1630, "ok": true, "acct": "B"}
+{"day": "2026-11-29", "t": "08:09", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch2_E04_4902dd", "chars": 1824, "ok": false, "acct": "A"}
+{"day": "2026-11-29", "t": "08:09", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch2_E04_4902dd", "chars": 1824, "ok": true, "acct": "B"}
+{"day": "2026-11-29", "t": "08:09", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch3_W01_2a2150", "chars": 1951, "ok": true, "acct": "A"}
+{"day": "2026-11-29", "t": "08:09", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch3_W06_9f4acb", "chars": 1774, "ok": false, "acct": "B"}
+{"day": "2026-11-29", "t": "08:09", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch3_W06_9f4acb", "chars": 1774, "ok": false, "acct": "A"}
