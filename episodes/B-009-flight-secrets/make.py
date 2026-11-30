@@ -1158,7 +1158,7 @@ P("L04", s_evac_dark, (0, "So"), cam=Z(1.0, 1.05, (960, 560)), music="tension")
 P("L04", s_match, ("So", "Your"), cam=Z(1.0, 1.05, (900, 520)), sfx=[("Dark", "switch_light", 0.35), ("bright", "switch_light", 0.35)])
 P("L04", L(s_eye, 0.85, 0.85, None, True), ("Your", 1), cam=Z(1.0, 1.05, (960, 520)), music="warm", sfx=[])
 P("L05", s_floorlights, cam=Z(1.0, 1.06, (960, 640)), music="mystery", sfx=[])
-P("L06", L(s_rescue), (0, "spot"), cam=Z(1.0, 1.04, (900, 640)), sfx=[(0.2, "siren", 0.15)])
+P("L06", L(s_rescue), (0, "spot"), cam=Z(1.0, 1.04, (900, 640)))
 P("L06", L(s_rescue, True), ("spot", 1), cam=Z(1.05, 1.1, (1200, 600)), sfx=[])
 P("L07", s_recap, cam=Z(1.0, 1.03, (960, 540)), music="warm",
   sfx=[])

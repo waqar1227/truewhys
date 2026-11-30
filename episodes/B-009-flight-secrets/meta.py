@@ -3,9 +3,17 @@ import json, subprocess, sys
 from pathlib import Path
 EP = Path(__file__).resolve().parent
 PY = sys.executable
+def music(d):
+    """CC BY music credit lines written by lib/audio.py (REAL SOUND RULE: credit in the description)."""
+    f = d / "audio" / "music_credits.txt"
+    t = "\n".join(l.strip() for l in f.read_text().splitlines() if l.strip()) if f.exists() else ""
+    return ("Music\n" + t + "\n\n") if t else ""
+
+
 chap = subprocess.run([PY, str(EP / "make.py"), "chapters"], capture_output=True, text=True, check=True).stdout.strip()
-AI = {"synthetic": False, "reason": "Not realistic: flat 2D cartoon (cast v2.2, generic plane in our colours), generic TTS narrator imitating no real person, "
-      "code-made music; no realistic people, places or events, no real footage (docs/ai_disclosure.md test, 26 Nov 2026)."}
+AI = {"synthetic": False, "reason": "Not realistic: stylised toon 3D sets (simple shapes, our own colours) with the 2D cartoon cast v2.2, "
+      "generic prebuilt TTS narrator imitating no real person, real-instrument library music; no realistic people, places or events, "
+      "no real footage (docs/ai_disclosure.md test, 30 Nov 2026)."}
 long = {
  "title": "Why Planes Dim the Lights to Land (and 6 More Flight Secrets) ✈️",
  "description": "Right before some planes land at night, the crew switches the cabin lights off. On purpose. And it's not to help you sleep.\n\n"
@@ -21,7 +29,7 @@ long = {
    "• Taste in the air: Fraunhofer IBP study for Lufthansa (2010); Spence, Int. J. Gastronomy & Food Science (2017); Cornell University (2015); Lufthansa Group newsroom\n"
    "• Oxygen masks and hypoxia: FAA \"Hypoxia\" guidance; time of useful consciousness tables (FAA, AOPA); ATSB report AR-2008-075\n"
    "• Accidents by phase of flight: Boeing Statistical Summary; Flight Safety Foundation\n"
-   "• Every claim checked against 2+ sources. Not safety training: always follow your crew's briefing.\n\n#planes #aviation #science",
+   "• Every claim checked against 2+ sources. Not safety training: always follow your crew's briefing.\n\n" + music(EP) + "#planes #aviation #science",
  "tags": ["why do planes dim the lights for landing", "why window shades up for landing", "airplane mode", "why do you need airplane mode",
           "airplane window hole", "why is there a hole in airplane windows", "why does plane food taste bland", "tomato juice on planes",
           "put your own oxygen mask on first", "time of useful consciousness", "90 second evacuation rule", "why board planes on the left",
@@ -39,6 +47,7 @@ SH = {
         ["oxygen mask", "put your own oxygen mask on first", "time of useful consciousness", "hypoxia", "plane facts", "aviation facts", "TrueWhys"],
         "2027-01-30T13:00:00Z")}
 for sid, (d, title, desc, tags, at) in SH.items():
+    desc = desc.replace("#shorts", music(EP / "shorts" / d) + "#shorts")
     m = {"title": title, "description": desc, "tags": tags, "publishAt": at, "categoryId": "28", "playlist": "Shorts",
          "video": f"final/B-009-{sid}.mp4", "ai_disclosure": AI}
     (EP / "shorts" / d / "upload_meta.json").write_text(json.dumps(m, indent=1, ensure_ascii=False))
