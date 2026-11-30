@@ -26,7 +26,7 @@ long = {
           "airplane window hole", "why is there a hole in airplane windows", "why does plane food taste bland", "tomato juice on planes",
           "put your own oxygen mask on first", "time of useful consciousness", "90 second evacuation rule", "why board planes on the left",
           "seat upright for landing", "flight secrets", "aviation facts", "plane facts", "TrueWhys"],
- "categoryId": "28", "publishAt": "2027-01-02T17:00:00Z", "playlist": "Full Stories", "video": "final/B-009.mp4",
+ "categoryId": "28", "publishAt": "2027-01-29T14:00:00Z", "playlist": "Full Stories", "video": "final/B-009.mp4",
  "pinned_comment": "Which of the 7 surprised you most: the left door, airplane mode, the 90 seconds, the tiny hole, the bland food, mask first, or the dark cabin? And what strange plane rule should we explain next?",
  "ai_disclosure": AI}
 (EP / "upload_meta.json").write_text(json.dumps(long, indent=1, ensure_ascii=False))
@@ -37,7 +37,7 @@ SH = {
         "Full video (7 strange things on every flight, explained): {LONG_URL}\n\n"
         "Sources: FAA hypoxia guidance; time of useful consciousness tables (FAA, AOPA). Not safety training: always follow your crew's briefing.\n\n#shorts #planes #aviation",
         ["oxygen mask", "put your own oxygen mask on first", "time of useful consciousness", "hypoxia", "plane facts", "aviation facts", "TrueWhys"],
-        "2027-01-07T18:00:00Z")}
+        "2027-01-30T13:00:00Z")}
 for sid, (d, title, desc, tags, at) in SH.items():
     m = {"title": title, "description": desc, "tags": tags, "publishAt": at, "categoryId": "28", "playlist": "Shorts",
          "video": f"final/B-009-{sid}.mp4", "ai_disclosure": AI}
