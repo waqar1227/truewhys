@@ -1,8 +1,8 @@
 # B-010 (L10) look — "Slow Light" (owner rule 27 Nov: unique look per episode)
 
-- **Style:** F — code-drawn flat 2D (lib/flat_pitch.py + cast v2.2), CPU final. The 3 uploads before L10 (calendar after the 29 Nov swap) are L8-C1 (F, Tue 5 Jan),
-  L9-C1 (T, Thu 7 Jan) and A-010 wrinkly fingers (F, Fri 8 Jan): F-T-F-F = never 3 of one style in a row; Sun 10 Jan after it is A-036 (T) or A-016 (R).
-  L10 differs from A-010 in lead, set, camera, music, structure, title shape and thumbnail (7 of 8).
+- **Style:** F — code-drawn flat 2D (lib/flat_pitch.py + cast v2.2), CPU final. Calendar after the owner's 30 Nov plan: A-023 (F, Tue 2 Feb), A-034 (F, Sat 6 Feb),
+  A-024 (R, Tue 9 Feb) → L10 (F, Fri 12 Feb) → L10-C1 (F, Sat 13 Feb) → A-017 (R): never 3 of one style in a row; L10 differs from A-024 (R) in style,
+  lead, set, camera, music, structure, title shape and thumbnail.
 - **Palette (5):** tar black `#17110D` · jacaranda violet `#8467C4` · eucalyptus sage `#9DB8A0` · bell-jar glass cyan `#BFE3EA` · bougainvillea magenta `#C2306B`.
   None is a main colour of the last 5 uploads (L9 indigo/amber/bone/petrol/red, A-034 brass/sepia, L8-C1 workshop orange/teal, L9-C1 = L9, A-010 bathroom teal/cream + coral brand).
   Neutral walls are tints of the sage; the glass dome is the only bright cool object in every room, so the eye always finds the drop.

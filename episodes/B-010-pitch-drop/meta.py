@@ -35,7 +35,7 @@ long = {
  "tags": ["pitch drop experiment", "pitch drop", "longest running experiment", "world's longest experiment", "slowest experiment",
           "pitch drop live", "tenth drop", "university of queensland pitch drop", "trinity college pitch drop", "is pitch a liquid",
           "viscosity", "ig nobel prize", "physics experiment", "science story", "TrueWhys"],
- "categoryId": "28", "publishAt": "2027-01-09T17:00:00Z", "playlist": "Full Stories", "video": "final/B-010.mp4",
+ "categoryId": "28", "publishAt": "2027-02-12T14:00:00Z", "playlist": "Full Stories", "video": "final/B-010.mp4",
  "pinned_comment": "Be honest: could you sit and watch the pitch drop for one whole weekend? And which slow, strange experiment should we explain next?",
  "ai_disclosure": AI}
 (EP / "upload_meta.json").write_text(json.dumps(long, indent=1, ensure_ascii=False))
@@ -45,6 +45,6 @@ m = {"title": "He Waited 52 Years to See One Drop Fall 💧",
        "minutes, and in 2000 a storm cut the camera's power. The pitch drop experiment, running since 1927.\n\n"
        "Full story: {LONG_URL}\n\nSources: UQ Physics Museum; ABC News (8 Nov 2026); UQ News (2014).\n" + credits(c1) + "\n\n#shorts #science #physics",
      "tags": ["pitch drop experiment", "pitch drop", "john mainstone", "longest running experiment", "slowest experiment", "science story", "TrueWhys"],
-     "publishAt": "2027-01-14T18:00:00Z", "categoryId": "28", "playlist": "Shorts", "video": "final/B-010-C1.mp4", "ai_disclosure": AI}
+     "publishAt": "2027-02-13T13:00:00Z", "categoryId": "28", "playlist": "Shorts", "video": "final/B-010-C1.mp4", "ai_disclosure": AI}
 (c1 / "upload_meta.json").write_text(json.dumps(m, indent=1, ensure_ascii=False))
 print(chap)

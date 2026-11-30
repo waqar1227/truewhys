@@ -1,7 +1,7 @@
 # B-010 (L10) — This Drop Takes 10 Years to Fall (and Nobody Has Ever Seen It) 💧
 
 - **Type:** B long video, ~5.5 min + 20 s end screen, Style F "Slow Light" (look.md, new lib/flat_pitch.py), 1920×1080, CPU final (Style F rule).
-  Slot **Sat 9 Jan 2027 17:00 UTC** (rolling-buffer slot; heartbeat 29 Nov).
+  Slot **Fri 12 Feb 2027 14:00 UTC** (owner's new plan 30 Nov: long every 2nd Friday; was Sat 9 Jan).
 - **Studio pattern 3** (research/studio_patterns_2026-11-25.md): ONE object spotlight + one vivid defining number ("This Chinese Exam Took 9 Days in a Tiny Box").
   L8 = pattern 1 (countdown), L9 = pattern 2 (counter-intuitive Why) → L10 completes the 3-pattern comparison on long videos.
 - **Format / structure:** Full Story, a person-and-object spotlight told in time order (1927 → today), NOT a list: the near misses (1979 weekend, 1988 drink,
@@ -22,11 +22,11 @@
 - **Retention beats (one every ~30–45 s):** the hammer shatter, "a liquid?", the first drop nobody saw, Parnell never saw one, the 52-year keeper, the 3-night vigil
   missed by a shower, Expo missed by a drink, 100 billion × water race, air-con slowdown chart, the 2000 blackout, the prize, the keeper's death, the wobble,
   Dublin finally on camera, live today, turns 100.
-- **Cut Short (re-composed vertical, own hook):** C1 "He Waited 3 Nights for One Drop. Then He Took a Shower." (the near misses) → Thu 14 Jan 2027 18:00 UTC.
+- **Cut Short (re-composed vertical, own hook):** C1 "He Waited 3 Nights for One Drop. Then He Took a Shower." (the near misses) → Sat 13 Feb 2027 13:00 UTC (new plan: cut Short on the Saturday after the long).
 - **Evidence-based change vs L8/L9:** L8 countdown + L9 journey list both risk "list fatigue"; L10 tests ONE continuous story with a human emotional arc
   (hope → near miss → loss → payoff) and a visible counter, plus a timely 100th-anniversary angle; ONE thumbnail with a human face + the drop.
-- **Production design (owner rule 27 Nov):** style **F** (flat 2D, new "Slow Light" look: tar/jacaranda/sage/glass/bougainvillea; look.md) — uploads before it: L8-C1 F, L9-C1 T, A-010 F
-  (Fri 8 Jan after the 29 Nov swap) → F-T-F-F, never 3 in a row; L10 differs from A-010 in 7 of 8 variety points. Characters: all new stand-ins (Parnell, John young/mid/old,
+- **Production design (owner rule 27 Nov):** style **F** (flat 2D, new "Slow Light" look: tar/jacaranda/sage/glass/bougainvillea; look.md) — uploads before it (calendar 30 Nov): A-023 F (Tue 2 Feb), A-034 F (Sat 6 Feb), A-024 R (Tue 9 Feb) → R right before, then L10 F + C1 F,
+  then A-017 R: never 3 of one style in a row. A-034 (bell) is also a long-running relic, but 2 uploads earlier with A-024 between (≤ 2 of one theme in a row ✔). Characters: all new stand-ins (Parnell, John young/mid/old,
   1927 students, Expo visitors, Ivy). Voice: **Gemini Achird** (warm, friendly storyteller; Charon was L9), per-line moods, scene takes
   ("split": "scenes", 2 per chapter = 10 requests). Music by chapter, real instruments (MacLeod CC BY): mysterious (hook/today), curious (1927, explainer),
   warm (decades), tense (vigil, storm), upbeat brass fair (Expo), light (prize, Dublin), warm strings (death, ending). Ambience per place: night corridor,
