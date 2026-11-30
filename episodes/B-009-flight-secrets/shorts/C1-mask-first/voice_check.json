@@ -68,7 +68,7 @@
  "lines": [
   {
    "id": "H1",
-   "direction": "urgent, hushed, weight on 'thirty seconds'",
+   "direction": "fast, urgent, slightly breathless, punch 'thirty seconds'",
    "dur": 4.97,
    "f0_med": 125.95484191864698,
    "pitch_std_st": 3.88,
@@ -82,7 +82,7 @@
   },
   {
    "id": "L01",
-   "direction": "caring, firm, gentle on 'your child's'",
+   "direction": "slow and firm, each word separate, then soft on 'your child's'",
    "dur": 4.77,
    "f0_med": 154.65118325592402,
    "pitch_std_st": 3.45,
@@ -96,7 +96,7 @@
   },
   {
    "id": "L02",
-   "direction": "eerie, quiet, a little unsettling on 'calm and happy'",
+   "direction": "whispering, slow, eerie",
    "dur": 7.14,
    "f0_med": 131.2696004155543,
    "pitch_std_st": 4.21,
@@ -110,7 +110,7 @@
   },
   {
    "id": "L03",
-   "direction": "tense, serious",
+   "direction": "faster, sharp, worried, louder",
    "dur": 4.13,
    "f0_med": 146.90559171765292,
    "pitch_std_st": 4.39,
@@ -124,7 +124,7 @@
   },
   {
    "id": "L04",
-   "direction": "warm, reassuring, relieved",
+   "direction": "warm, relieved, smiling, unhurried",
    "dur": 3.51,
    "f0_med": 163.7034986911939,
    "pitch_std_st": 3.78,
@@ -138,7 +138,7 @@
   },
   {
    "id": "L05",
-   "direction": "calm, knowing, small pause before 'was all you needed'",
+   "direction": "quiet, satisfied, knowing, a real pause before 'was all you needed'",
    "dur": 4.84,
    "f0_med": 122.8005979065,
    "pitch_std_st": 4.09,

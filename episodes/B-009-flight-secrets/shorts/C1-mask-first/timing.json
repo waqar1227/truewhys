@@ -3,77 +3,77 @@
   "id": "H1",
   "chapter": 0,
   "text": "If the oxygen masks drop at thirty-five thousand feet, you might have thirty seconds.",
-  "dur": 4.97,
+  "dur": 4.65,
   "words": [
    {
     "w": "If",
     "s": 0.0,
-    "e": 0.12
+    "e": 0.14
    },
    {
     "w": "the",
-    "s": 0.12,
-    "e": 0.26
+    "s": 0.14,
+    "e": 0.3
    },
    {
     "w": "oxygen",
-    "s": 0.26,
-    "e": 0.68
+    "s": 0.3,
+    "e": 0.72
    },
    {
     "w": "masks",
-    "s": 0.68,
-    "e": 1.04
+    "s": 0.72,
+    "e": 1.16
    },
    {
     "w": "drop",
-    "s": 1.04,
-    "e": 1.38
+    "s": 1.16,
+    "e": 1.48
    },
    {
     "w": "at",
-    "s": 1.38,
-    "e": 1.6
+    "s": 1.48,
+    "e": 1.7
    },
    {
     "w": "thirty-five",
-    "s": 1.6,
-    "e": 2.04
+    "s": 1.7,
+    "e": 2.18
    },
    {
     "w": "thousand",
-    "s": 2.04,
-    "e": 2.3
+    "s": 2.18,
+    "e": 2.42
    },
    {
     "w": "feet,",
-    "s": 2.3,
-    "e": 2.66
+    "s": 2.42,
+    "e": 2.72
    },
    {
     "w": "you",
-    "s": 3.04,
-    "e": 3.08
+    "s": 3.08,
+    "e": 3.1
    },
    {
     "w": "might",
-    "s": 3.08,
-    "e": 3.26
+    "s": 3.1,
+    "e": 3.24
    },
    {
     "w": "have",
-    "s": 3.26,
-    "e": 3.72
+    "s": 3.24,
+    "e": 3.44
    },
    {
     "w": "thirty",
-    "s": 3.72,
-    "e": 4.12
+    "s": 3.44,
+    "e": 3.78
    },
    {
     "w": "seconds.",
-    "s": 4.12,
-    "e": 4.66
+    "s": 3.78,
+    "e": 4.32
    }
   ],
   "heard": "If the oxygen masks drop at thirty -five thousand feet, you might have thirty seconds.",
@@ -83,72 +83,72 @@
   "id": "L01",
   "chapter": 0,
   "text": "That's why the crew says: your own mask first. Even before your child's.",
-  "dur": 4.77,
+  "dur": 4.45,
   "words": [
    {
     "w": "That's",
     "s": 0.03,
-    "e": 0.35
+    "e": 0.25
    },
    {
     "w": "why",
+    "s": 0.25,
+    "e": 0.35
+   },
+   {
+    "w": "the",
     "s": 0.35,
     "e": 0.47
    },
    {
-    "w": "the",
-    "s": 0.47,
-    "e": 0.63
-   },
-   {
     "w": "crew",
-    "s": 0.63,
-    "e": 0.81
+    "s": 0.47,
+    "e": 0.65
    },
    {
     "w": "says:",
-    "s": 0.81,
-    "e": 1.07
+    "s": 0.65,
+    "e": 0.91
    },
    {
     "w": "your",
-    "s": 1.07,
-    "e": 1.39
+    "s": 0.91,
+    "e": 1.31
    },
    {
     "w": "own",
-    "s": 1.39,
+    "s": 1.31,
     "e": 1.69
    },
    {
     "w": "mask",
     "s": 1.69,
-    "e": 2.05
+    "e": 2.17
    },
    {
     "w": "first.",
-    "s": 2.05,
-    "e": 2.39
+    "s": 2.17,
+    "e": 2.65
    },
    {
     "w": "Even",
-    "s": 2.97,
-    "e": 3.19
+    "s": 3.11,
+    "e": 3.23
    },
    {
     "w": "before",
-    "s": 3.19,
-    "e": 3.55
+    "s": 3.23,
+    "e": 3.63
    },
    {
     "w": "your",
-    "s": 3.55,
-    "e": 3.73
+    "s": 3.63,
+    "e": 3.81
    },
    {
     "w": "child's.",
-    "s": 3.73,
-    "e": 4.59
+    "s": 3.81,
+    "e": 4.27
    }
   ],
   "heard": "That's why the crew says your own mask first. Even before your child's.",
