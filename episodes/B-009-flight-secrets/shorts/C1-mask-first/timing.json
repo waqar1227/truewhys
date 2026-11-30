@@ -3,519 +3,525 @@
   "id": "H1",
   "chapter": 0,
   "text": "If the oxygen masks drop at thirty-five thousand feet, you might have thirty seconds.",
-  "dur": 5.419,
+  "dur": 4.97,
   "words": [
    {
     "w": "If",
     "s": 0.0,
-    "e": 0.14
+    "e": 0.12
    },
    {
     "w": "the",
-    "s": 0.14,
-    "e": 0.28
+    "s": 0.12,
+    "e": 0.26
    },
    {
     "w": "oxygen",
-    "s": 0.28,
-    "e": 0.72
+    "s": 0.26,
+    "e": 0.68
    },
    {
     "w": "masks",
-    "s": 0.72,
-    "e": 1.28
+    "s": 0.68,
+    "e": 1.04
    },
    {
     "w": "drop",
-    "s": 1.28,
-    "e": 1.68
+    "s": 1.04,
+    "e": 1.38
    },
    {
     "w": "at",
-    "s": 1.68,
-    "e": 1.9
+    "s": 1.38,
+    "e": 1.6
    },
    {
     "w": "thirty-five",
-    "s": 1.9,
-    "e": 2.58
+    "s": 1.6,
+    "e": 2.04
    },
    {
     "w": "thousand",
-    "s": 2.58,
-    "e": 2.94
+    "s": 2.04,
+    "e": 2.3
    },
    {
     "w": "feet,",
-    "s": 2.94,
-    "e": 3.4
+    "s": 2.3,
+    "e": 2.66
    },
    {
     "w": "you",
-    "s": 3.9,
-    "e": 3.96
+    "s": 3.04,
+    "e": 3.08
    },
    {
     "w": "might",
-    "s": 3.96,
-    "e": 4.12
+    "s": 3.08,
+    "e": 3.26
    },
    {
     "w": "have",
-    "s": 4.12,
-    "e": 4.36
+    "s": 3.26,
+    "e": 3.72
    },
    {
     "w": "thirty",
-    "s": 4.36,
-    "e": 4.68
+    "s": 3.72,
+    "e": 4.12
    },
    {
     "w": "seconds.",
-    "s": 4.68,
-    "e": 5.12
+    "s": 4.12,
+    "e": 4.66
    }
   ],
-  "heard": "If the oxygen masks drop at thirty -five thousand feet, you might have thirty seconds."
+  "heard": "If the oxygen masks drop at thirty -five thousand feet, you might have thirty seconds.",
+  "match": 0.897
  },
  {
   "id": "L01",
   "chapter": 0,
   "text": "That's why the crew says: your own mask first. Even before your child's.",
-  "dur": 4.84,
+  "dur": 4.77,
   "words": [
    {
     "w": "That's",
-    "s": 0.0,
-    "e": 0.26
+    "s": 0.03,
+    "e": 0.35
    },
    {
     "w": "why",
-    "s": 0.26,
-    "e": 0.44
+    "s": 0.35,
+    "e": 0.47
    },
    {
     "w": "the",
-    "s": 0.44,
-    "e": 0.6
+    "s": 0.47,
+    "e": 0.63
    },
    {
     "w": "crew",
-    "s": 0.6,
-    "e": 0.82
+    "s": 0.63,
+    "e": 0.81
    },
    {
     "w": "says:",
-    "s": 0.82,
-    "e": 1.16
+    "s": 0.81,
+    "e": 1.07
    },
    {
     "w": "your",
-    "s": 1.16,
-    "e": 1.74
+    "s": 1.07,
+    "e": 1.39
    },
    {
     "w": "own",
-    "s": 1.74,
-    "e": 2.0
+    "s": 1.39,
+    "e": 1.69
    },
    {
     "w": "mask",
-    "s": 2.0,
-    "e": 2.36
+    "s": 1.69,
+    "e": 2.05
    },
    {
     "w": "first.",
-    "s": 2.36,
-    "e": 2.92
+    "s": 2.05,
+    "e": 2.39
    },
    {
     "w": "Even",
-    "s": 3.38,
-    "e": 3.5
+    "s": 2.97,
+    "e": 3.19
    },
    {
     "w": "before",
-    "s": 3.5,
-    "e": 3.84
+    "s": 3.19,
+    "e": 3.55
    },
    {
     "w": "your",
-    "s": 3.84,
-    "e": 4.04
+    "s": 3.55,
+    "e": 3.73
    },
    {
     "w": "child's.",
-    "s": 4.04,
-    "e": 4.76
+    "s": 3.73,
+    "e": 4.59
    }
   ],
-  "heard": "That's why the crew says your own mask first. Even before your child's."
+  "heard": "That's why the crew says your own mask first. Even before your child's.",
+  "match": 1.0
  },
  {
   "id": "L02",
   "chapter": 0,
   "text": "The air is so thin, your brain runs short of oxygen fast. And you don't feel it. You can even feel calm and happy.",
-  "dur": 7.918,
+  "dur": 7.14,
   "words": [
    {
     "w": "The",
     "s": 0.0,
-    "e": 0.14
+    "e": 0.12
    },
    {
     "w": "air",
-    "s": 0.14,
-    "e": 0.4
+    "s": 0.12,
+    "e": 0.36
    },
    {
     "w": "is",
-    "s": 0.4,
-    "e": 0.58
+    "s": 0.36,
+    "e": 0.56
    },
    {
     "w": "so",
-    "s": 0.58,
-    "e": 0.88
+    "s": 0.56,
+    "e": 0.76
    },
    {
     "w": "thin,",
-    "s": 0.88,
-    "e": 1.36
+    "s": 0.76,
+    "e": 1.14
    },
    {
     "w": "your",
-    "s": 1.66,
-    "e": 1.74
+    "s": 1.5,
+    "e": 1.6
    },
    {
     "w": "brain",
-    "s": 1.74,
-    "e": 2.12
+    "s": 1.6,
+    "e": 1.78
    },
    {
     "w": "runs",
-    "s": 2.12,
-    "e": 2.5
+    "s": 1.78,
+    "e": 1.96
    },
    {
     "w": "short",
-    "s": 2.5,
-    "e": 2.84
+    "s": 1.96,
+    "e": 2.2
    },
    {
     "w": "of",
-    "s": 2.84,
-    "e": 2.98
+    "s": 2.2,
+    "e": 2.32
    },
    {
     "w": "oxygen",
-    "s": 2.98,
-    "e": 3.44
+    "s": 2.32,
+    "e": 2.72
    },
    {
     "w": "fast.",
-    "s": 3.44,
-    "e": 3.9
+    "s": 2.72,
+    "e": 3.2
    },
    {
     "w": "And",
-    "s": 4.52,
-    "e": 4.62
+    "s": 3.84,
+    "e": 4.0
    },
    {
     "w": "you",
-    "s": 4.62,
-    "e": 4.74
+    "s": 4.0,
+    "e": 4.18
    },
    {
     "w": "don't",
-    "s": 4.74,
-    "e": 5.04
+    "s": 4.18,
+    "e": 4.36
    },
    {
     "w": "feel",
-    "s": 5.04,
-    "e": 5.18
+    "s": 4.36,
+    "e": 4.52
    },
    {
     "w": "it.",
-    "s": 5.18,
-    "e": 5.44
+    "s": 4.52,
+    "e": 4.74
    },
    {
     "w": "You",
-    "s": 5.92,
-    "e": 6.02
+    "s": 5.12,
+    "e": 5.24
    },
    {
     "w": "can",
-    "s": 6.02,
-    "e": 6.16
+    "s": 5.24,
+    "e": 5.34
    },
    {
     "w": "even",
-    "s": 6.16,
-    "e": 6.4
+    "s": 5.34,
+    "e": 5.52
    },
    {
     "w": "feel",
-    "s": 6.4,
-    "e": 6.68
+    "s": 5.52,
+    "e": 5.76
    },
    {
     "w": "calm",
-    "s": 6.68,
-    "e": 7.12
+    "s": 5.76,
+    "e": 6.24
    },
    {
     "w": "and",
-    "s": 7.12,
-    "e": 7.34
+    "s": 6.24,
+    "e": 6.44
    },
    {
     "w": "happy.",
-    "s": 7.34,
-    "e": 7.64
+    "s": 6.44,
+    "e": 6.9
    }
   ],
-  "heard": "The air is so thin, your brain runs short of oxygen fast. And you don't feel it. You can even feel calm and happy."
+  "heard": "The air is so thin, your brain runs short of oxygen fast. And you don't feel it. You can even feel calm and happy.",
+  "match": 1.0
  },
  {
   "id": "L03",
   "chapter": 0,
   "text": "Help someone else first, fumble with the strap, and you could both pass out.",
-  "dur": 4.285,
+  "dur": 4.13,
   "words": [
    {
     "w": "Help",
-    "s": 0.0,
-    "e": 0.22
+    "s": 0.05,
+    "e": 0.25
    },
    {
     "w": "someone",
-    "s": 0.22,
-    "e": 0.54
+    "s": 0.25,
+    "e": 0.55
    },
    {
     "w": "else",
-    "s": 0.54,
-    "e": 0.76
+    "s": 0.55,
+    "e": 0.73
    },
    {
     "w": "first,",
-    "s": 0.76,
-    "e": 1.22
+    "s": 0.73,
+    "e": 1.19
    },
    {
     "w": "fumble",
-    "s": 1.5,
-    "e": 1.8
+    "s": 1.55,
+    "e": 1.77
    },
    {
     "w": "with",
-    "s": 1.8,
-    "e": 2.1
+    "s": 1.77,
+    "e": 2.01
    },
    {
     "w": "the",
-    "s": 2.1,
-    "e": 2.22
+    "s": 2.01,
+    "e": 2.09
    },
    {
     "w": "strap,",
-    "s": 2.22,
-    "e": 2.6
+    "s": 2.09,
+    "e": 2.45
    },
    {
     "w": "and",
-    "s": 2.86,
-    "e": 2.94
+    "s": 2.81,
+    "e": 2.99
    },
    {
     "w": "you",
-    "s": 2.94,
-    "e": 3.08
+    "s": 2.99,
+    "e": 3.09
    },
    {
     "w": "could",
-    "s": 3.08,
-    "e": 3.24
+    "s": 3.09,
+    "e": 3.23
    },
    {
     "w": "both",
-    "s": 3.24,
-    "e": 3.48
+    "s": 3.23,
+    "e": 3.43
    },
    {
     "w": "pass",
-    "s": 3.48,
-    "e": 3.84
+    "s": 3.43,
+    "e": 3.65
    },
    {
     "w": "out.",
-    "s": 3.84,
-    "e": 4.14
+    "s": 3.65,
+    "e": 3.95
    }
   ],
-  "heard": "Help someone else first, fumble with the strap, and you could both pass out."
+  "heard": "Help someone else first, fumble with the strap, and you could both pass out.",
+  "match": 1.0
  },
  {
   "id": "L04",
   "chapter": 0,
   "text": "Mask on first, and you have all the time you need to help them.",
-  "dur": 3.694,
+  "dur": 3.51,
   "words": [
    {
     "w": "Mask",
     "s": 0.0,
-    "e": 0.38
+    "e": 0.3
    },
    {
     "w": "on",
-    "s": 0.38,
-    "e": 0.58
+    "s": 0.3,
+    "e": 0.48
    },
    {
     "w": "first,",
-    "s": 0.58,
-    "e": 0.94
+    "s": 0.48,
+    "e": 0.8
    },
    {
     "w": "and",
-    "s": 1.38,
-    "e": 1.54
+    "s": 1.12,
+    "e": 1.34
    },
    {
     "w": "you",
-    "s": 1.54,
-    "e": 1.66
+    "s": 1.34,
+    "e": 1.46
    },
    {
     "w": "have",
-    "s": 1.66,
-    "e": 1.82
+    "s": 1.46,
+    "e": 1.58
    },
    {
     "w": "all",
-    "s": 1.82,
-    "e": 2.08
+    "s": 1.58,
+    "e": 1.86
    },
    {
     "w": "the",
-    "s": 2.08,
-    "e": 2.28
+    "s": 1.86,
+    "e": 2.02
    },
    {
     "w": "time",
-    "s": 2.28,
-    "e": 2.58
+    "s": 2.02,
+    "e": 2.24
    },
    {
     "w": "you",
-    "s": 2.58,
-    "e": 2.78
+    "s": 2.24,
+    "e": 2.4
    },
    {
     "w": "need",
-    "s": 2.78,
-    "e": 2.98
+    "s": 2.4,
+    "e": 2.62
    },
    {
     "w": "to",
-    "s": 2.98,
-    "e": 3.14
+    "s": 2.62,
+    "e": 2.78
    },
    {
     "w": "help",
-    "s": 3.14,
-    "e": 3.3
+    "s": 2.78,
+    "e": 2.92
    },
    {
     "w": "them.",
-    "s": 3.3,
-    "e": 3.56
+    "s": 2.92,
+    "e": 3.38
    }
   ],
-  "heard": "Mask on first, and you have all the time you need to help them."
+  "heard": "Mask on first, and you have all the time you need to help them.",
+  "match": 1.0
  },
  {
   "id": "L05",
   "chapter": 0,
   "text": "Then the pilots dive down to thicker air. Thirty seconds was all you needed.",
-  "dur": 4.777,
+  "dur": 4.84,
   "words": [
    {
     "w": "Then",
-    "s": 0.0,
-    "e": 0.16
+    "s": 0.08,
+    "e": 0.26
    },
    {
     "w": "the",
-    "s": 0.16,
-    "e": 0.28
+    "s": 0.26,
+    "e": 0.52
    },
    {
     "w": "pilots",
-    "s": 0.28,
-    "e": 0.64
+    "s": 0.52,
+    "e": 0.78
    },
    {
     "w": "dive",
-    "s": 0.64,
-    "e": 0.98
+    "s": 0.78,
+    "e": 1.06
    },
    {
     "w": "down",
-    "s": 0.98,
-    "e": 1.36
+    "s": 1.06,
+    "e": 1.34
    },
    {
     "w": "to",
-    "s": 1.36,
-    "e": 1.58
+    "s": 1.34,
+    "e": 1.48
    },
    {
     "w": "thicker",
-    "s": 1.58,
-    "e": 1.82
+    "s": 1.48,
+    "e": 1.68
    },
    {
     "w": "air.",
-    "s": 1.82,
-    "e": 2.26
+    "s": 1.68,
+    "e": 2.0
    },
    {
     "w": "Thirty",
-    "s": 2.82,
-    "e": 3.0
+    "s": 2.92,
+    "e": 3.24
    },
    {
     "w": "seconds",
-    "s": 3.0,
-    "e": 3.46
+    "s": 3.24,
+    "e": 3.62
    },
    {
     "w": "was",
-    "s": 3.46,
-    "e": 3.72
+    "s": 3.62,
+    "e": 3.98
    },
    {
     "w": "all",
-    "s": 3.72,
-    "e": 4.02
+    "s": 3.98,
+    "e": 4.24
    },
    {
     "w": "you",
-    "s": 4.02,
-    "e": 4.26
+    "s": 4.24,
+    "e": 4.42
    },
    {
     "w": "needed.",
-    "s": 4.26,
-    "e": 4.56
+    "s": 4.42,
+    "e": 4.66
    }
   ],
-  "heard": "Then the pilots dive down to thicker air. Thirty seconds was all you needed."
+  "heard": "Then the pilots dive down to thicker air. Thirty seconds was all you needed.",
+  "match": 1.0
  }
 ]

@@ -58,3 +58,6 @@
 {"day": "2026-11-30", "t": "08:05", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "B-009-flight-secrets", "take": "ch6_L01_c5b1b6", "chars": 2206, "ok": true, "acct": "A"}
 {"day": "2026-11-30", "t": "08:05", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "B-009-flight-secrets", "take": "ch6_L05_2b3070", "chars": 1792, "ok": true, "acct": "B"}
 {"day": "2026-11-30", "t": "08:05", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "B-009-flight-secrets", "take": "ch6_L07_645018", "chars": 2090, "ok": true, "acct": "B"}
+{"day": "2026-11-30", "t": "08:06", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-mask-first", "take": "ch0_H1_3ca451", "chars": 1871, "ok": true, "acct": "A"}
+{"day": "2026-11-30", "t": "08:06", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-mask-first", "take": "ch0_L02_b2a1f2", "chars": 1893, "ok": true, "acct": "B"}
+{"day": "2026-11-30", "t": "08:06", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-mask-first", "take": "ch0_L04_893fb8", "chars": 1852, "ok": true, "acct": "A"}
