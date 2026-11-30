@@ -11,7 +11,7 @@ Tue 1 Dec L4-C1 coins · FRI 4 Dec L5 toast/shoelaces · Sat 5 L5-C1 toast · Tu
 FRI 18 Dec L6 brain glitches · Sat 19 L6-C1 phantom buzz · Tue 22 A-030 Christmas lights · Sat 26 A-027 reindeer · Tue 29 A-031 ball drop ·
 FRI 1 Jan L7 cats vs dogs · Sat 2 L7-C1 puppy eyes · Tue 5 L5-C2 spaghetti · Sat 9 A-032 bubble wrap · Tue 12 L4-C2 stop signs ·
 FRI 15 Jan L8 accidental inventions · Sat 16 L8-C1 microwave candy · Tue 19 A-033 plane ashtray (AI Yes) · Sat 23 A-022 padlock · Tue 26 A-019 ambulance ·
-FRI 29 Jan L9 (in production) · Sat 30 L9-C1 · Tue 2 Feb A-023 foot asleep · Sat 6 A-034 bell · Tue 9 A-024 microwave mesh ·
+FRI 29 Jan L9 flight secrets ✓XD-bFzgixPw · Sat 30 L9-C1 (voice re-take 1 Dec) · Tue 2 Feb A-023 foot asleep · Sat 6 A-034 bell · Tue 9 A-024 microwave mesh ·
 FRI 12 Feb L10 (in production) · Sat 13 L10-C1 · Tue 16 A-017 cloudy ice · Sat 20 A-010 wrinkly fingers · Tue 23 A-016 onions.
 BUFFER END Tue 23 Feb 2027 (~85 days) → 30-DAY BUFFER: start NOTHING new until the last post is < 30 days away (≈ 24 Jan). Next empty slots then: FRI 26 Feb (L11 long) · Sat 27 Feb · Tue 2 Mar · Sat 6 Mar …
 IN PRODUCTION (22 Nov): Mon 7 Dec 17:00 L5 + teaser post (own session session_01BQj2DeXWy7q3QfcuAZWsgi) · Tue 8 + Thu 10 Dec 18:00 L5 cut Shorts (L5 session).

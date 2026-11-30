@@ -99,6 +99,7 @@ Unsure → **Yes** (disclosing never hurts reach or money; a missing disclosure 
 | YL5gMoQVH7w | B-003-pirate-myths/C9 | How Pirate Crews Could Vote Out Their Captain | T | **No** |
 | WXXfBNNTtJ0 | A-035-paper-moon | Fold Paper 42 Times and It Would Reach the Moon 🌕 | R | **Yes** (realistic CG paper macros, city, Earth/Moon, corridor could pass for real footage; unsure → Yes) |
 | ka5Lt5BxeYE | A-036-knuckle-test | This Doctor Cracked One Hand 36,500 Times to Test a Myth 🖐️ | T | **No** (clearly animated toon sets + 2D cartoon cast; real doctor not drawn; generic TTS; real-instrument music) |
+| XD-bFzgixPw | B-009-flight-secrets | Why Planes Dim the Lights to Land (and 6 More Flight Secrets) ✈️ | T | **No** (stylised toon 3D sets + 2D cartoon cast; generic TTS; real-instrument music) |
 
 ## Second check, 19 Nov 2026 (owner: "double check ... I just not want any trouble")
 - Re-read YouTube Help 14328491 + "How this content was made" 15447836: no 2026 change; disclosure is for content that **seems realistic**;

@@ -39,7 +39,7 @@ long = {
  "ai_disclosure": AI}
 (EP / "upload_meta.json").write_text(json.dumps(long, indent=1, ensure_ascii=False))
 SH = {
- "C1": ("C1-mask-first", "Why You Put Your Own Oxygen Mask On First ✈️",
+ "C1": ("C1-mask-first", "The 30-Second Reason You Put Your Own Mask On First ✈️",
         "At 35,000 feet, a loss of cabin pressure can leave you only 30 seconds to a minute of clear thinking, and you often don't feel it coming. "
         "That's why the crew says: your own mask first, then help others.\n\n"
         "Full video (7 strange things on every flight, explained): {LONG_URL}\n\n"

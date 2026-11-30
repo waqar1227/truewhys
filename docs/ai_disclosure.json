@@ -588,5 +588,13 @@
   "style": "T: 3D toon sets (Blender/Cycles on Kaggle) + 2D cast v2.2",
   "synthetic": false,
   "reason": "No by the docs/ai_disclosure.md test: clearly animated 3D toon sets with 2D cartoon characters; no photoreal people, places or events; the real doctor from the study is not drawn or named on screen (an original cartoon stand-in); no real footage, no voice clone (generic Gemini TTS narrator), real-instrument CC BY music. 29 Nov 2026."
+ },
+ "XD-bFzgixPw": {
+  "episode": "B-009",
+  "title": "Why Planes Dim the Lights to Land (and 6 More Flight Secrets) ✈️",
+  "style": "T: 3D toon plates (Blender/Cycles on Kaggle) + 2D cast v2.2",
+  "synthetic": false,
+  "reason": "No by the docs/ai_disclosure.md test: stylised toon 3D sets + 2D cartoon cast, generic prebuilt TTS voice imitating no real person, real-instrument library music; no realistic people, places or events, no real footage.",
+  "decided": "2026-11-30"
  }
 }

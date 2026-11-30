@@ -1231,5 +1231,7 @@ if __name__ == "__main__":
             V.still(float(t), str(EP / f"animatic/big_{t}.jpg"), 0.5)
     elif cmd == "animatic":
         V.render(str(EP / "animatic/animatic.mp4"), crf=30, preset="veryfast")
+    elif cmd == "plan":                      # shots.json for tools/make_srt.py (SRT upload)
+        (EP / "shots.json").write_text(json.dumps(V.plan(), indent=1, ensure_ascii=False)); print(EP / "shots.json")
     elif cmd == "render":
         V.render(str(EP / "final/B-009.mp4"))
