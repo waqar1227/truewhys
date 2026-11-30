@@ -1,6 +1,6 @@
 # B-009 (L9) — Why Planes Dim the Lights to Land (and 6 More Flight Secrets) ✈️
 
-- **Type:** B long video, ~6.5 min, **Style F + cast v2.2 + new lib/flat_flight.py**, 1920×1080, CPU final (Style F rule). Slot **Sat 2 Jan 2027 17:00 UTC**.
+- **Type:** B long video, ~6.5 min, **Style T (3D toon plates from lib/sets9.py rendered on Kaggle + cast v2.2 composited; diagrams from lib/flat_flight.py)**, 1920×1080. Slot **Fri 29 Jan 2027 14:00 UTC** (owner new plan 30 Nov).
 - **Studio pattern (research/studio_patterns_2026-11-25.md): 2, counter-intuitive "Why"** — a peculiar rule with a hidden reason, one vivid number
   (90 seconds, 873 people in 78 s, 30 seconds of clear thinking). Owner's proposed idea #2 ("Why Planes Make You Do 7 Strange Things").
   L8 (B-008) uses pattern 1 (accidental inventions), so L9 tests pattern 2 → the two long videos compare patterns.
@@ -22,7 +22,7 @@
   minute; last line returns to the same dark cabin ("Nobody's trying to help you sleep").
 - **Retention beats:** a new strange thing every ~50 s, each with a twist (ship words, mosquito buzz, 873 people in 78 s, the hole saves the middle pane,
   salt 20–30 % weaker + tomato juice, the calm feeling of hypoxia, eyes already ready), the progress strip, and the cold-open question held to the end.
-- **Cut Short (re-composed vertical, own hook):** C1 mask first — "Why You Put Your Own Oxygen Mask On First ✈️" (Thu 7 Jan 18:00 UTC). Spares: C2 tomato juice,
+- **Cut Short (re-composed vertical, own hook):** C1 mask first — "Why You Put Your Own Oxygen Mask On First ✈️" (Sat 30 Jan 2027 13:00 UTC). Spares: C2 tomato juice,
   C3 window hole, C4 90 seconds.
 - **Evidence-based change vs L7/L8:** L6 had no reason to stay to the end; L7 added a scoreboard. L9 keeps the open loop (the cold-open answer is the last
   item) and adds a journey structure (natural order, no "list fatigue"). Sets: night cabin, gate at sunrise with jet bridge, ramp with trucks, cockpit at
