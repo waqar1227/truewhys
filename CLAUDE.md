@@ -119,18 +119,19 @@ Never copy their videos, titles, characters or art. Current rules only; older/re
   Style R test (every 2 weeks): MPFB 2 humans (stylised) + Quaternius animations (CC0), plain studio backdrop in our colours, Kaggle.
   **Style R sample cast sheet APPROVED by the owner (15 Nov)**: docs/audit/review/style_r_cast_sheet.jpg + docs/audit/style_r/README.md (branch claude/zen-knuth-ypcfhk).
   **Cast v2.1 sheet APPROVED by the owner (15 Nov): library/cast/cast_v2_sheet.jpg, lib/cast2.py. Use it for all new videos.** D2 approved (end card, above); D4 decided (posted videos stay); D1 + D5 acted on via the audit (owner: follow the audit strictly).
-- **WEEKLY PLAN + 1-MONTH BUFFER (owner 21 + 22 Nov 2026):** exactly **5 videos a week: 1 long episode + 4 Shorts** (1 or 2 cut from that week's
+- **WEEKLY PLAN + 1-MONTH BUFFER (owner 21 + 22 Nov 2026):** (old 5/week plan replaced, see NEW PLAN below) (1 or 2 cut from that week's
   long, the rest standalone Shorts on **trending topics**). Nothing more. **Max one post per day; 2 days a week with no post.** Owner 22 Nov: "I just
   not need the many, but I need the high quality": highest quality, highest engagement, **first 3 seconds the most engaging part**, re-check the
   characters (arms, left/right turns) and the QA gate. Week shape (from research 22 Nov, audience US/UK/PH/CA/AU, docs/posting_times.md):
-  **(owner 26 Nov, applies from 1 Dec 2026; calendar rescheduled 26 Nov)** long **Sat 17:00 UTC**; Shorts **Sun, Tue, Thu, Fri 18:00 UTC**; Mon + Wed free; ≥ 23 h between any two posts. **30-DAY BUFFER (owner 29 Nov 2026, replaces the 37-day rolling buffer):** keep exactly ~30 days of content scheduled ahead, no more.
+  **NEW PLAN (owner 30 Nov 2026, replaces 5/week; calendar rescheduled 30 Nov):** Shorts **Tue + Sat 18:00 Pakistan (13:00 UTC)**; long episode
+  **every 2nd Friday 19:00 Pakistan (14:00 UTC)**, long Fridays: 4 Dec, 18 Dec, 1 Jan, 15 Jan, 29 Jan, 12 Feb … Week A = 2 standalone Shorts; week B = long +
+  its cut Short on the Saturday (or a standalone), 3 posts. 1–2 cut Shorts per long (2nd cut on a later Tue/Sat). **30-DAY BUFFER (owner 29 Nov 2026, replaces the 37-day rolling buffer):** keep exactly ~30 days of content scheduled ahead, no more.
   Finish videos already in production, but start NO new video while the last scheduled post is 30+ days away. When it drops below 30 days,
-  make ONE new video for the next empty slot in calendar order (Sat long / Sun-Tue-Thu-Fri Shorts, 1 long + 4 Shorts a week); the twice-weekly heartbeat
+  make ONE new video for the next empty slot in calendar order (NEW PLAN: Tue/Sat Shorts, long every 2nd Friday); the twice-weekly heartbeat
   checks this (days from today to the last scheduled post) and starts only what is needed (long → own fresh session). **Never change a video that is already scheduled**, with ONE
   exception (owner 22 Nov): **trend swap** — when a topic is going viral (a competitor's video exploding, a big news/game/sport moment), make our own
   original Short on it and publish it the SAME day (publishAt ≥ 1 h after upload); if a video is already scheduled that day, move that one to the
-  next free slot at the end of the schedule (tools/yt_reschedule.py). Still max one post per day and strictly 4 Shorts + 1 long per week;
-  a week with no long video may have 5 Shorts.
+  next free slot at the end of the schedule (tools/yt_reschedule.py). Still max one post per day and the NEW PLAN counts.
 
 ## Uploading and scheduling (owner's standing permission; no owner preview needed)
 - As soon as a video passes QA, upload it with `python lib/youtube.py upload <mp4> <upload_meta.json> <thumb>` (title, description, tags
