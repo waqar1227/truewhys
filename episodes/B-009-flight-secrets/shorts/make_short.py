@@ -197,6 +197,9 @@ if __name__ == "__main__":
     elif cmd == "times":
         V.qa_numbers()
         print(V.sheet(sys.argv[4], times=[float(x) for x in sys.argv[3].split(",")], cols=6, scale=0.2))
+    elif cmd == "plan":                      # shots.json for tools/make_srt.py
+        import json as _j
+        (EP / "shots.json").write_text(_j.dumps(V.plan(), indent=1, ensure_ascii=False)); print(EP / "shots.json")
     elif cmd == "render":
         (EP / "final").mkdir(exist_ok=True)
         V.render(str(EP / f"final/B-009-{SID}.mp4"))

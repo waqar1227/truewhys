@@ -30,5 +30,18 @@ Contact sheets checked: plates (v1 + v2 night row), animatic stills with the rea
       no real footage (docs/ai_disclosure.md test); upload_meta.json + register
 - [x] credits.md, sources.md, upload_meta.json (cat 28, publishAt 2027-01-29T14:00:00Z, new plan owner 30 Nov), chapters from make.py
 
-## C1 mask first (Short) — open
-- [ ] Voice check FAIL (mood contrast 0.92 < 1.0) → re-voice with stronger per-line moods (take 1/3 done 30 Nov, rest after the 1 Dec quota reset), then render, QA, upload Sat 30 Jan 13:00 UTC
+## C1 mask first (Short) — 1 Dec 2026 — PASS
+Re-composed vertical 1080×1920 with its own hook and script (not a crop of L9): vertical 3D toon cabin plates (Kaggle v1: v_row_day_bg/fg, v_sky_clouds) + cast v2.2.
+33.8 s, 19 shots, first cut 1.57 s, longest shot 2.6 s, −14.7 LUFS, H.264/AAC.
+- [x] Frame 1: masks already dropping, Kai + Nia shocked, "30 SECONDS?" (2 words), frame-1 character height 0.60; line 2 raises the stakes ("your own mask first. Even before your child's.")
+- [x] Answer by the end ("Thirty seconds was all you needed"); last shot = frame-1 framing (loop); small Wy ✓ badge in the corner in the last 0.7 s; no end card
+- [x] Stills checked: masks on faces (not in front), Nia's mask goes on at "help them", numbered 1/2 tags, fumble shot with the clock, dive chart; no wrong-side arms or flips
+- [x] Voice: Gemini Achird, 3 scene takes, re-voiced 30 Nov–1 Dec with stronger per-line moods (fast/urgent → slow/firm → whisper → sharp/worried → warm → quiet);
+      first pass FAILED mood contrast (0.92: take loudness matching flattened the whisper/sharp lines), fixed with per-line levels in direction.json "gain_db"
+      (new lib option) → tools/voice_human_check.py **PASS** (contrast 1.2, pitch range 13.8 st, energy sd 2.4 dB; 2 join WARNs at scene boundaries under the cabin bed)
+- [x] Real sound: cabin ambience bed, real mask hiss (spray), seatbelt chime/click, clock tick, wind, real jet, soft impact + "Drums of the Deep" (Kevin MacLeod, CC BY 4.0, credit in the description); 0 WARNING lines
+- [x] No burned-in captions; labels only (30 SECONDS?, 35,000 ft, 30 s, 1/2, THIN AIR, CALM?!, THICKER AIR, 30 SECONDS)
+- [x] Variety: previous upload is L9 itself (Sat 30 Jan follows Fri 29 Jan, a cut Short of it by design); title is not a "Why" ("The 30-Second Reason …"), vertical own staging
+- [x] Thumbnail: final/thumb_v2.jpg (hook frame with the masks dropping + "YOU HAVE 30 SECONDS", not the title word for word)
+- [x] AI disclosure: NO (same reasons as L9); register
+- [x] upload_meta.json: cat 28, playlist Shorts, publishAt 2027-01-30T13:00:00Z (23 h after L9), "Full video" link to L9 filled at upload

@@ -596,5 +596,13 @@
   "synthetic": false,
   "reason": "No by the docs/ai_disclosure.md test: stylised toon 3D sets + 2D cartoon cast, generic prebuilt TTS voice imitating no real person, real-instrument library music; no realistic people, places or events, no real footage.",
   "decided": "2026-11-30"
+ },
+ "4p2E94GpiLE": {
+  "episode": "B-009 C1",
+  "title": "The 30-Second Reason You Put Your Own Mask On First ✈️",
+  "style": "T: vertical 3D toon plates (Kaggle) + 2D cast v2.2",
+  "synthetic": false,
+  "reason": "No by the docs/ai_disclosure.md test: stylised toon 3D cabin + 2D cartoon cast, generic prebuilt TTS voice, real-instrument music; nothing realistic, no real footage.",
+  "decided": "2026-12-01"
  }
 }
