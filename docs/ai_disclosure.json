@@ -604,5 +604,21 @@
   "synthetic": false,
   "reason": "No by the docs/ai_disclosure.md test: stylised toon 3D cabin + 2D cartoon cast, generic prebuilt TTS voice, real-instrument music; nothing realistic, no real footage.",
   "decided": "2026-12-01"
+ },
+ "bWbn2fX5fPs": {
+  "episode": "B-010",
+  "title": "This Drop Takes 10 Years to Fall (and Nobody Has Ever Seen It) 💧",
+  "style": "F: flat 2D 'Slow Light' (lib/flat_pitch.py) + cast v2.2",
+  "synthetic": false,
+  "reason": "No by the docs/ai_disclosure.md test: flat 2D cartoon (code-drawn stand-ins, props, sets), generic prebuilt TTS voice imitating no one, real CC0 SFX + licensed real-instrument music; nothing realistic, no real footage.",
+  "decided": "2026-12-01"
+ },
+ "WrvjIFGQsoU": {
+  "episode": "B-010 C1",
+  "title": "He Waited 52 Years to See One Drop Fall 💧",
+  "style": "F: vertical flat 2D + cast v2.2",
+  "synthetic": false,
+  "reason": "No by the docs/ai_disclosure.md test: flat 2D cartoon (code-drawn stand-ins, props, sets), generic prebuilt TTS voice imitating no one, real CC0 SFX + licensed real-instrument music; nothing realistic, no real footage.",
+  "decided": "2026-12-01"
  }
 }

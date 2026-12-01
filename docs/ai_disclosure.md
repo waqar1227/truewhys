@@ -101,6 +101,8 @@ Unsure → **Yes** (disclosing never hurts reach or money; a missing disclosure 
 | ka5Lt5BxeYE | A-036-knuckle-test | This Doctor Cracked One Hand 36,500 Times to Test a Myth 🖐️ | T | **No** (clearly animated toon sets + 2D cartoon cast; real doctor not drawn; generic TTS; real-instrument music) |
 | XD-bFzgixPw | B-009-flight-secrets | Why Planes Dim the Lights to Land (and 6 More Flight Secrets) ✈️ | T | **No** (stylised toon 3D sets + 2D cartoon cast; generic TTS; real-instrument music) |
 | 4p2E94GpiLE | B-009-flight-secrets C1 | The 30-Second Reason You Put Your Own Mask On First ✈️ | T | **No** (cut Short of L9: toon cabin + 2D cast; generic TTS; real-instrument music) |
+| bWbn2fX5fPs | B-010-pitch-drop | This Drop Takes 10 Years to Fall (and Nobody Has Ever Seen It) 💧 | F | **No** (flat 2D cartoon stand-ins; generic TTS; real SFX + real-instrument music) |
+| WrvjIFGQsoU | B-010-pitch-drop C1 | He Waited 52 Years to See One Drop Fall 💧 | F | **No** (cut Short of L10, flat 2D; generic TTS; real music) |
 
 ## Second check, 19 Nov 2026 (owner: "double check ... I just not want any trouble")
 - Re-read YouTube Help 14328491 + "How this content was made" 15447836: no 2026 change; disclosure is for content that **seems realistic**;
