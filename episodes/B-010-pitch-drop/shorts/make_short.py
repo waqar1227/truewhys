@@ -60,8 +60,6 @@ def c_shower(g, c):
     rig(g, RX + 160, RB, 1.0, c.gt, stretch=0.96, beads=5)
     x = 380 - 300 * clamp(c.t / 2.0)
     char2(g, "john_mid", x, 1700, 1000, "sleepy", "down", "hold", t=c.gt, view="3q", flip=True)
-    with g.at(x, 1700 - 0.62 * 1000):
-        g.path("M-110 -20 Q0 40 110 -20 L100 60 Q0 100 -100 60 Z", "#F4F1EA", INK, lw=6)
     with g.screen():
         calendar(g, 830, 300, "SUNDAY", "1979")
 
@@ -85,7 +83,7 @@ def c_keeper(g, c):
     else:
         with g.screen():
             calendar(g, 830, 300, "MONDAY", "1979")
-        bead_counter(g, 230, 1820, 6, clamp((c.t - tw(c, "1979")) / 0.4), r=22, label=False)
+        bead_counter(g, 310, 1820, 6, clamp((c.t - tw(c, "1979")) / 0.4), r=22, label=False)
 
 
 def c_expo(g, c):
@@ -123,7 +121,7 @@ def c_storm(g, c):
 def c_end(g, c):
     c_hook(g, c, end=True)
     if on(c, "right") > 0:
-        bead_counter(g, 200, 1830, 9, 1.0, r=24, label=False, a=on(c, "right"))
+        bead_counter(g, 310, 1830, 9, 1.0, r=22, label=False, a=on(c, "right"))
 
 
 def build():
