@@ -70,3 +70,11 @@
 {"day": "2026-11-30", "t": "08:07", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch4_T06_087440", "chars": 1874, "ok": false, "acct": "A"}
 {"day": "2026-12-01", "t": "08:03", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-mask-first", "take": "ch0_L02_1cbf6a", "chars": 1643, "ok": true, "acct": "B"}
 {"day": "2026-12-01", "t": "08:03", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-mask-first", "take": "ch0_L04_2609d7", "chars": 1637, "ok": true, "acct": "A"}
+{"day": "2026-12-01", "t": "08:04", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "B-010-pitch-drop", "take": "ch4_T06_087440", "chars": 1874, "ok": true, "acct": "B"}
+{"day": "2026-12-01", "t": "08:04", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_H1_3b2b77", "chars": 1519, "ok": true, "acct": "A"}
+{"day": "2026-12-01", "t": "08:05", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_L02_de0d0a", "chars": 1568, "ok": true, "acct": "B"}
+{"day": "2026-12-01", "t": "08:05", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_L05_de49f4", "chars": 1343, "ok": true, "acct": "A"}
+{"day": "2026-12-01", "t": "08:06", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_L02_22a0be", "chars": 1702, "ok": true, "acct": "B"}
+{"day": "2026-12-01", "t": "08:06", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_H1_b6768f", "chars": 1680, "ok": true, "acct": "A"}
+{"day": "2026-12-01", "t": "08:06", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_L02_f37e68", "chars": 1782, "ok": true, "acct": "B"}
+{"day": "2026-12-01", "t": "08:07", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_L05_9c1a22", "chars": 1517, "ok": true, "acct": "A"}

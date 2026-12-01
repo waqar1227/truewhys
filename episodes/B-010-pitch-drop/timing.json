@@ -3813,269 +3813,271 @@
   "id": "T06",
   "chapter": 4,
   "text": "In 2027, the experiment turns one hundred years old. And it proved Parnell right. The black stuff that shatters under a hammer is a liquid.",
-  "dur": 10.424,
+  "dur": 9.61,
   "words": [
    {
     "w": "In",
     "s": 0.0,
-    "e": 0.16
+    "e": 0.18
    },
    {
     "w": "2027,",
-    "s": 0.16,
-    "e": 1.58
+    "s": 0.18,
+    "e": 1.04
    },
    {
     "w": "the",
-    "s": 1.96,
-    "e": 2.06
+    "s": 1.44,
+    "e": 1.58
    },
    {
     "w": "experiment",
-    "s": 2.06,
-    "e": 2.56
+    "s": 1.58,
+    "e": 2.06
    },
    {
     "w": "turns",
-    "s": 2.56,
-    "e": 3.1
+    "s": 2.06,
+    "e": 2.42
    },
    {
     "w": "one",
-    "s": 3.1,
-    "e": 3.38
+    "s": 2.42,
+    "e": 2.76
    },
    {
     "w": "hundred",
-    "s": 3.38,
-    "e": 3.76
+    "s": 2.76,
+    "e": 3.12
    },
    {
     "w": "years",
-    "s": 3.76,
-    "e": 4.04
+    "s": 3.12,
+    "e": 3.36
    },
    {
     "w": "old.",
-    "s": 4.04,
-    "e": 4.46
+    "s": 3.36,
+    "e": 3.64
    },
    {
     "w": "And",
-    "s": 4.96,
-    "e": 5.04
+    "s": 4.08,
+    "e": 4.42
    },
    {
     "w": "it",
-    "s": 5.04,
-    "e": 5.16
+    "s": 4.42,
+    "e": 4.64
    },
    {
     "w": "proved",
-    "s": 5.16,
-    "e": 5.6
+    "s": 4.64,
+    "e": 5.14
    },
    {
     "w": "Parnell",
-    "s": 5.6,
-    "e": 6.1
+    "s": 5.14,
+    "e": 5.54
    },
    {
     "w": "right.",
-    "s": 6.1,
-    "e": 6.48
+    "s": 5.54,
+    "e": 5.82
    },
    {
     "w": "The",
-    "s": 7.08,
-    "e": 7.26
+    "s": 6.24,
+    "e": 6.48
    },
    {
     "w": "black",
-    "s": 7.26,
-    "e": 7.54
+    "s": 6.48,
+    "e": 6.7
    },
    {
     "w": "stuff",
-    "s": 7.54,
-    "e": 7.88
+    "s": 6.7,
+    "e": 6.96
    },
    {
     "w": "that",
-    "s": 7.88,
-    "e": 8.18
+    "s": 6.96,
+    "e": 7.26
    },
    {
     "w": "shatters",
-    "s": 8.18,
-    "e": 8.64
+    "s": 7.26,
+    "e": 7.58
    },
    {
     "w": "under",
-    "s": 8.64,
-    "e": 8.9
+    "s": 7.58,
+    "e": 7.84
    },
    {
     "w": "a",
-    "s": 8.9,
-    "e": 9.1
+    "s": 7.84,
+    "e": 8.02
    },
    {
     "w": "hammer",
-    "s": 9.1,
-    "e": 9.44
+    "s": 8.02,
+    "e": 8.28
    },
    {
     "w": "is",
-    "s": 9.44,
-    "e": 9.76
+    "s": 8.28,
+    "e": 8.8
    },
    {
     "w": "a",
-    "s": 9.76,
-    "e": 9.9
+    "s": 8.8,
+    "e": 9.1
    },
    {
     "w": "liquid.",
-    "s": 9.9,
-    "e": 10.14
+    "s": 9.1,
+    "e": 9.36
    }
   ],
-  "heard": "In 2027, the experiment turns one hundred years old. And it proved Parnell right. The black stuff that shatters under a hammer is a liquid."
+  "heard": "In 2027, the experiment turns one hundred years old. And it proved Parnell right. The black stuff that shatters under a hammer is a liquid.",
+  "match": 1.0
  },
  {
   "id": "T07",
   "chapter": 4,
   "text": "Two men spent their careers waiting for a moment they never got to see. And they kept waiting anyway.",
-  "dur": 6.049,
+  "dur": 6.16,
   "words": [
    {
     "w": "Two",
-    "s": 0.0,
-    "e": 0.2
+    "s": 0.03,
+    "e": 0.27
    },
    {
     "w": "men",
-    "s": 0.2,
-    "e": 0.46
+    "s": 0.27,
+    "e": 0.51
    },
    {
     "w": "spent",
-    "s": 0.46,
-    "e": 0.78
+    "s": 0.51,
+    "e": 0.95
    },
    {
     "w": "their",
-    "s": 0.78,
-    "e": 1.0
+    "s": 0.95,
+    "e": 1.17
    },
    {
     "w": "careers",
-    "s": 1.0,
-    "e": 1.44
+    "s": 1.17,
+    "e": 1.63
    },
    {
     "w": "waiting",
-    "s": 1.44,
-    "e": 1.86
+    "s": 1.63,
+    "e": 2.19
    },
    {
     "w": "for",
-    "s": 1.86,
-    "e": 2.18
+    "s": 2.19,
+    "e": 2.49
    },
    {
     "w": "a",
-    "s": 2.18,
-    "e": 2.32
+    "s": 2.49,
+    "e": 2.59
    },
    {
     "w": "moment",
-    "s": 2.32,
-    "e": 2.6
+    "s": 2.59,
+    "e": 2.75
    },
    {
     "w": "they",
-    "s": 2.6,
-    "e": 2.96
+    "s": 2.75,
+    "e": 2.97
    },
    {
     "w": "never",
-    "s": 2.96,
-    "e": 3.2
+    "s": 2.97,
+    "e": 3.31
    },
    {
     "w": "got",
-    "s": 3.2,
-    "e": 3.44
+    "s": 3.31,
+    "e": 3.55
    },
    {
     "w": "to",
-    "s": 3.44,
-    "e": 3.62
+    "s": 3.55,
+    "e": 3.75
    },
    {
     "w": "see.",
-    "s": 3.62,
-    "e": 3.94
+    "s": 3.75,
+    "e": 3.97
    },
    {
     "w": "And",
-    "s": 4.5,
-    "e": 4.62
+    "s": 4.37,
+    "e": 4.61
    },
    {
     "w": "they",
-    "s": 4.62,
-    "e": 4.78
+    "s": 4.61,
+    "e": 4.85
    },
    {
     "w": "kept",
-    "s": 4.78,
-    "e": 4.96
+    "s": 4.85,
+    "e": 5.05
    },
    {
     "w": "waiting",
-    "s": 4.96,
-    "e": 5.36
+    "s": 5.05,
+    "e": 5.47
    },
    {
     "w": "anyway.",
-    "s": 5.36,
-    "e": 5.76
+    "s": 5.47,
+    "e": 5.91
    }
   ],
-  "heard": "Two men spent their careers waiting for a moment they never got to see. And they kept waiting anyway."
+  "heard": "Two men spent their careers waiting for a moment they never got to see. And they kept waiting anyway.",
+  "match": 1.0
  },
  {
   "id": "T08",
   "chapter": 4,
   "text": "Would you have the patience to watch it? Tell me in the comments.",
-  "dur": 3.465,
+  "dur": 3.45,
   "words": [
    {
     "w": "Would",
-    "s": 0.0,
-    "e": 0.18
+    "s": 0.08,
+    "e": 0.22
    },
    {
     "w": "you",
-    "s": 0.18,
-    "e": 0.32
+    "s": 0.22,
+    "e": 0.44
    },
    {
     "w": "have",
-    "s": 0.32,
-    "e": 0.52
+    "s": 0.44,
+    "e": 0.66
    },
    {
     "w": "the",
-    "s": 0.52,
-    "e": 0.7
+    "s": 0.66,
+    "e": 0.8
    },
    {
     "w": "patience",
-    "s": 0.7,
+    "s": 0.8,
     "e": 1.08
    },
    {
@@ -4086,153 +4088,155 @@
    {
     "w": "watch",
     "s": 1.34,
-    "e": 1.58
+    "e": 1.54
    },
    {
     "w": "it?",
-    "s": 1.58,
-    "e": 1.9
+    "s": 1.54,
+    "e": 1.74
    },
    {
     "w": "Tell",
-    "s": 2.34,
-    "e": 2.38
+    "s": 2.48,
+    "e": 2.6
    },
    {
     "w": "me",
-    "s": 2.38,
-    "e": 2.56
+    "s": 2.6,
+    "e": 2.74
    },
    {
     "w": "in",
-    "s": 2.56,
-    "e": 2.66
+    "s": 2.74,
+    "e": 2.84
    },
    {
     "w": "the",
-    "s": 2.66,
-    "e": 2.8
+    "s": 2.84,
+    "e": 2.92
    },
    {
     "w": "comments.",
-    "s": 2.8,
-    "e": 3.16
+    "s": 2.92,
+    "e": 3.14
    }
   ],
-  "heard": "Would you have the patience to watch it? Tell me in the comments."
+  "heard": "Would you have the patience to watch it? Tell me in the comments.",
+  "match": 1.0
  },
  {
   "id": "T09",
   "chapter": 4,
   "text": "Because right now, in a quiet hallway in Brisbane, a drop is hanging. It could fall tomorrow. Or in five years.",
-  "dur": 7.253,
+  "dur": 8.53,
   "words": [
    {
     "w": "Because",
-    "s": 0.0,
-    "e": 0.2
+    "s": 0.03,
+    "e": 0.35
    },
    {
     "w": "right",
-    "s": 0.2,
-    "e": 0.46
+    "s": 0.35,
+    "e": 0.71
    },
    {
     "w": "now,",
-    "s": 0.46,
-    "e": 0.84
+    "s": 0.71,
+    "e": 1.01
    },
    {
     "w": "in",
-    "s": 0.92,
-    "e": 1.0
+    "s": 1.17,
+    "e": 3.67
    },
    {
     "w": "a",
-    "s": 1.0,
-    "e": 1.14
+    "s": 3.67,
+    "e": 8.51
    },
    {
     "w": "quiet",
-    "s": 1.14,
-    "e": 1.48
+    "s": 8.51,
+    "e": 8.651
    },
    {
     "w": "hallway",
-    "s": 1.48,
-    "e": 1.98
+    "s": 8.651,
+    "e": 8.849
    },
    {
     "w": "in",
-    "s": 1.98,
-    "e": 2.22
+    "s": 8.849,
+    "e": 8.905
    },
    {
     "w": "Brisbane,",
-    "s": 2.22,
-    "e": 2.52
+    "s": 8.905,
+    "e": 9.131
    },
    {
     "w": "a",
-    "s": 2.9,
-    "e": 3.02
+    "s": 9.131,
+    "e": 9.159
    },
    {
     "w": "drop",
-    "s": 3.02,
-    "e": 3.3
+    "s": 9.159,
+    "e": 9.272
    },
    {
     "w": "is",
-    "s": 3.3,
-    "e": 3.5
+    "s": 9.272,
+    "e": 9.329
    },
    {
     "w": "hanging.",
-    "s": 3.5,
-    "e": 3.84
+    "s": 9.329,
+    "e": 9.526
    },
    {
     "w": "It",
-    "s": 4.46,
-    "e": 4.58
+    "s": 9.526,
+    "e": 9.583
    },
    {
     "w": "could",
-    "s": 4.58,
-    "e": 4.72
+    "s": 9.583,
+    "e": 9.724
    },
    {
     "w": "fall",
-    "s": 4.72,
-    "e": 5.02
+    "s": 9.724,
+    "e": 9.837
    },
    {
     "w": "tomorrow.",
-    "s": 5.02,
-    "e": 5.54
+    "s": 9.837,
+    "e": 10.063
    },
    {
     "w": "Or",
-    "s": 6.02,
-    "e": 6.08
+    "s": 10.063,
+    "e": 10.119
    },
    {
     "w": "in",
-    "s": 6.08,
-    "e": 6.26
+    "s": 10.119,
+    "e": 10.176
    },
    {
     "w": "five",
-    "s": 6.26,
-    "e": 6.58
+    "s": 10.176,
+    "e": 10.289
    },
    {
     "w": "years.",
-    "s": 6.58,
-    "e": 6.92
+    "s": 10.289,
+    "e": 10.43
    }
   ],
-  "heard": "Because right now, in a quiet hallway in Brisbane, a drop is hanging. It could fall tomorrow. Or in five years."
+  "heard": "Because right now, in a",
+  "match": 0.385
  }
 ]

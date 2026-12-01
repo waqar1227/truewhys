@@ -1,0 +1,155 @@
+{
+ "verdict": "PASS",
+ "issues": [
+  [
+   "contrast",
+   1.15,
+   "WARN"
+  ],
+  [
+   "join 14.02",
+   {
+    "at": 14.02,
+    "loud_jump_db": 4.61,
+    "floor_jump_db": 0,
+    "pitch_jump_st": 1.26
+   },
+   "WARN"
+  ],
+  [
+   "join 29.41",
+   {
+    "at": 29.41,
+    "loud_jump_db": 3.65,
+    "floor_jump_db": 51.07,
+    "pitch_jump_st": 2.09
+   },
+   "WARN"
+  ]
+ ],
+ "overall": {
+  "dur": 36.16,
+  "speech": 29.11,
+  "f0_median": 150.8,
+  "pitch_std_st": 4.1,
+  "pitch_range_st": 13.42,
+  "mono_longest_s": 0,
+  "mono_frac": 0.0,
+  "rate": 4.13,
+  "rate_cv": 0.157,
+  "pauses_per_min": 28.9,
+  "pause_mean": 0.473,
+  "pause_cv": 0.616,
+  "energy_std_db": 2.04,
+  "dyn_db": 24.81,
+  "clip_frac": 0.0,
+  "clicks": 2,
+  "dropouts": 0,
+  "contrast": 1.15,
+  "line_pitch_sd_st": 2.24,
+  "line_rate_cv": 0.087,
+  "line_loud_sd_db": 0.73,
+  "line_range_sd_st": 1.34,
+  "joins": [
+   {
+    "at": 14.02,
+    "loud_jump_db": 4.61,
+    "floor_jump_db": 0,
+    "pitch_jump_st": 1.26
+   },
+   {
+    "at": 29.41,
+    "loud_jump_db": 3.65,
+    "floor_jump_db": 51.07,
+    "pitch_jump_st": 2.09
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "direction": "whispering, slow, gripped, a tiny comic pause before 'Then'",
+   "dur": 6.9,
+   "f0_med": 124.31490963554343,
+   "pitch_std_st": 3.63,
+   "pitch_range_st": 11.31,
+   "mono_longest_s": 0,
+   "rate": 4.21,
+   "loud_db": -21.97,
+   "pauses": 2,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L01",
+   "direction": "fast, bright, amazed, higher pitch",
+   "dur": 6.42,
+   "f0_med": 143.09003520721413,
+   "pitch_std_st": 3.27,
+   "pitch_range_st": 10.6,
+   "mono_longest_s": 0,
+   "rate": 4.47,
+   "loud_db": -19.65,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L02",
+   "direction": "slow, low and warm, a little sad",
+   "dur": 6.5,
+   "f0_med": 144.93212208229974,
+   "pitch_std_st": 3.95,
+   "pitch_range_st": 11.64,
+   "mono_longest_s": 0,
+   "rate": 3.99,
+   "loud_db": -20.92,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L03",
+   "direction": "faster and louder, exasperated, almost laughing at 'It fell.'",
+   "dur": 4.31,
+   "f0_med": 177.50851236567837,
+   "pitch_std_st": 3.31,
+   "pitch_range_st": 11.17,
+   "mono_longest_s": 0,
+   "rate": 3.91,
+   "loud_db": -20.23,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L04",
+   "direction": "quick then completely flat, quiet deadpan",
+   "dur": 3.53,
+   "f0_med": 170.19849405257736,
+   "pitch_std_st": 4.73,
+   "pitch_range_st": 14.72,
+   "mono_longest_s": 0,
+   "rate": 4.94,
+   "loud_db": -20.17,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L05",
+   "direction": "very soft, slow, intimate whisper, a long pause before 'Waiting.'",
+   "dur": 6.4,
+   "f0_med": 174.22002035957718,
+   "pitch_std_st": 3.97,
+   "pitch_range_st": 12.35,
+   "mono_longest_s": 0,
+   "rate": 3.91,
+   "loud_db": -20.51,
+   "pauses": 3,
+   "weak": 0.0,
+   "same": 0.0
+  }
+ ],
+ "weakest": []
+}
