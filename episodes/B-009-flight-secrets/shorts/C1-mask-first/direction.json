@@ -10,5 +10,13 @@
   "L03": "faster, sharp, worried, louder",
   "L04": "warm, relieved, smiling, unhurried",
   "L05": "quiet, satisfied, knowing, a real pause before 'was all you needed'"
+ },
+ "gain_db": {
+  "H1": 1.5,
+  "L01": 0.0,
+  "L02": -4.0,
+  "L03": 2.0,
+  "L04": -0.5,
+  "L05": -2.5
  }
 }

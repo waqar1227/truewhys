@@ -7,6 +7,7 @@ HUMAN, EMOTIONAL VOICE (owner 27 Nov 2026): direction.json can give every line i
   flatter, the model tends to perform the arc in an ad-lib it adds; the splitter drops the ad-lib, voice_human_check judges it);
   "split": "scenes" (+ "max_takes": 3 or explicit "scenes": [[ids], ...]): consecutive lines with one mood = one request,
   takes are loudness-matched and cut in the pauses so the joins are invisible. Then run tools/voice_human_check.py <ep>.
+  Optional "gain_db": {"L02": -4, "L03": 1.5} sets a per-line level after the matching (whispers quieter, urgent lines louder).
 The API key is injected by the network proxy (header x-goog-api-key) or read from GEMINI_API_KEY.
 Each chapter is read in one take (natural flow), then split into lines with faster-whisper word
 timestamps aligned to the script, and checked: any line whose words don't match is reported.
@@ -350,7 +351,10 @@ def main(ep, chapters):
         ref = float(np.median([v for v in lv.values() if v is not None])) if len(lv) > 1 else None
         for lid, seg in cut.items():
             g = 10 ** ((ref - lv[takemap[lid]]) / 20) if ref is not None and lv[takemap[lid]] is not None else 1.0
-            seg = seg * g
+            # per-line level from direction.json "gain_db" (a mix decision that follows the mood: whisper quieter, sharp line louder),
+            # because take matching + the TTS's own normalisation flatten the loudness between lines (30 Nov 2026, B-009 C1)
+            g *= 10 ** (float(dj.get("gain_db", {}).get(lid, 0.0)) / 20)
+            seg = np.clip(seg * g, -1.0, 1.0)
             f = min(len(seg) // 4, int(0.012 * sr))          # 12 ms fades: no clicks at the cuts
             if f:
                 seg[:f] *= np.linspace(0, 1, f); seg[-f:] *= np.linspace(1, 0, f)
