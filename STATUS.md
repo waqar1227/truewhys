@@ -25,6 +25,7 @@ DONE 25 Nov: L7 B-007 "Cats vs Dogs: Who's Smarter, and Who Loves You More?" UPL
 X-vs-Y format, cat 28) + cut Short C1 "Why Dogs Make Puppy Eyes at You" KnGjNdHW0l4 (Sat 26 Dec 18:00 UTC, SRT, thumb), AI field No, registers.
 OWNER: post the teaser (episodes/B-007-cats-vs-dogs/social/post) Thu 17 Dec; Studio → Related video = L7 (NnTHvcf23Vc) on KnGjNdHW0l4.
 After 20 Dec 17:00: pinned comment (B-007 upload_meta.json pinned_comment; `python lib/youtube.py comment episodes/B-007-cats-vs-dogs/upload_meta.json`).
+After FRI 29 Jan 2027 14:00 UTC: L9 pinned comment (`python lib/youtube.py comment episodes/B-009-flight-secrets/upload_meta.json`); owner pins it in Studio + sets Related video = L9 (XD-bFzgixPw) on L9-C1 (4p2E94GpiLE).
 DONE 25 Nov: A-028 "Why Hot Water Can Crack a Frozen Windshield" 6OXodt-6jFo uploaded (owner request; private + publishAt Sat 28 Nov 18:00 UTC = one-time exception to the posting-days rule, owner 25 Nov), thumb, SRT, AI field No, registers.
 DONE 24 Nov: A-024 sJ8lsYNlHTk scheduled Sat 19 Dec 18:00 UTC (SRT, thumb). DONE 23 Nov: A-025 T3CvD2HqRaE scheduled Mon 23 Nov 16:00 UTC, SRT up.
 DONE 24 Nov: A-026 + A-027 uploaded (private + publishAt, thumbs, SRT, AI field No, registers). Each new Short: renders → `make.py render renders` → QA → thumb → upload → SRT → registers.
