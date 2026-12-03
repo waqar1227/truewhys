@@ -1,14 +1,14 @@
 # STATUS (read the NEXT list first)
 
 ## NEXT (keep this list short; heartbeat does only these)
-**A-037 magnet pipe (owner's 10-s Short, 3 Dec): NOT uploaded.** Kaggle kernel truewhys-render-a037 stuck QUEUED since 3 Dec 09:55 UTC, so the 3 Dec slot was missed (no CPU final). Everything else is ready (voice, mix, meta, animatic). Sat 5 Dec is taken (L5-C1), so proposed to the owner: Sun 6 Dec 13:00 UTC (18:00 PKT). When the render is COMPLETE: kernels output → episodes/A-037-magnet-pipe/kout, make.py render kout/frames, QA, thumb, set publishAt to the owner's chosen slot, upload, SRT, AI register (synthetic true), STATUS/topic_results.
+**A-037 magnet pipe (owner's 10-s Short, 3 Dec): NOT uploaded.** Kaggle kernel truewhys-render-a037 stuck QUEUED since 3 Dec 09:55 UTC, so the 3 Dec slot was missed (no CPU final). Everything else is ready (voice, mix, meta, animatic). Sat 5 Dec is taken (L5-C1), OWNER APPROVED (3 Dec): Sun 6 Dec 13:00 UTC (18:00 PKT); upload_meta publishAt set. When the render is COMPLETE: kernels output → episodes/A-037-magnet-pipe/kout, make.py render kout/frames, QA, thumb, upload (publishAt 2026-12-06T13:00Z, must upload by 12:00 UTC 6 Dec), SRT, AI register (synthetic true), STATUS/topic_results.
 (22 Nov) Read only: this list, CLAUDE.md, and the files a task names. Older notes: docs/status_archive_2026-11-22.md.
 Rules added 22 Nov (all in CLAUDE.md): 5 posts/week, 1 per day, Mon+Wed free, long Sun 17:00, Shorts Tue/Thu/Fri/Sat 18:00 UTC
 (docs/posting_times.md) · trend swap allowed · NO burned-in captions (SRT upload) · research/why_not_viral.md production rules ·
 docs/growth_strategy.md · docs/competitor_targeting.md (never creator names in metadata) · cast v2.2 (arms/turns) · 30-DAY BUFFER (owner 29 Nov): finish what is in production; start nothing new until the last scheduled post is < 30 days away, then 1 video per missing slot.
 
 CALENDAR (UTC) — NEW PLAN owner 30 Nov: Shorts Tue+Sat 13:00 UTC (18:00 PKT), long every 2nd Fri 14:00 UTC (19:00 PKT). All rescheduled 30 Nov:
-Tue 1 Dec L4-C1 coins · FRI 4 Dec L5 toast/shoelaces · Sat 5 L5-C1 toast · Tue 8 A-035 paper moon · Sat 12 A-036 knuckle · Tue 15 A-026 tongue pole ·
+Tue 1 Dec L4-C1 coins · FRI 4 Dec L5 toast/shoelaces · Sat 5 L5-C1 toast · Sun 6 A-037 magnet pipe (owner extra) · Tue 8 A-035 paper moon · Sat 12 A-036 knuckle · Tue 15 A-026 tongue pole ·
 FRI 18 Dec L6 brain glitches · Sat 19 L6-C1 phantom buzz · Tue 22 A-030 Christmas lights · Sat 26 A-027 reindeer · Tue 29 A-031 ball drop ·
 FRI 1 Jan L7 cats vs dogs · Sat 2 L7-C1 puppy eyes · Tue 5 L5-C2 spaghetti · Sat 9 A-032 bubble wrap · Tue 12 L4-C2 stop signs ·
 FRI 15 Jan L8 accidental inventions · Sat 16 L8-C1 microwave candy · Tue 19 A-033 plane ashtray (AI Yes) · Sat 23 A-022 padlock · Tue 26 A-019 ambulance ·
