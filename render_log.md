@@ -126,3 +126,4 @@
 - 29 Nov 01:42 UTC: a036 v1 pushed (A-036 knuckle test, Style T, 11 static toon plates 1080×1920, Cycles 128 spp, 2×T4). Dataset anam318/truewhys-ep-a036 v1 (confirmed live before push), kernel truewhys-render-a036.
 - 29 Nov 01:51 UTC: a036 v1 COMPLETE (11/11 plates, wall 2.2 min, 2×T4) → episodes/A-036-knuckle-test/renders/plates (not in git).
 - 3 Dec 09:55 UTC: a037 v1 pushed (A-037 magnet in a copper pipe, Style R objects only, 6 shots / 288 frames, 1080×1920, Cycles 96 spp + mblur, T4). Dataset anam318/truewhys-ep-a037 (confirmed ready before push), kernel truewhys-render-a037.
+- 3 Dec 10:41 UTC: a037 still QUEUED on T4 after 45 min (no other own kernel running) → v2 pushed with NvidiaTeslaP100 (same dataset).
