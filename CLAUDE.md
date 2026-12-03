@@ -137,6 +137,8 @@ Never copy their videos, titles, characters or art. Current rules only; older/re
 - As soon as a video passes QA, upload it with `python lib/youtube.py upload <mp4> <upload_meta.json> <thumb>` (title, description, tags
   from `upload_meta.json`), **private + `publishAt`**, full SEO package, thumbnail set; check `uploaded.json` "thumbnail": true (if not, tell the owner).
   Never keep a QA-passed video unscheduled.
+- **CUSTOM THUMBNAIL ON EVERY VIDEO (owner 3 Dec 2026, Shorts and long, scheduled and future): never upload or keep a video scheduled without
+  its own custom thumbnail; QA fails if uploaded.json "thumbnail" is not true (re-set it with the upload tool and tell the owner if YouTube refuses).
 - **Timing rules (owner, 11 Nov 2026):**
   1. `publishAt` is **at least 1 hour after** the upload/scheduling time (never publish instantly).
   2. **Shorts cut from a long video:** at least **3 hours** apart from each other (and the first at least 1 h after the long video);
