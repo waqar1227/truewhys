@@ -1,0 +1,9 @@
+{
+ "voice": "Puck",
+ "0": "A very short video, under ten seconds. Talk to one friend who just saw something amazing: genuinely surprised and curious on the question, then quick, excited explaining, then a satisfied little smile on the last words. Natural, not an announcer. Quick pace, short pauses only. Speak only the transcript.",
+ "lines": {
+  "H1": "genuinely surprised, curious, leaning in",
+  "L01": "quick, excited, explaining",
+  "L02": "playful, then a satisfied smile"
+ }
+}

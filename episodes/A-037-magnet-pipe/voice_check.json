@@ -1,0 +1,70 @@
+{
+ "verdict": "PASS",
+ "issues": [],
+ "overall": {
+  "dur": 9.92,
+  "speech": 8.05,
+  "f0_median": 142.9,
+  "pitch_std_st": 3.99,
+  "pitch_range_st": 13.54,
+  "mono_longest_s": 0,
+  "mono_frac": 0.0,
+  "rate": 3.94,
+  "rate_cv": 0.151,
+  "pauses_per_min": 14.9,
+  "pause_mean": 0.655,
+  "pause_cv": null,
+  "energy_std_db": 2.29,
+  "dyn_db": 19.24,
+  "clip_frac": 0.0,
+  "clicks": 0,
+  "dropouts": 0,
+  "contrast": null,
+  "joins": []
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "direction": "genuinely surprised, curious, leaning in",
+   "dur": 2.28,
+   "f0_med": 145.0768420004032,
+   "pitch_std_st": 4.18,
+   "pitch_range_st": 14.73,
+   "mono_longest_s": 0,
+   "rate": 3.56,
+   "loud_db": -23.6,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L01",
+   "direction": "quick, excited, explaining",
+   "dur": 4.22,
+   "f0_med": 116.3534571541644,
+   "pitch_std_st": 3.57,
+   "pitch_range_st": 10.16,
+   "mono_longest_s": 0,
+   "rate": 4.06,
+   "loud_db": -19.0,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L02",
+   "direction": "playful, then a satisfied smile",
+   "dur": 2.37,
+   "f0_med": 158.06068675929703,
+   "pitch_std_st": 2.62,
+   "pitch_range_st": 7.85,
+   "mono_longest_s": 0,
+   "rate": 5.38,
+   "loud_db": -18.43,
+   "pauses": 0,
+   "weak": 0.4,
+   "same": 0.0
+  }
+ ],
+ "weakest": []
+}

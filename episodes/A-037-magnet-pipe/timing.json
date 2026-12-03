@@ -1,0 +1,177 @@
+[
+ {
+  "id": "H1",
+  "chapter": 0,
+  "text": "Why is this magnet falling so slowly?",
+  "dur": 2.274,
+  "words": [
+   {
+    "w": "Why",
+    "s": 0.0,
+    "e": 0.208
+   },
+   {
+    "w": "is",
+    "s": 0.208,
+    "e": 0.358
+   },
+   {
+    "w": "this",
+    "s": 0.358,
+    "e": 0.491
+   },
+   {
+    "w": "magnet",
+    "s": 0.491,
+    "e": 0.811
+   },
+   {
+    "w": "falling",
+    "s": 0.811,
+    "e": 1.189
+   },
+   {
+    "w": "so",
+    "s": 1.189,
+    "e": 1.491
+   },
+   {
+    "w": "slowly?",
+    "s": 1.491,
+    "e": 2.132
+   }
+  ],
+  "heard": "Why is this magnet falling so slowly?",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.28,
+   0.36
+  ],
+  "tempo": 1.06
+ },
+ {
+  "id": "L01",
+  "chapter": 0,
+  "text": "As it drops, it makes electric currents swirl in the copper...",
+  "dur": 4.217,
+  "words": [
+   {
+    "w": "As",
+    "s": 0.047,
+    "e": 0.198
+   },
+   {
+    "w": "it",
+    "s": 0.198,
+    "e": 0.33
+   },
+   {
+    "w": "drops,",
+    "s": 0.33,
+    "e": 0.557
+   },
+   {
+    "w": "it",
+    "s": 0.915,
+    "e": 1.028
+   },
+   {
+    "w": "makes",
+    "s": 1.028,
+    "e": 1.236
+   },
+   {
+    "w": "electric",
+    "s": 1.236,
+    "e": 1.802
+   },
+   {
+    "w": "currents",
+    "s": 1.802,
+    "e": 2.198
+   },
+   {
+    "w": "swirl",
+    "s": 2.198,
+    "e": 2.764
+   },
+   {
+    "w": "in",
+    "s": 2.764,
+    "e": 3.047
+   },
+   {
+    "w": "the",
+    "s": 3.047,
+    "e": 3.142
+   },
+   {
+    "w": "copper...",
+    "s": 3.142,
+    "e": 4.217
+   }
+  ],
+  "heard": "As it drops, it makes electric currents swirl in the copper...",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.28,
+   0.36
+  ],
+  "tempo": 1.06
+ },
+ {
+  "id": "L02",
+  "chapter": 0,
+  "text": "and they push back. Like an invisible brake.",
+  "dur": 2.357,
+  "words": [
+   {
+    "w": "and",
+    "s": 0.0,
+    "e": 0.132
+   },
+   {
+    "w": "they",
+    "s": 0.132,
+    "e": 0.264
+   },
+   {
+    "w": "push",
+    "s": 0.264,
+    "e": 0.604
+   },
+   {
+    "w": "back.",
+    "s": 0.604,
+    "e": 0.962
+   },
+   {
+    "w": "Like",
+    "s": 1.292,
+    "e": 1.406
+   },
+   {
+    "w": "an",
+    "s": 1.406,
+    "e": 1.613
+   },
+   {
+    "w": "invisible",
+    "s": 1.613,
+    "e": 1.896
+   },
+   {
+    "w": "brake.",
+    "s": 1.896,
+    "e": 2.198
+   }
+  ],
+  "heard": "and they push back. Like an invisible brake.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.28,
+   0.36
+  ],
+  "tempo": 1.06
+ }
+]

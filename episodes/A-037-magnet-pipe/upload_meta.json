@@ -1,0 +1,32 @@
+{
+ "title": "This Magnet Falls in Slow Motion Through a Copper Pipe 🧲",
+ "description": "Drop a coin down a copper pipe and it's gone in a blink. Drop a strong magnet and it glides down like it's floating. Copper isn't even magnetic, so what is holding it up?\n\nAs the magnet falls, its moving magnetic field makes electric currents swirl around inside the copper (eddy currents). Those currents make their own magnetic field, and it always pushes against the motion (Lenz's law). The faster the magnet falls, the harder they push, so it sinks at a slow, steady speed, like an invisible brake. The same idea slows down some roller coasters and trains without touching them.\n\nWould you have guessed it? Tell us below.\n\nMore true whys: https://www.youtube.com/@truewhys?sub_confirmation=1\n\nSources: University of Colorado Boulder physics labs (eddy current tube); Simon Fraser University physics demos (eddy current tubes); Texas A&M Physics (Lenz's law demo); UC Santa Barbara lecture demonstrations (eddy current tube); University of Groningen physics demos.\nAnimation and sound design: TrueWhys. Sound effects: Freesound (CC0).\nMusic: \"Aquarium\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n#physics #magnet #science",
+ "tags": [
+  "magnet copper pipe",
+  "magnet falling slowly",
+  "magnet in copper pipe",
+  "lenz's law",
+  "eddy currents",
+  "magnetic braking",
+  "magnet slow motion",
+  "copper and magnet",
+  "physics experiment",
+  "science experiment",
+  "neodymium magnet",
+  "satisfying physics",
+  "science facts",
+  "did you know",
+  "everyday science",
+  "TrueWhys"
+ ],
+ "categoryId": "28",
+ "publishAt": "2026-12-03T13:00:00Z",
+ "playlist": "Why Does That Happen? (Science and Body)",
+ "video": "final/A-037.mp4",
+ "style": "R (realistic 3D, objects only, Kaggle GPU)",
+ "studio_pattern": 3,
+ "ai_disclosure": {
+  "synthetic": true,
+  "reason": "Yes by the docs/ai_disclosure.md test (unsure -> Yes): the wide 'lab test' shots of copper pipes, a magnet and a coin on a workbench are realistic CG of a real physical event and could be mistaken at a glance for real camera footage of an experiment, even though no real footage, real person, voice clone or AI music is used (CG built in Blender, generic TTS narrator, real-instrument CC BY music). 3 Dec 2026."
+ }
+}

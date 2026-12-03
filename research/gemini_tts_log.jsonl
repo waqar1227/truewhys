@@ -78,3 +78,4 @@
 {"day": "2026-12-01", "t": "08:06", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_H1_b6768f", "chars": 1680, "ok": true, "acct": "A"}
 {"day": "2026-12-01", "t": "08:06", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_L02_f37e68", "chars": 1782, "ok": true, "acct": "B"}
 {"day": "2026-12-01", "t": "08:07", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "C1-pitch-drop", "take": "ch0_L05_9c1a22", "chars": 1517, "ok": true, "acct": "A"}
+{"day": "2026-12-03", "t": "09:48", "model": "gemini-3.8-flash-tts", "voice": "Puck", "ep": "A-037-magnet-pipe", "take": "ch0_H1_17bbcf", "chars": 1624, "ok": true, "acct": "B"}

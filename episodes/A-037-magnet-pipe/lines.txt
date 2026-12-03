@@ -1,0 +1,4 @@
+# A-037 v1 (3 Dec 2026), standalone Short ≤10 s, Style R (objects only). Facts: sources.md.
+H1|0|Why is this magnet falling so slowly?
+L01|0|As it drops, it makes electric currents swirl in the copper...
+L02|0|and they push back. Like an invisible brake.
