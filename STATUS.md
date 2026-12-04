@@ -1,7 +1,7 @@
 # STATUS (read the NEXT list first)
 
 ## NEXT (keep this list short; heartbeat does only these)
-**A-037 magnet pipe (owner's 10-s Short, 3 Dec): NOT uploaded.** Kaggle kernel truewhys-render-a037 stuck QUEUED since 3 Dec 09:55 UTC, so the 3 Dec slot was missed (no CPU final). Everything else is ready (voice, mix, meta, animatic). Sat 5 Dec is taken (L5-C1), OWNER APPROVED (3 Dec): Sun 6 Dec 13:00 UTC (18:00 PKT); upload_meta publishAt set. When the render is COMPLETE: kernels output → episodes/A-037-magnet-pipe/kout, make.py render kout/frames, QA, thumb, upload (publishAt 2026-12-06T13:00Z, must upload by 12:00 UTC 6 Dec), SRT, AI register (synthetic true), STATUS/topic_results.
+DONE 4 Dec: A-037 magnet pipe (owner's 10-s Short) Q2e9foBEd98, Style R Kaggle GPU (render queued ~20 h, slot moved by owner from 3 Dec), QA pass, thumb set, SRT up, AI field Yes, registers. Sun 6 Dec 13:00 UTC. 48-h check 8 Dec.
 (22 Nov) Read only: this list, CLAUDE.md, and the files a task names. Older notes: docs/status_archive_2026-11-22.md.
 Rules added 22 Nov (all in CLAUDE.md): 5 posts/week, 1 per day, Mon+Wed free, long Sun 17:00, Shorts Tue/Thu/Fri/Sat 18:00 UTC
 (docs/posting_times.md) · trend swap allowed · NO burned-in captions (SRT upload) · research/why_not_viral.md production rules ·

@@ -128,3 +128,4 @@
 - 3 Dec 09:55 UTC: a037 v1 pushed (A-037 magnet in a copper pipe, Style R objects only, 6 shots / 288 frames, 1080×1920, Cycles 96 spp + mblur, T4). Dataset anam318/truewhys-ep-a037 (confirmed ready before push), kernel truewhys-render-a037.
 - 3 Dec 10:41 UTC: a037 still QUEUED on T4 after 45 min (no other own kernel running) → v2 pushed with NvidiaTeslaP100 (same dataset).
 - 3 Dec 16:15 UTC: a037 v2 still QUEUED (P100) after 6 h 20 min; 3 Dec slot missed, no CPU final shipped. Kernel left queued; owner asked about a new slot.
+- 4 Dec 06:05 UTC: a037 v2 COMPLETE (ran overnight after ~20 h queue; wall 34 min, 2 GPUs, 288/288 frames 1080×1920 s96 mblur). Composed, QA PASS, uploaded Q2e9foBEd98 for Sun 6 Dec 13:00 UTC.

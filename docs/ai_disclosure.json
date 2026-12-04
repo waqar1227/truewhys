@@ -620,5 +620,13 @@
   "synthetic": false,
   "reason": "No by the docs/ai_disclosure.md test: flat 2D cartoon (code-drawn stand-ins, props, sets), generic prebuilt TTS voice imitating no one, real CC0 SFX + licensed real-instrument music; nothing realistic, no real footage.",
   "decided": "2026-12-01"
+ },
+ "Q2e9foBEd98": {
+  "episode": "A-037",
+  "title": "This Magnet Falls in Slow Motion Through a Copper Pipe 🧲",
+  "style": "R: realistic 3D objects only (Kaggle GPU)",
+  "synthetic": true,
+  "reason": "Yes by the docs/ai_disclosure.md test: photoreal CG of a real physical experiment (magnet in copper pipe) that viewers could take for real footage; no people, generic prebuilt TTS voice; unsure → Yes.",
+  "decided": "2026-12-04"
  }
 }

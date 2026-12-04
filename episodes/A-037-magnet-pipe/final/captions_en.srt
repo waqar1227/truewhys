@@ -1,0 +1,19 @@
+1
+00:00:00,120 --> 00:00:02,394
+Why is this magnet falling so slowly?
+
+2
+00:00:02,611 --> 00:00:04,762
+As it drops, it makes electric currents
+
+3
+00:00:04,762 --> 00:00:06,581
+swirl in the copper...
+
+4
+00:00:06,581 --> 00:00:07,543
+and they push back.
+
+5
+00:00:07,873 --> 00:00:08,938
+Like an invisible brake.
