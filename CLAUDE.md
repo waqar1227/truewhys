@@ -137,6 +137,11 @@ Never copy their videos, titles, characters or art. Current rules only; older/re
 - As soon as a video passes QA, upload it with `python lib/youtube.py upload <mp4> <upload_meta.json> <thumb>` (title, description, tags
   from `upload_meta.json`), **private + `publishAt`**, full SEO package, thumbnail set; check `uploaded.json` "thumbnail": true (if not, tell the owner).
   Never keep a QA-passed video unscheduled.
+- **KEYWORD + HASHTAG RESEARCH ON EVERY VIDEO (owner 6 Dec 2026):** before upload, research real search demand for the topic (YouTube search
+  autocomplete, what top-ranking videos on the topic use, Google Trends, tools/seo_research.py once it exists) and write it in seo.md. Title: the main
+  searched phrase near the front, honest, ≤ 60 chars. Description: main keyword + hook in the first 2 lines, related phrases naturally after.
+  Tags: 15–25 researched keyword tags. Hashtags: at least 6 relevant, currently popular ones (#shorts on Shorts; never more than 15, or YouTube
+  ignores them; no creator names). Re-check scheduled videos when the owner asks.
 - **CUSTOM THUMBNAIL ON EVERY VIDEO (owner 3 Dec 2026, Shorts and long, scheduled and future): never upload or keep a video scheduled without
   its own custom thumbnail; QA fails if uploaded.json "thumbnail" is not true (re-set it with the upload tool and tell the owner if YouTube refuses).
 - **Timing rules (owner, 11 Nov 2026):**
