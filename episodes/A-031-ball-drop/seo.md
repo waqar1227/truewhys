@@ -1,0 +1,19 @@
+# SEO — The Real Reason for the New Year's Eve Ball Drop 🎆
+Video MC19B4dK33U · updated 2026-12-06 (owner 6 Dec 2026: keyword + hashtag research on every video) · tool: tools/seo_research.py "new years eve ball drop"
+
+## Research (2026-12-06)
+- Sources: YouTube search autocomplete (suggestqueries ds=yt, a-z expansions); Google autocomplete; YouTube Data API search.list order=viewCount last 12 months + videos.list; youtube.com/hashtag/<tag> video counts
+- Top keywords: new year; latest news; news; times square new year's eve; new year's eve; times square ball drop history; sweden; girl; alternative pop; larsson; song writer; zara larsson; ten music group; swede; music; singer; zara; pop; synthpop; pop music
+- YouTube autocomplete: new year's eve ball drop; when the ball drop; times square ball drop history; new year's eve ball drop 2026; history of the times square ball; new year's eve ball drop 2024; times square ball; new year's eve ball drop 2000; times square 1904; new year's eve ball drop 2027; times square ball test; new year's eve ball drop 2014; new year's eve ball drop 2016; new year's eve ball drop 2017; diy new years eve ball drop
+- Google autocomplete: new years eve ball drop; new years eve ball drop nyc; new years eve ball drop new york; new years eve ball drop tickets; new years eve ball drop 2027; new years eve ball drop song; new years eve ball drop experience; new year's eve ball drop times square
+- Top videos (most viewed, last 12 months): Zara Larsson - Lush Life and Midnight Sun (Live from Ne (6,356,410) | New Year’s countdown 2026: LIVE New York ball drop in T (5,627,786) | Live: New Year's Eve 2026 ball drop countdown in Times  (4,374,054) | SML Movie: The New Year's Kiss! (3,612,852) | New Years Eve Countdown! 🎆 | Learn to Count for Kids |  (3,167,904)
+- Hashtags seen in top results: #timessquare (5 of top 25, 152,000 videos), #newyearseve (4 of top 25, 259,000 videos), #newyork (4 of top 25, 2,500,000 videos), #newyear (3 of top 25, 2,900,000 videos), #newyear2026 (3 of top 25, 524,000 videos), #balldrop (3 of top 25, 14,000 videos), #nyc (2 of top 25, 2,100,000 videos), #happynewyear (2 of top 25, 2,200,000 videos), #rockineve (2 of top 25, 1,000 videos), #newyorkcity (2 of top 25, 656,000 videos)
+- Category of top results: [['Entertainment', 12], ['News', 7], ['Music', 2], ['Education', 2], ['Travel', 1], ['Film & Animation', 1]] · 1M+ views: [['Entertainment', 6], ['News', 3], ['Music', 1], ['Education', 1]]
+- Our category: 24 (kept). 1M+ results use Entertainment (6) and News (3); ours is a history story = 24 Entertainment, matches.
+
+## Old → new
+- Title: "Why Do We Drop a Ball on New Year's Eve?" → "The Real Reason for the New Year's Eve Ball Drop 🎆"
+- Tags old (20): TrueWhys, ball drop history, countdown, did you know, greenwich time ball, hidden history, history explained, history facts, history of new years eve, longitude, marine chronometer, midnight, new year ball drop, new year traditions, new years eve ball drop, new years eve facts, sailors, time ball, why do we drop a ball on new years eve, why does the ball drop
+- Tags new (20): new year's eve ball drop, new years eve ball drop, times square ball drop history, new year's eve ball drop history, history of the times square ball, times square ball, ball drop history, why do we drop a ball on new years eve, why does the ball drop, time ball, greenwich time ball, new year traditions, history of new years eve, new years eve facts, marine chronometer, longitude, history explained, history facts, did you know, TrueWhys
+- Hashtags new: #shorts #newyearseve #timessquare #newyear #newyear2027 #balldrop #history #historyfacts #didyouknow
+- Description first 2 lines new: Why do we drop a giant ball at New Year? It started as a signal for ships. At sea, sailors worked out where they were with a clock set to home time, and one minute wrong could mean about fifteen miles off course. / 

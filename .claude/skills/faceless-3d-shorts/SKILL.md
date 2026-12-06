@@ -206,8 +206,8 @@ Folder: `episodes/A-<NNN>-<slug>/`
    bottom 15%. Add SFX on cuts and actions, very quiet music.
    Encode H.264 `-preset veryfast -crf 20`, AAC 192k, 30 fps. Audio ≈ −14 LUFS.
 8. **QA (§9)** → **`upload.md`** (Related video: the closest long video): title, description from the upload-default template in
-   `branding/TrueWhys_channel_text.md` (2 lines + sources + credits), 3–5 hashtags incl.
-   #shorts and #TrueWhys, pinned comment ("What why should Wy answer next?"), playlist name.
+   `branding/TrueWhys_channel_text.md` (2 lines + sources + credits), 6–10 researched hashtags incl.
+   #shorts (never more than 15; SEO step in §9), pinned comment ("What why should Wy answer next?"), playlist name.
 
 ## 6. Pipeline — Style R realistic Short (test every 2 weeks)
 Same steps 1–4 and 6, then realistic Blender scenes per shot (Blender-made or Sketchfab characters, Poly
@@ -311,6 +311,12 @@ winners, keep 20% for tests.
 - [ ] Cast is ours; no reused clips, comics or art; no logos or real faces
 - [ ] Contact sheet of frames checked, and the full video reviewed start to finish
 - [ ] Thumbnail (long) readable at phone size; 2 options made
+- [ ] **SEO researched (owner 6 Dec 2026):** `python tools/seo_research.py "<main phrase>" --seed "<other phrase>"` (YouTube + Google
+      autocomplete, top videos' tags/hashtags/categories, hashtag page counts; cached 7 days in research/seo_cache/) → `seo.md` in the
+      episode: title with the main searched phrase near the front (honest, ≤ 60 chars), keyword + hook in the first 2 description lines,
+      15–25 researched tags, 6–10 popular relevant hashtags at the end of the description (#shorts on Shorts, max 15, no creator names),
+      categoryId checked against what the 1M+ videos on the topic use (keep ours when it fits the content). Already-uploaded videos:
+      `python tools/seo_apply.py <spec.json> [--apply]`.
 
 ## 10. Competitor check (monthly)
 Channels: @RicksClips3000 (`/shorts`), @zackdfilms (`/shorts` and `/videos`), @Inkexplainer96 (`/videos`).

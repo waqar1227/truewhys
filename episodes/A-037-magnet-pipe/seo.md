@@ -1,0 +1,19 @@
+# SEO — This Magnet Falls in Slow Motion Through a Copper Pipe 🧲
+Video Q2e9foBEd98 · updated 2026-12-06 (owner 6 Dec 2026: keyword + hashtag research on every video) · tool: tools/seo_research.py "magnet copper pipe"
+
+## Research (2026-12-06)
+- Sources: YouTube search autocomplete (suggestqueries ds=yt, a-z expansions); Google autocomplete; YouTube Data API search.list order=viewCount last 12 months + videos.list; youtube.com/hashtag/<tag> video counts
+- Top keywords: eddy currents; magnet experiment; copper pipe; diy; how to make; youtube shorts; magnet copper pipe; copper; life hacks; physics demonstration; lenz law; #physics; #shorts; #copper; diy ideas; diy projects; creative ideas; diy inventions; free energy; how it works
+- YouTube autocomplete: magnet copper pipe; magnet falls through copper pipe; eddy currents; magnet through copper pipe; magnetic field iron filings; eddy currents explained; magnet copper tube experiment; eddy currents physics; neodymium magnet copper pipe; magnets iron filings; eddy currents in transformers; magnet falling through copper pipe; eddy currents explained simply; copper pipe magnet experiment; eddy current demonstration
+- Google autocomplete: magnet copper pipe; magnet copper pipe experiment; magnet copper tube; magnet copper tube experiment; magnet through copper pipe; neodymium magnet copper pipe; magnet down copper pipe; neodymium magnets copper pipe experiment
+- Top videos (most viewed, last 12 months): Dropping Copper and Aluminum Pipes into Pipe Made of Ma (4,794,544) | Behind the Scenes: Rare Earth Magnet and a Copper Pipe. (4,604,637) | この二種類の磁気式パイプセンタリングヘッド、どちらの方がお好みですか？2 インチ～10 インチの配管に対応可能 (4,191,492) | Drop a magnet upstairs, catch it downstairs! (2,149,966) | Bending Copper Into This Shape Creates Infinite Energy  (1,181,290)
+- Hashtags seen in top results: #magnet (7 of top 25, 185,000 videos), #welding (3 of top 25, 1,500,000 videos), #diy (3 of top 25, 30,000,000 videos), #freeenergy (3 of top 25, 90,000 videos), #science (3 of top 25, 11,000,000 videos), #copperpipe (3 of top 25, 7,800 videos), #physics (3 of top 25, 3,800,000 videos), #lifehacks (2 of top 25, 5,200,000 videos), #recyclingprojects (2 of top 25, 734 videos), #3danimation (2 of top 25, 7,100,000 videos)
+- Category of top results: [['People & Blogs', 5], ['Science & Technology', 3], ['Education', 3], ['Howto & Style', 3], ['Film & Animation', 1]] · 1M+ views: [['Science & Technology', 2], ['People & Blogs', 2], ['Education', 1], ['Howto & Style', 1]]
+- Our category: 28 (kept). Top results are split (People & Blogs/Education/Science & Technology); 1M+ mostly Science & Technology, so 28 fits.
+
+## Old → new
+- Title: "This Magnet Falls in Slow Motion Through a Copper Pipe 🧲" → "This Magnet Falls in Slow Motion Through a Copper Pipe 🧲"
+- Tags old (16): TrueWhys, copper and magnet, did you know, eddy currents, everyday science, lenz's law, magnet copper pipe, magnet falling slowly, magnet in copper pipe, magnet slow motion, magnetic braking, neodymium magnet, physics experiment, satisfying physics, science experiment, science facts
+- Tags new (20): magnet copper pipe, magnet falling through copper pipe, magnet through copper pipe, magnet in copper pipe, neodymium magnet copper pipe, copper pipe magnet experiment, magnet falling slowly, magnet slow motion, eddy currents, eddy currents explained, eddy current demonstration, lenz's law, magnetic braking, magnetic damping, electromagnetic induction, physics experiment, science experiment, magnet experiment, science facts, TrueWhys
+- Hashtags new: #shorts #physics #science #magnet #scienceexperiment #eddycurrents #copper #magnetexperiment
+- Description first 2 lines new: Why does a magnet fall so slowly through a copper pipe? Drop a coin down a copper pipe and it's gone in a blink. Drop a strong magnet and it glides down like it's floating. Copper isn't even magnetic, so what is holding it up? / 
