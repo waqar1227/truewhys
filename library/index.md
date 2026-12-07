@@ -240,3 +240,21 @@ All original (TrueWhys). One episode = `episodes/<ep>/make.py` (`sheet` | `big <
   `check()` ✓/✗ badge, `cpush()` push camera clamped to the plate (no empty band at the frame edge).
 - **`tools/trim_pauses.py`:** shortens over-long pauses inside voiced lines (no new TTS request), keeps "..." beats a little longer; run before tools/tempo_lines.py.
 - SFX (Freesound CC0, library/sfx/real/foley): `knuckle_crack`, `finger_crack`.
+
+## Added 7 Dec 2026 (A-038 Ghost Army, Style T, audit NEW-1)
+- **Acting pack for cast v2.2 (`lib/cast2.py` + `lib/cast2_flat.py`, audit Part 11.4):** expressions `jawdrop` + `panic` (extremes), `grin`, `laugh` (closed happy
+  eyes), `squint`, `wince`; arm poses `lift`, `shoulder`, `brace`, `carry`, `headset`, `ears`, `cover_mouth`, `facepalm`, `flail`, `thumbs`, `salute`, `point_up`,
+  `hands_up`, `flex`, `handlebar`, `mic`; leg poses `char2(..., legs=)` `stand` | `wide` | `step` | `jump` | `squat` | `ride` | `kick` (full-body reactions: combine
+  with char2 `rot`, `squash` and a 2D hop for anticipation + follow-through; turns via `turn_at`). New cast: `sarge`, `lanky`, `red`, `doc` (GIs, generic M1-style
+  helmet `hair="m1"`, no insignia), `pierre` (flat cap, mustard vest), `marcel` (`hair="beret"`, `moustache_big`), extras `freckles`, `fringe`. Test sheet: run
+  `cast2.png(cast2.figure_svg(cid, expr, pose_l, pose_r, True, "front", legs), (-300,-760,600,790), 0.42)`.
+- **`lib/sets38.py` (3D toon sets, Kaggle plates via episodes/A-038-ghost-army/plates.py):** `road` (Normandy dirt road running away from camera, hedgerows,
+  poplar avenue, wheat; morning|night), `meadow` (rows of decoy tanks, camo nets, compressor; dusk|dawn|night), `truck` (sound half-track with two huge horn
+  speakers), `tent` (radio tent at night: table, two radio sets, Morse key, hanging lamp), `archive` (filing cabinets, desk with a file box, dust motes),
+  `dummy` (transparent cut-outs of inflatable decoys: `tank|truck|cannon` × `full|sag|flat` × `side|3q`). Reusable decoy builders `dummy_tank()`,
+  `dummy_truck()`, `dummy_cannon()` (state full/sag/flat), plus `hedge()`, `hedge_y()`, `poplar()`, `road()`, `farm_wall()`.
+- **episodes/A-038-ghost-army/make.py** reusable by copy: `cut()` (draw a transparent 3D cut-out on its ground line, mirror/turn with sx), `balloon()` (flat → full
+  inflate with overshoot), front-view bicycles `bike_back()/bike_front()/rider()`, `lift_scene()` (4 people carrying an object overhead), `binoc()` binocular
+  POV mask, `sweat()`, `burst()`, `strain()` marks, balloon-wobble `label()`.
+- **Real SFX (library/sfx/real, Freesound CC0):** bike_brakes, balloon_squeak, rubber_squeak, air_hiss, air_compressor, engine_rumble, radio_static, morse_key,
+  crickets, stamp, crowd_cheer, ambience amb_countryside.

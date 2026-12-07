@@ -260,6 +260,12 @@ def fall(g, c):
 # ------------------------------------------------------------------ L04: the Ghost Army, 1944
 def meadow_wide(g, c):
     plate(g, "meadow_dusk")
+    # two GIs trot across the foreground carrying a folded (flat) decoy between them
+    x = -300 + 1700 * c.u
+    for i, dx in enumerate((-170, 170)):
+        b = abs(math.sin(c.t * 9 + i)) * 18
+        char2(g, ("red", "lanky")[i], x + dx, 1830 - b, 640, ("grin", "deadpan")[i], "carry", "carry", t=c.gt, view="3q", legs="step" if int(c.t * 4.5 + i) % 2 else "stand")
+    cut(g, "dummy_tank_flat_side", x, 1830 - 640 * 0.45, 520)
     label(g, "1944", W / 2, 330, 190, k=pop(c.t, c.w("France") - 0.05), t=c.t)
 
 
@@ -367,10 +373,10 @@ def night_deflate(g, c):
             k = ((t * 2.2 + i / 4) % 1)
             g.circle(tx - tw * 0.3 - 80 * k, ty - 260 * (1 - kd) - 60 * k, 20 + 40 * k, "#E8E4FF", None, a=0.5 * (1 - k))
     fold = seg(t, c.w("packed") - 0.2, 0.6)
-    char2(g, "sarge", 240, 1700, 700, "deadpan", "carry" if fold > 0 else "hip", "carry" if fold > 0 else "down", t=c.gt, view="3q")
-    char2(g, "red", 880, 1700, 680, "grin" if fold > 0 else "deadpan", "carry" if fold > 0 else "down", "carry" if fold > 0 else "down",
+    char2(g, "sarge", 220, 1900, 980, "deadpan", "carry" if fold > 0 else "hip", "carry" if fold > 0 else "down", t=c.gt, view="3q")
+    char2(g, "red", 880, 1900, 950, "grin" if fold > 0 else "deadpan", "carry" if fold > 0 else "down", "carry" if fold > 0 else "down",
           t=c.gt, view="3q", flip=True)
-    tint(g, "#1E1B3A", 0.12)
+    g.glow(560, 1250, 520, "#FFD9A0", a=0.18)
 
 
 def again(g, c):
@@ -387,12 +393,12 @@ def triumph(g, c):
     plate(g, "meadow_dawn")
     t = c.t
     tw = c.w("thousands")
-    for i, (cid, x, ph) in enumerate((("sarge", 240, 0.0), ("lanky", 470, 0.15), ("red", 700, 0.3), ("doc", 900, 0.1))):
+    for i, (cid, x, ph) in enumerate((("sarge", 190, 0.0), ("lanky", 430, 0.15), ("red", 670, 0.3), ("doc", 900, 0.1))):
         k = clamp((t - tw + 0.3 - ph) / 0.55)
         crouch = 0.08 * math.sin(clamp((t - tw + 0.55 - ph) / 0.25) * math.pi) if 0 < (t - tw + 0.55 - ph) < 0.25 else 0
         hop = 260 * math.sin(k * math.pi) if 0 < k < 1 else 0
         up = t > tw - 0.3 + ph
-        char2(g, cid, x, 1780 - hop, 620, "laugh" if up else "smile", "flail" if up else "down", "flail" if up else "down", t=c.gt,
+        char2(g, cid, x, 1880 - hop, 780, "laugh" if up else "smile", "flail" if up else "down", "flail" if up else "down", t=c.gt,
               legs="jump" if hop > 30 else "stand", squash=crouch - (0.05 if hop > 30 else 0))
     label(g, "THOUSANDS SAVED", W / 2, 360, 120, k=pop(t, tw - 0.05), t=t)
 
@@ -432,7 +438,7 @@ def answer(g, c):
 
 
 # ------------------------------------------------------------------ shots
-V = Video(EP, title=None, keys=set(), gap=0.12, music="curious/mischief_maker", amb="amb_park", badge=0.7, captions=False)
+V = Video(EP, title=None, keys=set(), gap=0.12, music="mysterious/hard_boiled", amb="amb_park", badge=0.7, captions=False)
 
 
 def cpush(z0=1.0, z1=1.06, focus=(W / 2, H / 2)):
@@ -458,7 +464,7 @@ S("L02", ("the", 1), s_stakes, [("dead", "gulp", 0.4)], cam=cpush(1.05, 1.14, (5
 S("L03", (0, "Full"), poke, [("Rubber", "balloon_squeak", 0.7)], cam=cpush(1.0, 1.05, (520, 1060)), tr="cut")
 S("L03", ("Full", 1), fall, [(0.2, "air_hiss", 0.5), (0.72, "body_fall", 0.6), (0.78, "bicycle", 0.35)], cam=cpush(1.0, 1.04, (540, 1000)))
 S("L04", (0, "About"), meadow_wide, [("France", "whoosh_cloth", 0.25)], cam=push(1.18, 1.0, (540, 700), (540, 960)), tr="cut", amb="amb_wind",
-  music="curious/mischief_maker")
+  music="mysterious/hard_boiled")
 S("L04", ("About", 1), army, [(0.2, "air_compressor", 0.45), ("thirty", "balloon_squeak", 0.3)], cam=cpush(1.0, 1.06, (560, 1100)), tr="cut")
 S("L05", (0, 1), balloons3, [("tanks", "balloon_squeak", 0.5), ("trucks", "balloon_squeak", 0.45), ("cannons", "balloon_squeak", 0.5)],
   cam=cpush(1.04, 1.0, (540, 1200)))
@@ -469,10 +475,10 @@ S("L08", (0, "and"), night_deflate, [(0.25, "air_hiss", 0.6), (1.2, "balloon_squ
   cam=cpush(1.0, 1.05, (560, 1300)), tr="cut", amb="amb_night")
 S("L08", ("and", 1), again, [(0.2, "air_compressor", 0.35), (0.6, "balloon_squeak", 0.4)], cam=cpush(1.06, 1.0, (560, 1300)), tr="cut",
   amb="amb_park")
-S("L09", (0, 1), triumph, [("thousands", "crowd_cheer", 0.3)], cam=cpush(1.0, 1.05, (540, 1200)), tr="cut", music="warm/morning")
+S("L09", (0, 1), triumph, [("thousands", "crowd_cheer", 0.3)], cam=cpush(1.0, 1.05, (540, 1200)), tr="cut", music="warm/wholesome")
 S("L10", (0, 1), secret, [(0.1, "drawer_open", 0.5), (0.45, "stamp", 0.5), (0.9, "page_flip", 0.25)], cam=still(540, 960, 1.0), tr="cut",
   amb="amb_room_quiet")
-S("L11", (0, 1), question, [(0.1, "birds_chirp", 0.25)], cam=cpush(1.0, 1.06, (540, 1100)), tr="cut", amb="amb_park", music="curious/mischief_maker")
+S("L11", (0, 1), question, [(0.1, "birds_chirp", 0.25)], cam=cpush(1.0, 1.06, (540, 1100)), tr="cut", amb="amb_park", music="mysterious/hard_boiled")
 S("L12", (0, "strong"), answer, [("strong", "cloth_rustle", 0.3)], cam=cpush(1.0, 1.04, (560, 820)), tr="cut")
 S("L12", ("strong", 1), k_loop, [(0.05, "balloon_squeak", 0.3)], cam=cpush(1.0, 1.07, (560, 1000)), tr="cut", name="loop")
 V.build()

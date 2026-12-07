@@ -1,0 +1,40 @@
+{
+ "title": "The Fake Army That Lifted Tanks With Their Hands 🎈",
+ "description": "Four soldiers lifted a 30-ton tank, and two Frenchmen on bicycles saw it happen. This is the true story of WWII's Ghost Army, the secret US unit that fought with inflatable tanks, giant speakers and fake radio.\nThe twist: their tricks are credited with saving thousands of lives, and the whole thing stayed classified for about 50 years.\n\nFrance, 1944. The Ghost Army (officially the 23rd Headquarters Special Troops) was about 1,100 men, many of them artists and designers, whose job was to make the enemy believe a much bigger army was there: often 30,000 men or more. They set up inflatable rubber tanks, trucks and artillery, blasted recorded sounds of an army from huge speakers that could be heard miles away, and sent fake radio traffic all night. Then they let the air out, packed up and did it again somewhere else, more than 20 times in France, Belgium, Luxembourg and Germany.\n\nThe bicycle story comes from one of the unit's soldiers, who was on guard when two Frenchmen saw four GIs pick up a \"tank\" and turn it around. His answer: \"The Americans are very strong.\" Military estimates credit the unit with saving between 15,000 and 30,000 American lives. The story was declassified in 1996, and in 2024 the Ghost Army received the Congressional Gold Medal.\n\nWould you have believed the balloon tank? Tell us below.\n\nMore true stories: https://www.youtube.com/@truewhys?sub_confirmation=1\n\nSources: Smithsonian Magazine, \"When an Army of Artists Fooled Hitler\" (2013, Arthur Shilstone's account); Ghost Army Legacy Project (ghostarmy.org), unit history and roster; Rick Beyer, \"Weapons of Mass Deception\", Works That Work no. 6; History.com, \"The Ghost Army of World War II\"; Britannica, \"Sherman tank\"; NBC News / Military Times, Congressional Gold Medal ceremony, 21 March 2024.\nAnimation and sound design: TrueWhys. Sound effects: Freesound (CC0).\nMusic: \"Hard Boiled\" and \"Wholesome\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n\n#shorts #ghostarmy #ww2 #history #worldwar2 #militaryhistory #wwii #historyfacts",
+ "tags": [
+  "ghost army",
+  "ghost army ww2",
+  "ghost army inflatable tanks",
+  "inflatable tanks ww2",
+  "inflatable tanks",
+  "inflatable tanks used in ww2",
+  "ghost army world war 2",
+  "ghost army wwii",
+  "ghost army documentary",
+  "23rd headquarters special troops",
+  "ww2 deception",
+  "fake army ww2",
+  "fake tanks ww2",
+  "dummy tanks",
+  "sherman tank",
+  "military deception",
+  "ww2 history",
+  "world war 2 facts",
+  "history facts",
+  "true story",
+  "secret army",
+  "ww2 secrets",
+  "congressional gold medal ghost army",
+  "TrueWhys"
+ ],
+ "categoryId": "24",
+ "publishAt": "2026-12-17T13:00:00Z",
+ "playlist": "True Stories",
+ "video": "final/A-038.mp4",
+ "style": "T (3D toon sets on Kaggle GPU + cast v2.2 acting pack)",
+ "lane": "A Story (audit NEW-1)",
+ "ai_disclosure": {
+  "synthetic": false,
+  "reason": "No by the docs/ai_disclosure.md test: clearly animated 3D toon sets (rendered toy-like decoys, poplars, tent) with 2D cartoon characters; no photoreal people, places or events; the real soldier (Arthur Shilstone) is not drawn or named on screen (original cartoon GIs and Frenchmen); no real footage, no voice clone (generic prebuilt Gemini TTS narrator 'Puck', imitates nobody), real-instrument CC BY music. 7 Dec 2026."
+ }
+}
