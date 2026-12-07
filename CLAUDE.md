@@ -123,11 +123,13 @@ Never copy their videos, titles, characters or art. Current rules only; older/re
   long, the rest standalone Shorts on **trending topics**). Nothing more. **Max one post per day; 2 days a week with no post.** Owner 22 Nov: "I just
   not need the many, but I need the high quality": highest quality, highest engagement, **first 3 seconds the most engaging part**, re-check the
   characters (arms, left/right turns) and the QA gate. Week shape (from research 22 Nov, audience US/UK/PH/CA/AU, docs/posting_times.md):
-  **NEW PLAN (owner 30 Nov 2026, replaces 5/week; calendar rescheduled 30 Nov):** Shorts **Tue + Sat 18:00 Pakistan (13:00 UTC)**; long episode
-  **every 2nd Friday 19:00 Pakistan (14:00 UTC)**, long Fridays: 4 Dec, 18 Dec, 1 Jan, 15 Jan, 29 Jan, 12 Feb … Week A = 2 standalone Shorts; week B = long +
-  its cut Short on the Saturday (or a standalone), 3 posts. 1–2 cut Shorts per long (2nd cut on a later Tue/Sat). **30-DAY BUFFER (owner 29 Nov 2026, replaces the 37-day rolling buffer):** keep exactly ~30 days of content scheduled ahead, no more.
+  **NEW PLAN (owner 7 Dec 2026, via audit docs/audit/2026-12-07_growth_audit.md; replaces the 30 Nov Tue+Sat plan):** Shorts **3 a week, Tue + Thu + Sat
+  13:00 UTC (18:00 Pakistan)**; Thursday = NEW-formula Shorts (Quality standard v3, audit Part 7), outside the 30-day-buffer pause; Tue/Sat = finished
+  backlog. Long episode **every 2nd Friday 14:00 UTC (19:00 Pakistan)**: 18 Dec, 1 Jan, 15 Jan, 29 Jan, 12 Feb … **HARD RULE: a cut Short never goes
+  public before its long video**; its first cut goes the next day (Sat 13:00 UTC), a 2nd cut on a later Tue/Thu/Sat. Max 1 post/day, ≥ 2 empty days/week.
+  **No NEW long video until a Short theme breaks out** (one Short ≥ 10,000 views, or 3 Shorts in one theme ≥ 5,000); decide L11 (Fri 26 Feb) on 20 Jan. **30-DAY BUFFER (owner 29 Nov 2026, replaces the 37-day rolling buffer):** keep exactly ~30 days of content scheduled ahead, no more.
   Finish videos already in production, but start NO new video while the last scheduled post is 30+ days away. When it drops below 30 days,
-  make ONE new video for the next empty slot in calendar order (NEW PLAN: Tue/Sat Shorts, long every 2nd Friday); the twice-weekly heartbeat
+  make ONE new video for the next empty Tue/Sat slot in calendar order (Thursdays and longs follow the NEW PLAN above); the twice-weekly heartbeat
   checks this (days from today to the last scheduled post) and starts only what is needed (long → own fresh session). **Never change a video that is already scheduled**, with ONE
   exception (owner 22 Nov): **trend swap** — when a topic is going viral (a competitor's video exploding, a big news/game/sport moment), make our own
   original Short on it and publish it the SAME day (publishAt ≥ 1 h after upload); if a video is already scheduled that day, move that one to the
