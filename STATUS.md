@@ -24,9 +24,11 @@ Tue 16 A-017 cloudy ice (R) · Thu 18 NEW-10 · free: Sat 20 Feb 13:00, Fri 26 F
 NEW titles never start with "Why". NEW-5…10 topics: audit Part 8 backup list or the 9 Jan winner. Spare (made, not scheduled): L4-C3 caps, L4-C4 manholes.
 
 TASKS in order:
-1. NEW-1…NEW-4: each in its own fresh session (briefs = audit Part 8). Session ids are written here when started.
+1. NEW-1…NEW-4 started 7 Dec, each in its own session (briefs = audit Part 8): NEW-1 A-038 Ghost Army session_01BQj2DeDQJmjyVHga77mAQV (voice 8–9 Dec) ·
+   NEW-2 A-039 Fake Town session_01BQj2DccUa7jCnUJFdpPUv8 (voice 10–11 Dec) · NEW-3 A-040 candle session_01BQj2DdVoG2sUfJHH6MZosh (voice 12 Dec, Kaggle by 26 Dec) ·
+   NEW-4 A-041 pigeons session_01BQj2DcaF7nVWUy5Jxiiyuz (voice 13–14 Dec+). Each reports to this production session when uploaded.
 2. Measurement: 48-h checks (stayed %, rel. retention 10 %, avg % viewed, likes/view, shares → topic_results.md, one lesson line):
-   A-037 magnet 8–9 Dec (judge by stayed %, not views) · A-036 14 Dec · A-035 10 Dec · then every new upload 2 days after it goes public.
+   A-037 magnet 8–9 Dec (judge by stayed %, not views; 7 Dec: 2,851 views, 8 likes = 0.28 %, analytics not in yet) · A-036 14 Dec · A-035 10 Dec · then every new upload 2 days after it goes public.
    Lean twice-weekly check: proposed to the owner 7 Dec, NOT enabled until he says yes.
 3. Decision Sat 9 Jan (audit Part 10): if ≥ 2 of NEW-1…4 beat the old median by ≥ 50 % on stayed % or 7-day views → 2 new-formula Shorts/week (Tue + Thu)
    and push the backlog later; only the Wow lane wins → shift there; nothing wins → test the next suspect.
