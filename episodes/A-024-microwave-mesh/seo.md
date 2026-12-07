@@ -1,0 +1,19 @@
+# SEO — Why Is There a Metal Mesh in Your Microwave Door?
+Video sJ8lsYNlHTk · updated 2026-12-07 (owner 6 Dec 2026: keyword + hashtag research on every video) · tool: tools/seo_research.py "microwave door mesh"
+
+## Research (2026-12-06)
+- Sources: YouTube search autocomplete (suggestqueries ds=yt, a-z expansions); Google autocomplete; YouTube Data API search.list order=viewCount last 12 months + videos.list; youtube.com/hashtag/<tag> video counts
+- Top keywords: how microwaves work; microwave door mesh; faraday cage; microwave door; microwave; microwave mesh; kitchen science; everyday science; science facts; microwave door screen; microwave radiation; how things work; physics explained; microwave door holes; science; microwave safety; 3d animation; science shorts; why microwave doors have dots; youtube shorts
+- YouTube autocomplete: microwave door mesh; why is there a mesh in microwave door; why is there a mesh in microwave door glass; why is there a mesh in microwave door frame; microwave door mesh amazon; microwave door mesh bunnings; microwave door mesh curtain; microwave door mesh designs; microwave door mesh extender; microwave door mesh fabric; microwave door mesh gutter guards; microwave door mesh home depot; microwave door mesh inserts; microwave door glass replacement; microwave door mesh kit
+- Google autocomplete: microwave door mesh; microwave door mesh damaged; microwave door screen; microwave door screen replacement; microwave oven door mesh; microwave door mesh screen; microwave door replacement cost
+- Top videos (most viewed, last 12 months): What’s That Black Mesh on Your Microwave Door? | Tech U (392,806) | The Dots on Your Microwave Door Are NOT Decoration (34,146) | Why Every Microwave Door Has Dots (26,556) | Why Does a Microwave Door Have a Screen? #shorts (23,930) | Why Doesn't the Microwave Cook YOU?  #didyouknow #short (23,538)
+- Hashtags seen in top results: #microwave (12 of top 25, 98,000 videos), #science (11 of top 25, 11,000,000 videos), #physics (10 of top 25, 3,800,000 videos), #didyouknow (8 of top 25, 5,800,000 videos), #howthingswork (6 of top 25, 68,000 videos), #animation (4 of top 25, 33,000,000 videos), #engineering (4 of top 25, 3,700,000 videos), #facts (4 of top 25, 47,000,000 videos), #funfacts (2 of top 25, 2,900,000 videos), #howitworks (2 of top 25, 407,000 videos)
+- Category of top results: [['Education', 12], ['People & Blogs', 6], ['Entertainment', 4], ['Science & Technology', 3]] · 1M+ views: []
+- Our category: 28 (kept). Top results mostly Education, then People & Blogs; physics = 28, kept.
+
+## Old → new
+- Title: "Why Is There a Metal Net in Your Microwave Door?" → "Why Is There a Metal Mesh in Your Microwave Door?"
+- Tags old (20): TrueWhys, did you know, everyday objects, everyday science, faraday cage, fun facts, hidden design, how microwave doors work, metal net microwave, microwave, microwave door holes, microwave door mesh, microwave mesh, microwave oven, microwaves, physics explained, science facts, wavelength, why can you see inside a microwave, why is there a mesh in microwave door
+- Tags new (20): microwave door mesh, why is there a mesh in microwave door, microwave door screen, microwave oven door mesh, microwave door mesh screen, microwave door holes, why microwave doors have dots, microwave mesh, how microwave doors work, how microwaves work, faraday cage, microwave radiation, microwave safety, why can you see inside a microwave, wavelength, electromagnetic waves, kitchen science, everyday science, physics explained, TrueWhys
+- Hashtags new: #shorts #microwave #science #physics #didyouknow #howthingswork #engineering #sciencefacts
+- Description first 2 lines new: That black mesh on your microwave door has a job. Why is there a metal net in your microwave door? It isn't decoration. Without it, the microwaves would pour straight out through the glass. / 

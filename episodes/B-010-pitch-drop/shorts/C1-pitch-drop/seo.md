@@ -1,0 +1,19 @@
+# SEO — He Waited 52 Years to See the Pitch Drop Fall 💧
+Video WrvjIFGQsoU · updated 2026-12-07 (owner 6 Dec 2026: keyword + hashtag research on every video) · tool: tools/seo_research.py "pitch drop experiment"
+
+## Research (2026-12-06)
+- Sources: YouTube search autocomplete (suggestqueries ds=yt, a-z expansions); Google autocomplete; YouTube Data API search.list order=viewCount last 12 months + videos.list; youtube.com/hashtag/<tag> video counts
+- Top keywords: pitch drop experiment; shorts; science; facts; pitch drop experiment live; #shorts; #viral; satisfying; chemistry; physics; biology; amazing facts; pitch drop experiment time lapse; longest running experiment; slowest drop in the world; pitch drop experiment explained; pitch drop; #shortvedio; #knowledge; fakten
+- YouTube autocomplete: pitch drop experiment; longest running experiment; slowest drop in the world; pitch drop experiment live stream; longest running study on happiness; slowest drop in the world 2018; pitch drop experiment time lapse; veritasium longest running experiment; pitch drop experiment live; pitch drop experiment 9th drop; pitch drop experiment 10th drop; pitch drop experiment explained; pitch drop experiment live stream queensland; pitch drop experiment live stream 10th drop; pitch drop experiment all drops
+- Google autocomplete: pitch drop experiment; pitch drop experiment live; pitch drop experiment live streaming; pitch drop experiment webcam; pitch drop experiment 10th drop prediction; pitch drop experiment 10th drop; pitch drop experiment live webcam; pitch drop experiment 9th drop
+- Top videos (most viewed, last 12 months): El experimento de la gota de brea (4,870,638) | This Single Drop Took 17 Years To Fall. (1,495,312) | So nah dran und doch nie dabei das Pechtropfen Experime (1,288,065) | 9 Gotas en casi 100 años y Sigue en Marcha #Ciencia #Fí (1,139,326) | Experimento de la gota de brea (939,666)
+- Hashtags seen in top results: #science (8 of top 25, 11,000,000 videos), #physics (5 of top 25, 3,800,000 videos), #experiment (4 of top 25, 4,500,000 videos), #sciencefacts (3 of top 25, 3,600,000 videos), #satisfying (3 of top 25, 27,000,000 videos), #ciencia (2 of top 25, 1,500,000 videos), #engineering (2 of top 25, 3,700,000 videos), #chemistry (2 of top 25, 2,100,000 videos), #pitchdropexperiment (2 of top 25, 394 videos), #facts (2 of top 25, 47,000,000 videos)
+- Category of top results: [['People & Blogs', 8], ['Science & Technology', 6], ['Education', 5], ['Entertainment', 3], ['Howto & Style', 1], ['Film & Animation', 1], ['News', 1]] · 1M+ views: [['Science & Technology', 2], ['Entertainment', 1], ['People & Blogs', 1]]
+- Our category: 28 (kept). Cut Short keeps its long video's category (28).
+
+## Old → new
+- Title: "He Waited 52 Years to See One Drop Fall 💧" → "He Waited 52 Years to See the Pitch Drop Fall 💧"
+- Tags old (7): TrueWhys, john mainstone, longest running experiment, pitch drop, pitch drop experiment, science story, slowest experiment
+- Tags new (20): pitch drop experiment, pitch drop, john mainstone, john mainstone pitch drop, pitch drop experiment missed, pitch drop experiment 9th drop, pitch drop experiment 10th drop, pitch drop experiment live, slowest drop in the world, longest running experiment, world's longest experiment, slowest experiment, university of queensland pitch drop, thomas parnell, viscosity, is pitch a liquid, physics experiment, science story, science facts, TrueWhys
+- Hashtags new: #shorts #science #physics #experiment #sciencefacts #pitchdrop #history #fluiddynamics
+- Description first 2 lines new: He stayed up three nights to watch one drop of pitch fall, then went home for a shower and missed it. In 1988 he missed one by a few minutes, and in 2000 a storm cut the camera's power. The pitch drop experiment, running since 1927. / 

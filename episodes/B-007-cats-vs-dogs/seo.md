@@ -1,0 +1,19 @@
+# SEO — Cats vs Dogs: Who's Smarter, and Who Loves You More?
+Video NnTHvcf23Vc · updated 2026-12-07 (owner 6 Dec 2026: keyword + hashtag research on every video) · tool: tools/seo_research.py "cats vs dogs"
+
+## Research (2026-12-06)
+- Sources: YouTube search autocomplete (suggestqueries ds=yt, a-z expansions); Google autocomplete; YouTube Data API search.list order=viewCount last 12 months + videos.list; youtube.com/hashtag/<tag> video counts
+- Top keywords: funny; cat; cats vs dogs; are cats smarter than dogs; do cats love their owners; cats vs dogs movie; trending shorts; nature; savannah cat; wildlife facts; fastest cat; animal comparison; greyhound speed; animal facts; amazing animals; dog vs cat; wildlife shorts; youtube shorts; fastest animals; viral shorts
+- YouTube autocomplete: cats vs dogs; are cats smarter than dogs; do cats love their owners; cats vs dogs movie; are cats more intelligent than dogs; do cats love their owners experiment; cats vs dogs trailer; proof that cats are smarter than dogs; cats love their owners compilation; cats vs dogs fight; cats love their owners; cats vs dogs funny; do cats love their humans; cats vs dogs comedy skit; does cats love their owners
+- Google autocomplete: cats vs dogs; cats vs dogs movie; cats vs dogs 2; cats vs dogs which is better; cats vs dogs cast; cats vs dogs revenge of kitty galore; cats vs dogs chess set; cats vs dogs where to watch
+- Top videos (most viewed, last 12 months): Cat Imitation at Another Level 💀 #trollface #imitate #d (201,343,373) | WHO’S WINNING THIS? 😂🐶🐱 #shorts #funny #animals (181,205,320) | Cat vs Dog 🐱🐶 The Winner Chooses 😳#catvsdog #challenge (106,031,892) | || Greyhound vs Savannah Cat – Speed Comparison! ⚡ Who  (77,434,538) | Dogs VS Cats IB: @robinlim3939 (58,652,240)
+- Hashtags seen in top results: #funny (7 of top 25, 536,000,000 videos), #cat (5 of top 25, 52,000,000 videos), #dog (5 of top 25, 25,000,000 videos), #animals (4 of top 25, 30,000,000 videos), #funnycats (4 of top 25, 5,500,000 videos), #cats (4 of top 25, 11,000,000 videos), #pets (3 of top 25, 19,000,000 videos), #shortsfeed (2 of top 25, 239,000,000 videos), #funnyvideo (2 of top 25, 56,000,000 videos), #dogs (2 of top 25, 8,000,000 videos)
+- Category of top results: [['People & Blogs', 10], ['Entertainment', 6], ['Pets & Animals', 5], ['Gaming', 2], ['Travel', 1], ['Comedy', 1]] · 1M+ views: [['People & Blogs', 10], ['Entertainment', 6], ['Pets & Animals', 5], ['Gaming', 2], ['Travel', 1], ['Comedy', 1]]
+- Our category: 28 (kept). 1M+ results are mostly funny clips (People & Blogs, Entertainment, Pets & Animals); ours is animal science = 28, kept.
+
+## Old → new
+- Title: "Cats vs Dogs: Who's Smarter, and Who Loves You More?" → "Cats vs Dogs: Who's Smarter, and Who Loves You More?"
+- Tags old (16): TrueWhys, animal science, are dogs smarter than cats, cat hearing, cat purr, cats vs dogs, cats vs dogs intelligence, do cats know their names, do cats love their owners, dog sense of smell, dog vs cat brain, how do cats drink water, how dogs drink water, pet facts, puppy eyes, why do dogs make puppy eyes
+- Tags new (22): cats vs dogs, cat vs dog, dogs vs cats, are cats smarter than dogs, are dogs smarter than cats, are cats more intelligent than dogs, cats vs dogs intelligence, do cats love their owners, do cats love their owners experiment, do cats know their names, dog vs cat brain, cats vs dogs drinking water, how do cats drink water, how dogs drink water, cat purr, cat hearing, dog sense of smell, why do dogs make puppy eyes, pet facts, animal science, animal facts, TrueWhys
+- Hashtags new: #cats #dogs #catvsdog #pets #cat #dog #animals #animalfacts #science
+- Description first 2 lines new: Cats vs dogs, settled with real science. Your cat knows its own name. It just doesn't come. And your dog grew a new face muscle just to work on you. / 

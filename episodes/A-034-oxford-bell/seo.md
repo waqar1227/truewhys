@@ -1,0 +1,19 @@
+# SEO — This Bell Has Rung 10 Billion Times on the Same Batteries 🔔
+Video nIITazsKXPk · updated 2026-12-07 (owner 6 Dec 2026: keyword + hashtag research on every video) · tool: tools/seo_research.py "oxford electric bell"
+
+## Research (2026-12-06)
+- Sources: YouTube search autocomplete (suggestqueries ds=yt, a-z expansions); Google autocomplete; YouTube Data API search.list order=viewCount last 12 months + videos.list; youtube.com/hashtag/<tag> video counts
+- Top keywords: oxford electric bell; longest running experiment; oxford bell; clarendon laboratory; physics; longest running battery; science; shorts; dry pile battery; oxford university; clarendon dry pile; amazing science facts; oxford electric bell sound; оксфорд; наука; интересные факты; изобретения; батарея; технологии; электричество
+- YouTube autocomplete: oxford electric bell; longest running experiment; oxford electric bell sound; longest running study on happiness; oxford electric bell or clarendon dry pile; veritasium longest running experiment; oxford electric bell hindi; oxford bell; oxford electric bell box; oxford electric bell experiment; oxford electric bell fantasy; oxford electric bell jar; oxford electric bell labs; oxford electric bell model; oxford electric bell quesadilla sauce
+- Google autocomplete: oxford electric bell; oxford electric bell battery; oxford electric bell sound; oxford electric bell experiment; oxford electric bell live; oxford electric bell live stream; oxford electric bell video; oxford electric bell wiki
+- Top videos (most viewed, last 12 months): ⚡ Самая долговечная батарея в мире! #технологии #наука  (5,835,743) | Este dispositivo tiene batería infinita 🔋 (1,711,815) | This Battery Has Lasted 184 Years?! ⚡️ (1,389,178) | Oxford Electric Bell (1,338,084) | The Bell That Has Been Ringing Since 1840 (1,207,169)
+- Hashtags seen in top results: #science (6 of top 25, 11,000,000 videos), #sciencefacts (5 of top 25, 3,600,000 videos), #oxfordelectricbell (5 of top 25, 100 videos), #battery (4 of top 25, 501,000 videos), #engineering (3 of top 25, 3,700,000 videos), #physics (3 of top 25, 3,800,000 videos), #oxfordbell (3 of top 25, 100 videos), #history (3 of top 25, 20,000,000 videos), #electricbell (2 of top 25, 1,000 videos), #oxford (2 of top 25, 114,000 videos)
+- Category of top results: [['Education', 9], ['Science & Technology', 8], ['People & Blogs', 5], ['Autos', 1], ['Film & Animation', 1], ['Entertainment', 1]] · 1M+ views: [['Science & Technology', 4], ['Education', 1]]
+- Our category: 28 (kept). 1M+ results mostly Science & Technology (4 of 5), same as ours.
+
+## Old → new
+- Title: "This Bell Has Rung 10 Billion Times on the Same Batteries 🔔" → "This Bell Has Rung 10 Billion Times on the Same Batteries 🔔"
+- Tags old (18): 10 billion rings, TrueWhys, battery that never dies, bell ringing since 1840, clarendon dry pile, did you know, dry pile, history of science, longest running experiment, oldest battery, oxford, oxford electric bell, physics, science facts, science mystery, static electricity, strange experiments, world's most durable battery
+- Tags new (22): oxford electric bell, oxford electric bell battery, oxford electric bell sound, oxford electric bell experiment, the oxford electric bell, oxford bell, clarendon dry pile, clarendon laboratory, dry pile battery, longest running experiment, longest running battery, oldest battery, battery that never dies, world's most durable battery, bell ringing since 1840, zamboni pile, static electricity, history of science, science mystery, physics, science facts, TrueWhys
+- Hashtags new: #shorts #science #sciencefacts #physics #battery #engineering #history #oxford #oxfordelectricbell
+- Description first 2 lines new: The Oxford Electric Bell (Clarendon Dry Pile). This bell in Oxford has been ringing almost nonstop since 1840, on the same batteries. About ten billion rings so far, and nobody knows exactly what's inside them. / 

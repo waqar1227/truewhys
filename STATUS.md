@@ -1,6 +1,7 @@
 # STATUS (read the NEXT list first)
 
 ## NEXT (keep this list short; heartbeat does only these)
+DONE 7 Dec (owner 6 Dec SEO request): all 28 private/scheduled videos (+ A-037, public 6 Dec) re-keyworded with tools/seo_research.py (YouTube+Google autocomplete, top-video tags/hashtags/categories) → tools/seo_apply.py: 15–25 researched tags, keyword lead in the description, 6–10 hashtags, 11 titles sharpened (e.g. A-033 'Why Do Planes Have Ashtrays If You Can't Smoke? ✈️', A-036 'He Cracked His Knuckles 36,500 Times to Test a Myth 🖐️', L6 'Why You Forget Why You Walked Into a Room (7 Brain Glitches)'). Category, publishAt, AI field unchanged (verified). Per-video seo.md; log research/seo_cache/updated.json. Categories checked vs 1M+ videos: kept (top results are mixed, mostly People & Blogs/Education). New QA step SKILL §9 'SEO researched'.
 DONE 4 Dec: A-037 magnet pipe (owner's 10-s Short) Q2e9foBEd98, Style R Kaggle GPU (render queued ~20 h, slot moved by owner from 3 Dec), QA pass, thumb set, SRT up, AI field Yes, registers. Sun 6 Dec 13:00 UTC. 48-h check 8 Dec.
 (22 Nov) Read only: this list, CLAUDE.md, and the files a task names. Older notes: docs/status_archive_2026-11-22.md.
 Rules added 22 Nov (all in CLAUDE.md): 5 posts/week, 1 per day, Mon+Wed free, long Sun 17:00, Shorts Tue/Thu/Fri/Sat 18:00 UTC

@@ -1,0 +1,19 @@
+# SEO — How a Failed 1957 Wallpaper Became Bubble Wrap 🫧
+Video 3Kl_Unm5Uoc · updated 2026-12-07 (owner 6 Dec 2026: keyword + hashtag research on every video) · tool: tools/seo_research.py "bubble wrap history"
+
+## Research (2026-12-06)
+- Sources: YouTube search autocomplete (suggestqueries ds=yt, a-z expansions); Google autocomplete; YouTube Data API search.list order=viewCount last 12 months + videos.list; youtube.com/hashtag/<tag> video counts
+- Top keywords: bubble wrap history; bubble wrap; accidental inventions; alfred fielding; marc chavannes; sealed air; bubble wrap wallpaper; interesting facts; ibm 1401; science facts; mind blowing facts; packaging history; failed inventions; who invented bubble wrap; bubble wrap story; bubble wrap history wallpaper; bubbles in wallpaper; vat-19; vat19; vat 19
+- YouTube autocomplete: bubble wrap history; bubble wrap wallpaper; bubble wrap story; bubbles in wallpaper; bubble wrap history channel; bubble wrap history department; bubble wrap history google; bubble wrap history lyrics; bubble wrap history museum; history of bubble wrap; bubble wrap history podcast; bubble wrap history quizlet; bubble wrap history report; bubble wrap history search; bubble wrap history unit 1
+- Google autocomplete: bubble wrap history; bubble wrap history wallpaper; plastic wrap history; shrink wrap history; bubble wrap invented; bubble wrap origin; bubble wrap invented as wallpaper; bubble wrap story
+- Top videos (most viewed, last 12 months): Bubble Wrap’s Amazing History! (256,262) | Пузырчатая пленка (231,385) | The Invention Of Bubble Wrap 🫧 #shorts #facts (183,279) | История пупырки  #history #факты (124,996) | Bubble Wrap பழங்காலத்துல இருந்தா? 🤯 #shorts #history (57,590)
+- Hashtags seen in top results: #bubblewrap (15 of top 25, 17,000 videos), #history (14 of top 25, 20,000,000 videos), #inventions (9 of top 25, 1,400,000 videos), #didyouknow (8 of top 25, 5,800,000 videos), #funfacts (4 of top 25, 2,900,000 videos), #ibm (3 of top 25, 63,000 videos), #facts (2 of top 25, 47,000,000 videos), #اختراعات (2 of top 25, 63,000 videos), #تاريخ (2 of top 25, 920,000 videos), #معلومات (2 of top 25, 1,000,000 videos)
+- Category of top results: [['People & Blogs', 10], ['Entertainment', 7], ['Education', 6], ['Science & Technology', 2]] · 1M+ views: []
+- Our category: 28 (kept). Top results People & Blogs/Entertainment/Education, none 1M+; inventions = 28 by our rule, kept.
+
+## Old → new
+- Title: "How a Failed 1957 Wallpaper Became Bubble Wrap 🫧" → "How a Failed 1957 Wallpaper Became Bubble Wrap 🫧"
+- Tags old (18): 1957, TrueWhys, accidental inventions, bubble wrap, bubble wrap history, bubble wrap invented by accident, bubble wrap wallpaper, did you know, everyday objects, fun facts, history of everyday things, how bubble wrap was invented, invention story, inventions by accident, packaging, satisfying, science and technology, who invented bubble wrap
+- Tags new (21): bubble wrap history, history of bubble wrap, bubble wrap, bubble wrap wallpaper, bubble wrap invented as wallpaper, bubble wrap history wallpaper, how bubble wrap was invented, who invented bubble wrap, bubble wrap invented, bubble wrap origin, bubble wrap story, the invention of bubble wrap, alfred fielding, marc chavannes, sealed air, failed inventions, accidental inventions, inventions by accident, packaging history, invention story, TrueWhys
+- Hashtags new: #shorts #bubblewrap #history #inventions #didyouknow #funfacts #1950s #innovation
+- Description first 2 lines new: How did a failed wallpaper become bubble wrap? In 1957, two engineers in New Jersey sealed two shower curtains together, trapping rows of air bubbles inside, and tried to sell it as fancy textured wallpaper. Nobody wanted bumpy walls. They tried it as greenhouse insulation, and that flopped too. / 

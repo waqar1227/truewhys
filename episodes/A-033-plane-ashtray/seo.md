@@ -1,0 +1,19 @@
+# SEO — Why Do Planes Have Ashtrays If You Can't Smoke? ✈️
+Video rXEOJ5qUawA · updated 2026-12-07 (owner 6 Dec 2026: keyword + hashtag research on every video) · tool: tools/seo_research.py "why do planes have ashtrays"
+
+## Research (2026-12-06)
+- Sources: YouTube search autocomplete (suggestqueries ds=yt, a-z expansions); Google autocomplete; YouTube Data API search.list order=viewCount last 12 months + videos.list; youtube.com/hashtag/<tag> video counts
+- Top keywords: airplane ashtray; aviation; why planes have ashtrays; shorts; why do planes have ashtrays; viral; aviation facts; did you know; fun facts; airplane bathroom; contrainte de vol; interdit de fumer; vol varig 820; avion; le saviez-vous; cendrier avion; incendie en avion; anecdote; sécurité aérienne; cendrier
+- YouTube autocomplete: why do planes have ashtrays; airplane ashtray; airplane bathroom; airplane bathroom scene; why do planes have ashtrays anymore; why do planes have ashtrays bunnings; why do planes have winglets; why do planes have ashtrays definition; why do planes have ashtrays ebay; why do planes have ashtrays for sale; why do planes have ashtrays glass; why do planes have ashtrays huge selection; why do planes have ashtrays in the bathrooms; why do airplanes stay in the air; why do planes have ashtrays kanye
+- Google autocomplete: why do planes have ashtrays; why do planes have ashtrays if you can't smoke; why do planes have ashtrays in the bathroom; why do planes still have ashtrays; why do planes have cigarette ashtrays; why do modern planes have ashtrays; why do new planes have ashtrays; why do planes still have ashtrays in the bathroom
+- Top videos (most viewed, last 12 months): Why do planes have ashtrays? (2,744,106) | Why Plane Toilets Still Have Ashtrays (291,343) | Le cendrier des toilettes d'avion existe à cause d'un d (184,466) | Why Airplanes Still Have Ashtrays Even Though Smoking I (84,526) | Why Do Airplane Bathrooms Have Ashtrays? ✈️ (67,291)
+- Hashtags seen in top results: #aviation (14 of top 25, 4,500,000 videos), #didyouknow (8 of top 25, 5,800,000 videos), #planes (6 of top 25, 380,000 videos), #animation (5 of top 25, 33,000,000 videos), #airplane (4 of top 25, 1,800,000 videos), #funfacts (4 of top 25, 2,900,000 videos), #travel (3 of top 25, 68,000,000 videos), #shortsfeed (2 of top 25, 239,000,000 videos), #pilot (2 of top 25, 653,000 videos), #ytshorts (2 of top 25, 311,000,000 videos)
+- Category of top results: [['People & Blogs', 15], ['Education', 4], ['Entertainment', 3], ['Film & Animation', 2], ['Autos', 1]] · 1M+ views: [['People & Blogs', 1]]
+- Our category: 28 (kept). Top results mostly People & Blogs; aviation/science explainer = 28, kept. Old title was 70 characters.
+
+## Old → new
+- Title: "Why Plane Toilets Still Need Ashtrays (Smoking Banned Since 2000) ✈️" → "Why Do Planes Have Ashtrays If You Can't Smoke? ✈️"
+- Tags old (18): TrueWhys, airplane ashtray, airplane design, airplane facts, airplane lavatory, ashtray on airplane, aviation safety, did you know, faa rules, fire safety, flight facts, no smoking on planes, plane bathroom, plane toilet ashtray, travel facts, weird rules, why do planes have ashtrays, why does this exist
+- Tags new (20): why do planes have ashtrays, why do planes have ashtrays if you can't smoke, why do planes still have ashtrays, why do planes have ashtrays in the bathroom, airplane ashtray, plane toilet ashtray, airplane bathroom ashtray, ashtray on airplane, airplane bathroom, airplane lavatory, no smoking on planes, faa rules, aviation safety, fire safety, airplane facts, aviation facts, flight facts, travel facts, did you know, TrueWhys
+- Hashtags new: #shorts #aviation #airplane #planes #didyouknow #funfacts #travel #pilot
+- Description first 2 lines new: Why does a no-smoking plane toilet have an ashtray? Smoking on every US flight has been banned since 2000, yet the rules still demand an ashtray on or near every lavatory door. / 
