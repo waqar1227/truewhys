@@ -29,8 +29,8 @@ TASKS in order:
    NEW-4 A-041 pigeons session_01BQj2DcaF7nVWUy5Jxiiyuz (voice 13–14 Dec+). Each reports to this production session when uploaded.
 2. Measurement: 48-h checks (stayed %, rel. retention 10 %, avg % viewed, likes/view, shares → topic_results.md, one lesson line):
    A-037 magnet 8–9 Dec (judge by stayed %, not views; 7 Dec: 2,851 views, 8 likes = 0.28 %, analytics not in yet) · A-036 14 Dec · A-035 10 Dec · then every new upload 2 days after it goes public.
-   Lean twice-weekly check: proposed to the owner 7 Dec, NOT enabled until he says yes.
-3. Decision Sat 9 Jan (audit Part 10): if ≥ 2 of NEW-1…4 beat the old median by ≥ 50 % on stayed % or 7-day views → 2 new-formula Shorts/week (Tue + Thu)
+   Owner 7 Dec (via session_01BQj2Dg2o8kJNQ8L8C68qLv): NO twice-weekly check, no scheduled check of any kind. Do 48-h/7-day measurements only when he asks.
+3. Decision Sat 9 Jan (audit Part 10; do it when the owner asks): if ≥ 2 of NEW-1…4 beat the old median by ≥ 50 % on stayed % or 7-day views → 2 new-formula Shorts/week (Tue + Thu)
    and push the backlog later; only the Wow lane wins → shift there; nothing wins → test the next suspect.
 4. After each long goes public: pinned comment (`python lib/youtube.py comment episodes/<B-ep>/upload_meta.json`), owner pins it + sets Related video
    on its cut Shorts: L6 18 Dec (B-006, cut zvHTp6BC06E) · L7 1 Jan (B-007, cut KnGjNdHW0l4) · L8 15 Jan (B-008, cut boL0jEN4dNU) ·

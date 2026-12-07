@@ -1,6 +1,6 @@
 # Proposals to the owner (7 Dec 2026, audit Part 11 steps 2 + 7). Nothing here is changed until the owner says yes.
 
-## A. One lean twice-weekly check (audit step 2)
+## A. One lean twice-weekly check (audit step 2) — OWNER SAID NO (7 Dec). Not enabled; measurements only when he asks.
 - What: re-enable ONE scheduled task, Sonnet, Sun + Wed 02:00 Pakistan (Sat + Tue 21:00 UTC), bound to a small session with the repo.
 - It does only: `python3 lib/yt_stats.py 28` + `python3 tools/topic_results.py`; the 48-h / 7-day checks due (stayed %, rel. retention 10 %,
   avg % viewed, likes/view, shares → topic_results.md, one lesson line); the "AFTER YOUTUBE QUOTA RESET" list; anything due in STATUS NEXT.
