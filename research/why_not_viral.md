@@ -31,7 +31,7 @@ first second and the line right after the hook**, not the idea of the channel. L
 2. **Line 2 raises the stakes, never background.** Context (year/place) goes on screen as a small label while the story moves.
 3. **Open loop to the end:** the answer/twist lands in the last 3 s, then the last frame matches the first (loop).
 4. **Topic filter:** everyday object / body / "would you" / trending-now; ≤ 2 of one theme in a row; skip niche history unless the hook is universal.
-5. **Shorts 25–40 s,** a new visual every 1.5–2.5 s, no dead air.
+5. **(Length replaced 7 Dec: by lane, see CLAUDE.md.)** a new visual every 1.5–2.5 s, no dead air.
 6. **Style test:** compare Style R (3D) and Style F (2D) Shorts on stayed % and avg % viewed after 48 h; shift to the winner.
 7. **Long videos:** cold open from the most dramatic moment (L4 "Hanged for this?"), a new mini-mystery every 30–45 s, each cut Short sets the
    long video as its Related video (owner, Studio).

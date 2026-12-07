@@ -7,7 +7,7 @@
   Max ~10 tool calls; if nothing is due, stop in 3. No new videos, no edits beyond those files.
 - Cost: a small part of your Claude usage twice a week. Without it nobody does the 48-h checks (both old jobs are off since 30 Nov).
 
-## B. Slimmer CLAUDE.md (audit step 7)
+## B. Slimmer CLAUDE.md (audit step 7) — OWNER SAID YES (7 Dec). DONE: 27.9 KB → 16.4 KB, full old text in docs/rules_history.md; AI field per video ("always decide yes or no as per video content").
 - Today 27.5 KB, read by every session. Proposal: keep only current rules (~10 KB): ethics/religion, quality gates (link to Quality standard v3),
   keys, upload/timing rules, the 7 Dec plan; move history and examples to docs/rules_history.md.
 - ONE Shorts length rule by lane (today 3 conflicting ones: 22–35 s, 25–40 s, 35–55 s): Story 45–60 s, Wow 10–20 s, Trend 30–45 s.

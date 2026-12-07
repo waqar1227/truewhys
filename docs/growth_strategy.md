@@ -7,7 +7,7 @@
    hangman gloves), and trending (GTA 6: 1 707 in a day). **Losers (5–200):** old jobs/medieval and the pirate run (7 pirate Shorts in a row).
 3. **The first second decides:** winners keep 50–60 % of viewers instead of swiping (stayed %), losers 25–30 %. Relative retention at 10 % is
    mostly under 0.5, so our openings were weaker than similar videos → first-3-seconds rule (owner 22 Nov).
-4. **Length:** best average viewed: Brain freeze 34 s (93 %), Hangman 24 s (83 %), Pirate vote 22 s (97 %). → Shorts 22–35 s.
+4. **Length:** best average viewed: Brain freeze 34 s (93 %), Hangman 24 s (83 %), Pirate vote 22 s (97 %). → (replaced 7 Dec: length by lane, see CLAUDE.md)
 5. **Subscribers:** 19 total; best converters: Quicksand (6), Plane windows (4), Pirate parrots (3) = relatable "you" topics.
 
 ## The plan (all policy-safe)

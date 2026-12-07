@@ -148,7 +148,7 @@ library grows, episodes get longer and faster to make without losing quality.
 |---|---|---|
 | **B. Long video (priority)** | 5–8 min at the start, 8–12 min once the asset library is big | Style T, 5–10 chapters or list items |
 | **C. Shorts cut from B** | 20–55 s, **5–10 per long video** (as many as stand alone) | Re-compose B's moments in 9:16 from the same assets (not a crop), new hook line |
-| A. Standalone Short | 35–55 s | Separate topic, Style T (or Style R test) |
+| A. Standalone Short | by lane (CLAUDE.md, 7 Dec): Story 45–60 s · Wow 10–20 s · Trend 30–45 s | Separate topic, Style T (or Style R test) |
 | D. Compilation | 8–15 min | 10–20 of our own Shorts by theme, vertical on blurred 16:9 background, narrated links |
 
 **Cadence (quality first, no fixed schedule):**
