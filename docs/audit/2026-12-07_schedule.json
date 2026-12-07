@@ -1,0 +1,541 @@
+{
+ "made": "2026-12-07 by the audit session (session_01BQj2DcccWT9GTBD83mkQUJ, branch claude/gallant-clarke-edt1qt); report: docs/audit/2026-12-07_growth_audit.md",
+ "owner_authority": [
+  "Owner, 7 Dec 2026, audit request: \"...then can change the already scheduled videos time, days and weekly frequencey as well.\"",
+  "Owner, 7 Dec 2026: \"whatever you decide for weekly posting frequency, just make sure shorts of the long video should go public after long episode\""
+ ],
+ "decision": {
+  "shorts_per_week": 3,
+  "shorts_slots_utc": [
+   "Tue 13:00",
+   "Thu 13:00 (NEW slot for new-formula Shorts)",
+   "Sat 13:00"
+  ],
+  "long_slot_utc": "every 2nd Friday 14:00 (18 Dec, 1 Jan, 15 Jan, 29 Jan, 12 Feb; 26 Feb only if decided on 20 Jan)",
+  "hard_rule": "A cut Short NEVER goes public before its long video (owner, 7 Dec). Its first cut goes the next day, Sat 13:00 UTC.",
+  "unchanged": "max 1 post per day; >= 2 days per week with no post; publishAt >= 1 h after upload; standalone Shorts >= 6 h from any other video",
+  "buffer_note": "The Thursday slot is outside the 30-day-buffer pause (owner's 7 Dec frequency authority). The Tue/Sat backlog stays the buffer."
+ },
+ "how_to_move": "python tools/yt_reschedule.py <video_id> <to> <episode_dir>   (run in this order; ~51 quota units each; verify with videos.list afterwards)",
+ "moves_30_days": [
+  {
+   "order": 1,
+   "video_id": "jPrVioaxbNY",
+   "episode_dir": "episodes/A-030-string-lights",
+   "from_utc": "2026-12-22T13:00:00Z",
+   "to_utc": "2026-12-10T13:00:00Z",
+   "why": "Christmas-lights topic belongs in decorating season, not 3 days before Christmas; opens the Tue 22 Dec slot for NEW-2"
+  },
+  {
+   "order": 2,
+   "video_id": "_6wnNSSo4fU",
+   "episode_dir": "episodes/A-027-reindeer-eyes",
+   "from_utc": "2026-12-26T13:00:00Z",
+   "to_utc": "2026-12-24T13:00:00Z",
+   "why": "reindeer topic before Christmas, not after; frees Sat 26 Dec"
+  },
+  {
+   "order": 3,
+   "video_id": "VAUl6EfZebw",
+   "episode_dir": "episodes/A-022-padlock-hole",
+   "from_utc": "2027-01-23T13:00:00Z",
+   "to_utc": "2026-12-26T13:00:00Z",
+   "why": "Style R breaks the run of 13 Style F uploads (15 Dec - 16 Jan)"
+  },
+  {
+   "order": 4,
+   "video_id": "Ydk7QtOzx7M",
+   "episode_dir": "episodes/B-005-annoying-science/shorts/C2-spaghetti",
+   "from_utc": "2027-01-05T13:00:00Z",
+   "to_utc": "2027-01-07T13:00:00Z",
+   "why": "opens Tue 5 Jan for NEW-4; still after its long (L5, public 4 Dec)"
+  }
+ ],
+ "moves_jan_feb": [
+  {
+   "order": 5,
+   "video_id": "cXgM0GJELw0",
+   "episode_dir": "episodes/B-004-shape-secrets/shorts/C2-yellow-stop-signs",
+   "from_utc": "2027-01-12T13:00:00Z",
+   "to_utc": "2027-01-23T13:00:00Z",
+   "why": "fills the Sat 23 Jan gap; still after its long (L4, public 29 Nov)"
+  },
+  {
+   "order": 6,
+   "video_id": "1I_m4OaiQzE",
+   "episode_dir": "episodes/A-019-ambulance",
+   "from_utc": "2027-01-26T13:00:00Z",
+   "to_utc": "2027-01-12T13:00:00Z",
+   "why": "Style R between F Shorts (7 + 9 Jan) and the F long L8 (15 Jan)"
+  },
+  {
+   "order": 7,
+   "video_id": "sJ8lsYNlHTk",
+   "episode_dir": "episodes/A-024-microwave-mesh",
+   "from_utc": "2027-02-09T13:00:00Z",
+   "to_utc": "2027-01-26T13:00:00Z",
+   "why": "fills Tue 26 Jan; Style R"
+  },
+  {
+   "order": 8,
+   "video_id": "AshEYTYzMyI",
+   "episode_dir": "episodes/A-010-wrinkly-fingers",
+   "from_utc": "2027-02-20T13:00:00Z",
+   "to_utc": "2027-02-09T13:00:00Z",
+   "why": "fills Tue 9 Feb; Sat 20 Feb becomes free"
+  }
+ ],
+ "moves_note": "Do both lists in one batch now (the Jan-Feb list fixes a 5-in-a-row Style F run on 7-16 Jan). Re-check lead characters and palettes first (not visible to the audit). Must be done before Mon 11 Jan 12:00 UTC at the latest.",
+ "calendar": [
+  {
+   "date": "2026-12-08",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "WXXfBNNTtJ0",
+   "episode_dir": "episodes/A-035-paper-moon",
+   "title": "Fold Paper 42 Times and It Would Reach the Moon 🌕",
+   "style": "R",
+   "kind": "short",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "jPrVioaxbNY",
+   "episode_dir": "episodes/A-030-string-lights",
+   "title": "Why One Bad Bulb Can Turn Off All Your Christmas Lights",
+   "style": "F",
+   "kind": "short",
+   "status": "move",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "ka5Lt5BxeYE",
+   "episode_dir": "episodes/A-036-knuckle-test",
+   "title": "He Cracked His Knuckles 36,500 Times to Test a Myth 🖐️",
+   "style": "T",
+   "kind": "short",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "-8MLpCFqDuw",
+   "episode_dir": "episodes/A-026-tongue-pole",
+   "title": "Why Your Tongue Gets Stuck to a Frozen Pole ❄️",
+   "style": "F",
+   "kind": "short",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "NEW-1",
+   "episode_dir": null,
+   "title": "The Fake Army That Lifted Tanks With Their Hands 🎈",
+   "style": "T",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fri",
+   "utc": "14:00",
+   "video": "acW1qBL5TzI",
+   "episode_dir": "episodes/B-006-brain-glitches",
+   "title": "Why You Forget Why You Walked Into a Room (7 Brain Glitches)",
+   "style": "F",
+   "kind": "long",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "zvHTp6BC06E",
+   "episode_dir": "episodes/B-006-brain-glitches/shorts/C1-phantom",
+   "title": "Why You Feel Your Phone Buzz When It Didn't",
+   "style": "F",
+   "kind": "cut",
+   "status": "keep",
+   "after_long": "acW1qBL5TzI"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "NEW-2",
+   "episode_dir": null,
+   "title": "The Fake Town That Accidentally Became Real 🗺️",
+   "style": "T",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "_6wnNSSo4fU",
+   "episode_dir": "episodes/A-027-reindeer-eyes",
+   "title": "Why Reindeer Eyes Turn Blue in Winter 🦌",
+   "style": "F",
+   "kind": "short",
+   "status": "move",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "VAUl6EfZebw",
+   "episode_dir": "episodes/A-022-padlock-hole",
+   "title": "What's the Tiny Hole at the Bottom of a Padlock For? 🔒",
+   "style": "R",
+   "kind": "short",
+   "status": "move",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "MC19B4dK33U",
+   "episode_dir": "episodes/A-031-ball-drop",
+   "title": "The Real Reason for the New Year's Eve Ball Drop 🎆",
+   "style": "F",
+   "kind": "short",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "NEW-3",
+   "episode_dir": null,
+   "title": "This Candle Relights Itself Through Its Own Smoke 🕯️",
+   "style": "R",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fri",
+   "utc": "14:00",
+   "video": "NnTHvcf23Vc",
+   "episode_dir": "episodes/B-007-cats-vs-dogs",
+   "title": "Cats vs Dogs: Who's Smarter, and Who Loves You More?",
+   "style": "F",
+   "kind": "long",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "KnGjNdHW0l4",
+   "episode_dir": "episodes/B-007-cats-vs-dogs/shorts/C1-puppy-eyes",
+   "title": "Why Dogs Make Puppy Eyes at You",
+   "style": "F",
+   "kind": "cut",
+   "status": "keep",
+   "after_long": "NnTHvcf23Vc"
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "NEW-4",
+   "episode_dir": null,
+   "title": "The Missile Steered by Pigeons (It Actually Worked) 🐦",
+   "style": "T",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "Ydk7QtOzx7M",
+   "episode_dir": "episodes/B-005-annoying-science/shorts/C2-spaghetti",
+   "title": "Why You Can't Break Spaghetti in Two 🍝",
+   "style": "F",
+   "kind": "cut",
+   "status": "move",
+   "after_long": "L5 (public 4 Dec)"
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "3Kl_Unm5Uoc",
+   "episode_dir": "episodes/A-032-bubble-wrap",
+   "title": "How a Failed 1957 Wallpaper Became Bubble Wrap 🫧",
+   "style": "F",
+   "kind": "short",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "1I_m4OaiQzE",
+   "episode_dir": "episodes/A-019-ambulance",
+   "title": "Why Is AMBULANCE Written Backwards? 🚑",
+   "style": "R",
+   "kind": "short",
+   "status": "move",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-14",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "NEW-5",
+   "episode_dir": null,
+   "title": "(story lane; style T or R, NOT F; title must not start with Why)",
+   "style": "T",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-15",
+   "weekday": "Fri",
+   "utc": "14:00",
+   "video": "NcqUJHj9Sd8",
+   "episode_dir": "episodes/B-008-accidental-inventions",
+   "title": "How 7 Everyday Things Were Invented by Accident",
+   "style": "F",
+   "kind": "long",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-16",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "boL0jEN4dNU",
+   "episode_dir": "episodes/B-008-accidental-inventions/shorts/C1-microwave",
+   "title": "How a Melted Candy Bar Invented the Microwave 🍫",
+   "style": "F",
+   "kind": "cut",
+   "status": "keep",
+   "after_long": "NcqUJHj9Sd8"
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "rXEOJ5qUawA",
+   "episode_dir": "episodes/A-033-plane-ashtray",
+   "title": "Why Do Planes Have Ashtrays If You Can't Smoke? ✈️",
+   "style": "R",
+   "kind": "short",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "NEW-6",
+   "episode_dir": null,
+   "title": "(any lane; title must not start with Why)",
+   "style": "T",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-23",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "cXgM0GJELw0",
+   "episode_dir": "episodes/B-004-shape-secrets/shorts/C2-yellow-stop-signs",
+   "title": "Why Stop Signs Used to Be Yellow 🛑",
+   "style": "F",
+   "kind": "cut",
+   "status": "move",
+   "after_long": "L4 (public 29 Nov)"
+  },
+  {
+   "date": "2027-01-26",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "sJ8lsYNlHTk",
+   "episode_dir": "episodes/A-024-microwave-mesh",
+   "title": "Why Is There a Metal Mesh in Your Microwave Door?",
+   "style": "R",
+   "kind": "short",
+   "status": "move",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-28",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "NEW-7",
+   "episode_dir": null,
+   "title": "(style R or F, NOT T: L9 + L9-C1 follow; title must not start with Why)",
+   "style": "R",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-29",
+   "weekday": "Fri",
+   "utc": "14:00",
+   "video": "XD-bFzgixPw",
+   "episode_dir": "episodes/B-009-flight-secrets",
+   "title": "Why Planes Dim the Lights for Landing + 6 Flight Secrets ✈️",
+   "style": "T",
+   "kind": "long",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2027-01-30",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "4p2E94GpiLE",
+   "episode_dir": "episodes/B-009-flight-secrets/shorts/C1-mask-first",
+   "title": "The 30-Second Reason You Put Your Oxygen Mask On First ✈️",
+   "style": "T",
+   "kind": "cut",
+   "status": "keep",
+   "after_long": "XD-bFzgixPw"
+  },
+  {
+   "date": "2027-02-02",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "3ZAI7vLZZkE",
+   "episode_dir": "episodes/A-023-foot-asleep",
+   "title": "Why Does Your Foot Fall Asleep? 🦶",
+   "style": "F",
+   "kind": "short",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2027-02-04",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "NEW-8",
+   "episode_dir": null,
+   "title": "(style T or R, NOT F; title must not start with Why)",
+   "style": "T",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  },
+  {
+   "date": "2027-02-06",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "nIITazsKXPk",
+   "episode_dir": "episodes/A-034-oxford-bell",
+   "title": "This Bell Has Rung 10 Billion Times on the Same Batteries 🔔",
+   "style": "F",
+   "kind": "short",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2027-02-09",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "AshEYTYzMyI",
+   "episode_dir": "episodes/A-010-wrinkly-fingers",
+   "title": "Why Your Fingers Wrinkle in Water but Your Face Doesn't",
+   "style": "F",
+   "kind": "short",
+   "status": "move",
+   "after_long": null
+  },
+  {
+   "date": "2027-02-11",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "NEW-9",
+   "episode_dir": null,
+   "title": "(style T or R, NOT F: L10 + L10-C1 are F; title must not start with Why)",
+   "style": "T",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  },
+  {
+   "date": "2027-02-12",
+   "weekday": "Fri",
+   "utc": "14:00",
+   "video": "bWbn2fX5fPs",
+   "episode_dir": "episodes/B-010-pitch-drop",
+   "title": "This Drop Takes 10 Years to Fall: The Pitch Drop Experiment",
+   "style": "F",
+   "kind": "long",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2027-02-13",
+   "weekday": "Sat",
+   "utc": "13:00",
+   "video": "WrvjIFGQsoU",
+   "episode_dir": "episodes/B-010-pitch-drop/shorts/C1-pitch-drop",
+   "title": "He Waited 52 Years to See the Pitch Drop Fall 💧",
+   "style": "F",
+   "kind": "cut",
+   "status": "keep",
+   "after_long": "bWbn2fX5fPs"
+  },
+  {
+   "date": "2027-02-16",
+   "weekday": "Tue",
+   "utc": "13:00",
+   "video": "S8zIxiPXHpE",
+   "episode_dir": "episodes/A-017-cloudy-ice",
+   "title": "Why Is Ice Cloudy in the Middle? 🧊",
+   "style": "R",
+   "kind": "short",
+   "status": "keep",
+   "after_long": null
+  },
+  {
+   "date": "2027-02-18",
+   "weekday": "Thu",
+   "utc": "13:00",
+   "video": "NEW-10",
+   "episode_dir": null,
+   "title": "(any lane; title must not start with Why)",
+   "style": "T",
+   "kind": "short",
+   "status": "produce",
+   "after_long": null
+  }
+ ],
+ "new_video_rules": "NEW-n titles never start with 'Why'. NEW-5, NEW-8, NEW-9 must not be Style F; NEW-7 must not be Style T (variety rule). Styles shown for NEW-6/NEW-10 are placeholders: choose per production design.",
+ "free_slots": [
+  "Sat 2027-02-20 13:00 (after the A-010 move)",
+  "Fri 2027-02-26 14:00 (L11: decide on 20 Jan)"
+ ],
+ "checks_at_writing": "style never 3 in a row; <= 2 'Why' titles in a row; 1 post per day max; >= 2 empty days every week; every cut Short after its long: ALL PASS"
+}
