@@ -1,0 +1,18 @@
+# A-039 v1 (7 Dec 2026), NEW-2 Story Short, Style T. Story lane (audit 7 Dec Part 8). Facts: sources.md.
+H1|0|This town was invented to catch thieves.
+L01|0|The trap worked. That was the problem.
+L02|1|Nearly a hundred years ago, mapmakers had a nightmare: copycats.
+L03|1|Rivals copied their maps... and how do you prove someone copied a real road?
+L04|1|So two mapmakers invented a town. On an empty dirt road in New York.
+L05|2|The name? Their initials, scrambled. Agloe.
+L06|2|Population: zero. Perfect trap.
+L07|2|Years later, a rival's map lands on the desk...
+L08|2|and there it is. Agloe.
+L09|2|Gotcha!
+L10|3|But the rival's lawyers just smiled. Agloe is real.
+L11|3|Someone had opened a business right on that spot, and named it Agloe...
+L12|3|because they'd seen the name on a gas-station road map. His map.
+L13|4|The fake town had made itself real.
+L14|4|Decades later, the US government even added it to its list of place names.
+L15|4|Marked: not official.
+L16|4|The trap caught... itself.

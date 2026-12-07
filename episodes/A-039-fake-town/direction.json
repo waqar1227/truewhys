@@ -1,0 +1,59 @@
+{
+ "voice": "Achird",
+ "split": "scenes",
+ "max_takes": 5,
+ "persona": "A witty, dry storyteller talking to one friend across a table; smiles on punchlines; never an announcer.",
+ "0": "A YouTube Short. Start instantly, no breath: a calm, intriguing opening statement, then a dry, knowing beat with a short pause in the middle and a tiny smile at the end. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "1": "Conversational story mode: playful and mock-dramatic about the copycats, a rhetorical shrug on the question, then sly and pleased with the plan. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "2": "Playful reveal of a name with a short pause before it, deadpan and smug on the short joke, then rising suspense, a hushed discovery, and one short burst of pure triumph at the end. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "3": "Calm and amused: the twist. A short pause before the reveal, disbelief building, then a dry, delicious final punch after a clear pause. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "4": "Wry wonder, then matter-of-fact, then a deadpan joke after a beat, and a slow, smiling last line with a pause before its final word. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "lines": {
+  "H1": "calm, intriguing, confident",
+  "L01": "dry, knowing, tiny smile on 'problem'",
+  "L02": "playful, mock-dramatic",
+  "L03": "rhetorical shrug, faster then slower",
+  "L04": "sly, pleased, conspiratorial",
+  "L05": "playful, pause before 'Agloe'",
+  "L06": "deadpan, smug",
+  "L07": "rising suspense, slower",
+  "L08": "hushed, then savouring",
+  "L09": "triumphant burst, short",
+  "L10": "calm, amused, pause before 'Agloe is real'",
+  "L11": "disbelief building",
+  "L12": "dry punchline, pause before 'His map'",
+  "L13": "wry wonder, slower",
+  "L14": "matter-of-fact, lightly amused",
+  "L15": "deadpan",
+  "L16": "slow, smiling, pause before 'itself'"
+ },
+ "scenes": [
+  [
+   "H1",
+   "L01"
+  ],
+  [
+   "L02",
+   "L03",
+   "L04"
+  ],
+  [
+   "L05",
+   "L06",
+   "L07",
+   "L08",
+   "L09"
+  ],
+  [
+   "L10",
+   "L11",
+   "L12"
+  ],
+  [
+   "L13",
+   "L14",
+   "L15",
+   "L16"
+  ]
+ ]
+}

@@ -1,0 +1,25 @@
+# A-039 sources (2+ per claim; checked 7 Dec 2026)
+
+| claim in the script / on screen | sources |
+|---|---|
+| Mapmakers invented a fake town ("paper town", copyright trap) to catch copiers | NPR, Robert Krulwich, "An Imaginary Town Becomes Real, Then Not. True Story" (18 Mar 2014), syndicated https://www.wamc.org/2014-03-18/an-imaginary-town-becomes-real-then-not-true-story (npr.org blocked to our fetcher; original https://www.npr.org/blogs/krulwich/2014/03/18/290236647/) · Wikipedia "Agloe, New York" https://en.wikipedia.org/wiki/Agloe,_New_York (cites New Scientist 2006 "Copyright traps") · Amusing Planet "Agloe: A Fake Town That Became Real" (2017) https://www.amusingplanet.com/2017/03/agloe-fake-town-that-became-real_19.html · Big Think / Strange Maps #643 https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/ |
+| "Nearly a hundred years ago" (map made in the 1920s–1930s; sources differ: Wikipedia "1920s", NPR/Amusing Planet/Exploring Upstate "1930s") — so the script gives no exact year | NPR (above) · Wikipedia (above) · Exploring Upstate "The Town That Never Existed – Agloe, NY" (2014) https://exploringupstate.com/town-never-existed-agloe-ny |
+| Copiers were hard to catch because a map shows what really exists ("how do you prove someone copied a real road?") | NPR (above: "It's a map, they say. It describes what is.") · Amusing Planet (above) · Exploring Upstate (above: "Their map displayed factual information that exists publicly. How could you prove they stole it?") |
+| Two mapmakers: Otto G. Lindberg (General Drafting Co.) and his assistant Ernest Alpers | NPR · Wikipedia · Amusing Planet · Exploring Upstate |
+| On an empty dirt road in New York (Catskills, Delaware County, near Roscoe; Rockland–Beaverkill) | NPR ("just a dirt road") · Wikipedia ("dirt-road intersection in the Catskill Mountains … north of Roscoe") · Amusing Planet |
+| The name = their initials scrambled (O.G.L. + E.A. → AGLOE) | NPR ("a mix of the first letters in their names") · Wikipedia ("an anagram of their initials") · Amusing Planet |
+| "Population: zero" (no town existed) | NPR ("there was no town on that stretch") · Wikipedia ("phantom settlement") — script line is a joke on that fact |
+| Years later a rival's map (Rand McNally) showed Agloe in the same spot | NPR ("A few years later, Rand McNally … issued its own New York state map … same spelling") · Wikipedia ("later appeared on a map produced by Rand McNally") · Amusing Planet |
+| "Gotcha!" | NPR ("'Gotcha!' cried Lindberg") · Amusing Planet ("they had caught Rand McNally red-handed") |
+| The rival's lawyers answered that Agloe is real | NPR ("'No,' said the Rand McNally lawyers") · Amusing Planet ("Rand McNally's lawyers … proved the place was real") · Wikipedia ("Rand McNally representatives said the information … showed that a business with the name Agloe existed there") |
+| A business named Agloe had opened on that spot | NPR + Amusing Planet + Atlas Obscura (the famous telling: "Agloe General Store") · Wikipedia citing Binghamton Press 1 May 1930 ("Agloe Lodge Farms" incorporated), NYT (Sam Roberts, 29 Mar 2014) and Times Herald-Record (2016): a fishing lodge renamed **Agloe Lodge**; longtime residents say there was never a general store. → The script says only "a business", the picture shows a small roadside building with an "AGLOE" sign (no "General Store" text). |
+| They had seen the name on a gas-station road map (made by General Drafting, distributed by Esso) | NPR ("The owners had seen Agloe on a map distributed by Esso … Esso had bought that map from Lindberg and Alpers") · Amusing Planet (same) · Wikipedia ("Agloe appeared on maps made by General Drafting for Esso") |
+| The fake town became real (a real landmark) | Wikipedia ("making Agloe a real landmark") · NPR ("a made-up name for a made-up place inadvertently created a real place") |
+| Decades later the US government (USGS) added it to its place-names list (GNIS) as "Agloe (Not Official)", 25 Feb 2014 | Wikipedia (cites GNIS entry, 25 Feb 2014) · TopoQuest GNIS mirror, feature 2747085 "Agloe (not official) … locale … Delaware County, NY" https://topoquest.com/place-detail.php?id=2747085 · Amusing Planet ("In 2014, the US Geological Survey unofficially added Agloe to the Geographic Names Information System") |
+
+## Not claimed (single-sourced or disputed)
+- No courtroom, judge or verdict: NPR mentions "the court"/"the judge" and "one presumes … not guilty", Wikipedia says only that General Drafting "approached"
+  Rand McNally (citation needed). One Gizmodo piece claims a Supreme Court ruling: unverified, not used.
+- No "General Store" sign or wording (disputed, see above). The description mentions the lodge/store debate honestly.
+- No exact year; no real company logos (Esso, Rand McNally, General Drafting); company names appear only in the description sources.
+- Lindberg and Alpers are NOT drawn as likenesses and not named in the video; original characters (Mapmaker + Assistant) stand in.
