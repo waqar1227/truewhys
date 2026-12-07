@@ -386,6 +386,8 @@ def _music_bed(segs, total, ep_id, voice_lufs, act, forward=()):
     xf = int(1.6 * SR)
     pos, used = {}, []
     for m, t0, t1 in segs:
+        if m in (None, "none"):                         # A-039: a silent stretch (no music) on gags and the button
+            continue
         f = pick_track(m, ep_id)
         if f is None:
             pm = ROOT / f"library/music/procedural/{m}.wav"
