@@ -82,15 +82,15 @@ def turn_at(t, t0, to_left=True, dur=0.24):
     return a if u < 0.33 else ("front", False) if u < 0.67 else b
 
 
-def _surface(cid, expr, pl, pr, scale, prop=True, view="front"):
+def _surface(cid, expr, pl, pr, scale, prop=True, view="front", legs="stand"):
     pl, pr = _q(pl), _q(pr)
-    key = (cid, expr, pl, pr, scale, prop, view)
+    key = (cid, expr, pl, pr, scale, prop, view, legs)
     s = _CACHE.get(key)
     if s is None:
         x0, y0, w, h = VB
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} {y0} {w} {h}" width="{w}" height="{h}">'
                f'<g stroke="{cast2.INK}" stroke-width="{cast2.SW}" stroke-linejoin="round" stroke-linecap="round">'
-               f'{cast2.figure_svg(cid, expr, pl, pr, prop, view)}</g></svg>')
+               f'{cast2.figure_svg(cid, expr, pl, pr, prop, view, legs)}</g></svg>')
         png = cairosvg.svg2png(bytestring=svg.encode(), scale=scale)
         s = cairo.ImageSurface.create_from_png(io.BytesIO(png))
         if len(_CACHE) > 400:
@@ -108,7 +108,7 @@ def _blinking(t, seed):
 
 
 def char2(g, cid, x, y, h=900.0, expr="deadpan", pose_l="down", pose_r="hold", t=None, flip=False, rot=0.0, breathe=True, a=1.0,
-          blink=True, squash=0.0, prop=None, view=None):
+          blink=True, squash=0.0, prop=None, view=None, legs="stand"):
     """Draw cast v2.2 character `cid` with feet at (x, y), `h` design units tall.
     pose_l/pose_r: a pose name or a blend from pose_at(); view "front" | "3q" (3/4 turn to screen right; flip=True faces left)."""
     k = h / NOMINAL_H
@@ -121,10 +121,10 @@ def char2(g, cid, x, y, h=900.0, expr="deadpan", pose_l="down", pose_r="hold", t
     want = k * dev
     scale = min(4.0, max(0.25, math.ceil(want * 4) / 4))   # quantised raster scale (>= on-screen size)
     seed = sum(map(ord, cid))
-    e = "blink" if blink and _blinking(t, seed) and expr not in ("shocked",) else expr
+    e = "blink" if blink and _blinking(t, seed) and expr not in ("shocked", "jawdrop", "panic", "laugh") else expr
     pr_name = pose_r if isinstance(pose_r, str) else (pose_r[1] if pose_r[2] > 0.5 else pose_r[0])
     prop = (pr_name in ("hold", "down", "point")) if prop is None else prop   # hide the role prop when the hands grab or wave
-    surf = _surface(cid, e, pose_l, pose_r, scale, prop, view)
+    surf = _surface(cid, e, pose_l, pose_r, scale, prop, view, legs)
     br = 1 + (0.012 * math.sin((t or 0) * 2.4 + seed) if breathe and t is not None else 0)
     sy = br * (1 - squash); sx = (1 + squash * 0.6) / br ** 0.5
     c = g.c

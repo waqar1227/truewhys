@@ -1,0 +1,14 @@
+# A-038 v1 (7 Dec 2026), standalone Short, Style T, Story lane (audit NEW-1). Facts: sources.md. Scene index after the id (split "scenes").
+H1|0|Four soldiers just lifted a thirty-ton tank.
+L01|0|Two Frenchmen on bicycles saw it... and that was a big problem.
+L02|0|Because if the enemy ever found out... the whole trick was dead.
+L03|1|The tank? Rubber. Full of air.
+L04|1|This was the Ghost Army. France, 1944. About eleven hundred Americans... pretending to be thirty thousand.
+L05|2|Their weapons? Balloon tanks, balloon trucks, balloon cannons.
+L06|2|Giant speakers blasted recorded tank noise you could hear miles away.
+L07|2|And radio operators chatted all night... with nobody.
+L08|3|Every night they let the air out, packed up the whole army... and did it again somewhere else.
+L09|4|And it worked. Their tricks are credited with saving thousands of lives.
+L10|4|It stayed secret for about fifty years.
+L11|5|So what did the guard tell the two Frenchmen?
+L12|5|The Americans... are very strong.

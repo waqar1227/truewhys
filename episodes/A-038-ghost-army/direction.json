@@ -1,0 +1,27 @@
+{
+ "voice": "Puck",
+ "persona": "a witty, dry storyteller talking to one friend; he keeps a straight face on the absurd parts and smiles on the punchlines",
+ "split": "scenes",
+ "max_takes": 1,
+ "0": "A YouTube Short. Start INSTANTLY, no breath, no warm-up: a flat, deadpan statement of something impossible, as if it is normal. Then quicker and tense about the witnesses, and a hushed, serious stakes line with a short pause before the last words.",
+ "1": "A sly reveal: a tiny pause, then a dry, almost bored answer to the question, as if it were obvious. Then lively and amused introducing the unit, a little impressed on the big number at the end.",
+ "2": "Playful list energy: grinning through the three balloons, then proud and big on the giant speakers, then a dry deadpan joke at the end, with a short pause before the last two words.",
+ "3": "A brisk, matter-of-fact rhythm like describing a chore, slowing down with a smile at the end.",
+ "4": "The twist: sincere and warm, a quiet respect in the voice; then lower and slower, almost a whisper, on the secret.",
+ "5": "The button: curious and leaning in on the question; then the answer completely deadpan and confident, with a held pause before the last words, a smile you can hear at the very end.",
+ "lines": {
+  "H1": "deadpan, flat, matter-of-fact about something impossible",
+  "L01": "quicker, tense, a little worried",
+  "L02": "hushed, serious, tight",
+  "L03": "dry, almost bored, short pauses",
+  "L04": "lively, amused, then impressed",
+  "L05": "playful, grinning",
+  "L06": "proud, big, excited",
+  "L07": "dry deadpan joke, pause before the end",
+  "L08": "brisk, matter-of-fact, then smiling",
+  "L09": "sincere, warm, respectful",
+  "L10": "low, slow, nearly a whisper",
+  "L11": "curious, leaning in",
+  "L12": "deadpan, confident, held pause, smile at the end"
+ }
+}

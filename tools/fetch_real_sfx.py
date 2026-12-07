@@ -18,6 +18,13 @@ BAD = re.compile(r"synth|8.?bit|chiptune|retro game|video ?game|cartoon|arcade|b
 
 # name: (category, query, kind)  kind: s = short sfx, a = ambience bed
 WANT = {
+    # ---- A-038 (7 Dec 2026): Ghost Army (road, rubber decoys, sound truck, radio tent, archive)
+    "bike_brakes": ("vehicles", "bicycle brake", "s"), "rubber_squeak": ("materials", "rubber squeak", "s"),
+    "air_hiss": ("materials", "air hiss", "s"), "air_compressor": ("objects", "air compressor", "s"),
+    "engine_rumble": ("vehicles", "truck engine idle", "s"), "radio_static": ("objects", "radio static tuning shortwave", "s"),
+    "morse_key": ("objects", "morse code", "s"), "crickets": ("animals", "crickets chirping night", "s"),
+    "stamp": ("foley", "rubber stamp paper", "s"), "balloon_squeak": ("materials", "balloon rubbing", "s"), "crowd_cheer": ("impacts", "small group cheer yay", "s"),
+    "amb_countryside": ("ambience", "countryside morning birds field", "a"),
     # ---- A-036 (29 Nov 2026): body + clinic
     "knuckle_crack": ("foley", "knuckle crack", "s"), "finger_crack": ("foley", "cracking knuckles", "s"),
     # ---- foley: hands / desk / paper / cloth

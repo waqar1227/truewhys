@@ -1,4 +1,30 @@
 {
+ "air_compressor": {
+  "author": "ldezem",
+  "category": "objects",
+  "channels": 1,
+  "file": "objects/air_compressor.ogg",
+  "id": 386140,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "air compressor",
+  "seconds": 3.0,
+  "title": "Air compressor - Start run",
+  "url": "https://freesound.org/people/ldezem/sounds/386140/"
+ },
+ "air_hiss": {
+  "author": "typeoo",
+  "category": "materials",
+  "channels": 1,
+  "file": "materials/air_hiss.ogg",
+  "id": 521506,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "air hiss",
+  "seconds": 2.78,
+  "title": "air_hiss_cola.wav",
+  "url": "https://freesound.org/people/typeoo/sounds/521506/"
+ },
  "alarm_bell": {
   "author": "xyzr_kx",
   "category": "objects",
@@ -89,6 +115,19 @@
   "seconds": 58.0,
   "title": "classroom_ambiance.wav",
   "url": "https://freesound.org/people/joedeshon/sounds/258094/"
+ },
+ "amb_countryside": {
+  "author": "marc.om",
+  "category": "ambience",
+  "channels": 2,
+  "file": "ambience/amb_countryside.ogg",
+  "id": 426276,
+  "kind": "ambience",
+  "license": "CC0 1.0",
+  "query": "countryside morning birds field",
+  "seconds": 58.0,
+  "title": "Early Morning Birds at a Fazenda in Goi\u00e1s, Brazil",
+  "url": "https://freesound.org/people/marc.om/sounds/426276/"
  },
  "amb_crowd": {
   "author": "IENBA",
@@ -467,6 +506,19 @@
   "title": "pool-ball-bounce-off-rail.wav",
   "url": "https://freesound.org/people/mccarthy@bedmas.com/sounds/42364/"
  },
+ "balloon_squeak": {
+  "author": "simosco",
+  "category": "materials",
+  "channels": 2,
+  "file": "materials/balloon_squeak.ogg",
+  "id": 235535,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "balloon rubbing",
+  "seconds": 1.13,
+  "title": "balloon rub.wav",
+  "url": "https://freesound.org/people/simosco/sounds/235535/"
+ },
  "bell_small": {
   "author": "15HVojta_Michael",
   "category": "objects",
@@ -505,6 +557,19 @@
   "seconds": 0.51,
   "title": "Bicycle_Bell_from_BikeKitchen_Augsburg_07.wav",
   "url": "https://freesound.org/people/geraldfiebig/sounds/323127/"
+ },
+ "bike_brakes": {
+  "author": "cupido-1",
+  "category": "vehicles",
+  "channels": 2,
+  "file": "vehicles/bike_brakes.ogg",
+  "id": 433537,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "bicycle brake",
+  "seconds": 3.5,
+  "title": "bycicle stop.wav",
+  "url": "https://freesound.org/people/cupido-1/sounds/433537/"
  },
  "birds_chirp": {
   "author": "se2001",
@@ -922,6 +987,32 @@
   "title": "Grabbing Handful of Coins Change",
   "url": "https://freesound.org/people/deleted_user_7146007/sounds/383719/"
  },
+ "crickets": {
+  "author": "ceich93",
+  "category": "animals",
+  "channels": 2,
+  "file": "animals/crickets.ogg",
+  "id": 263865,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "crickets chirping night",
+  "seconds": 6.0,
+  "title": "cricket.wav",
+  "url": "https://freesound.org/people/ceich93/sounds/263865/"
+ },
+ "crowd_cheer": {
+  "author": "dr_skitz",
+  "category": "impacts",
+  "channels": 2,
+  "file": "impacts/crowd_cheer.ogg",
+  "id": 353923,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "small group cheer yay",
+  "seconds": 3.41,
+  "title": "yay.wav",
+  "url": "https://freesound.org/people/dr_skitz/sounds/353923/"
+ },
  "cupboard": {
   "author": "deleted_user_2104797",
   "category": "doors",
@@ -1077,6 +1168,19 @@
   "seconds": 1.28,
   "title": "Elevator Bell",
   "url": "https://freesound.org/people/NachtmahrTV/sounds/556700/"
+ },
+ "engine_rumble": {
+  "author": "ReadeOnly",
+  "category": "vehicles",
+  "channels": 1,
+  "file": "vehicles/engine_rumble.ogg",
+  "id": 186935,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "truck engine idle",
+  "seconds": 6.0,
+  "title": "engine_idle_loop.wav",
+  "url": "https://freesound.org/people/ReadeOnly/sounds/186935/"
  },
  "fan": {
   "author": "wirebaby",
@@ -1442,6 +1546,19 @@
   "title": "Microwave door close",
   "url": "https://freesound.org/people/supersnd/sounds/400686/"
  },
+ "morse_key": {
+  "author": "davidou",
+  "category": "objects",
+  "channels": 1,
+  "file": "objects/morse_key.ogg",
+  "id": 88469,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "morse code",
+  "seconds": 2.51,
+  "title": "Morse.wav",
+  "url": "https://freesound.org/people/davidou/sounds/88469/"
+ },
  "page_flip": {
   "author": "SpaceJoe",
   "category": "foley",
@@ -1663,6 +1780,19 @@
   "title": "Hit 4",
   "url": "https://freesound.org/people/NearTheAtmoshphere/sounds/676464/"
  },
+ "radio_static": {
+  "author": "knasterask1",
+  "category": "objects",
+  "channels": 1,
+  "file": "objects/radio_static.ogg",
+  "id": 717474,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "radio static tuning shortwave",
+  "seconds": 6.0,
+  "title": "Shortwave radio FX001",
+  "url": "https://freesound.org/people/knasterask1/sounds/717474/"
+ },
  "rope_stretch": {
   "author": "qubodup",
   "category": "foley",
@@ -1688,6 +1818,19 @@
   "seconds": 1.58,
   "title": "Elastic band c note",
   "url": "https://freesound.org/people/mudflea2/sounds/708182/"
+ },
+ "rubber_squeak": {
+  "author": "RutgerMuller",
+  "category": "materials",
+  "channels": 2,
+  "file": "materials/rubber_squeak.ogg",
+  "id": 104026,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "rubber squeak",
+  "seconds": 1.69,
+  "title": "Tires Squeaking.aif",
+  "url": "https://freesound.org/people/RutgerMuller/sounds/104026/"
  },
  "saw_hand": {
   "author": "LiezelDippenaar",
@@ -1844,6 +1987,19 @@
   "seconds": 0.79,
   "title": "Perfume Bottle Spray",
   "url": "https://freesound.org/people/Rudmer_Rotteveel/sounds/536407/"
+ },
+ "stamp": {
+  "author": "eddies2000",
+  "category": "foley",
+  "channels": 1,
+  "file": "foley/stamp.ogg",
+  "id": 448474,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "rubber stamp paper",
+  "seconds": 4.95,
+  "title": "es-stamp.wav",
+  "url": "https://freesound.org/people/eddies2000/sounds/448474/"
  },
  "steps_concrete": {
   "author": "SecureSubset",

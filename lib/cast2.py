@@ -112,6 +112,19 @@ CAST = {
                      legs="#8C7B70", shoes="#3A2618", coat=True, glasses=True, moustache="#C9C6C0", jaw=0.3, prop=None),
     "mum":      dict(name="Mum", skin="#F1C9A8", iris="#4A3A2C", face="round", hair="bun", hair_c="#7A6A5A", top="#D98B8B", top2="#FBF3DF",
                      legs="#D98B8B", shoes="#5A3A2C", gown=True, apron="#FBF3DF", jaw=0.0, prop=None, female=True),
+    # A-038 (7 Dec 2026): Ghost Army GIs (original, no insignia) + two French cyclists. Palette look.md A-038 (olive, straw, cornflower, slate, heather).
+    "sarge":    dict(name="Sarge", skin="#E3B48E", iris="#4A3A2C", face="square", hair="m1", hair_c="#5E6B2E", top="#6B7442", top2="#C9B98A",
+                     legs="#B8A57A", shoes="#4A3020", stubble=True, buttons=True, jaw=0.6, prop=None),
+    "lanky":    dict(name="Lanky", skin="#F1CDB0", iris="#3E5A7A", face="long", hair="m1", hair_c="#5E6B2E", top="#6B7442", top2="#C9B98A",
+                     legs="#B8A57A", shoes="#4A3020", glasses=True, buttons=True, jaw=0.3, prop=None),
+    "red":      dict(name="Red", skin="#F6D5BC", iris="#4A6A5C", face="round", hair="m1", hair_c="#5E6B2E", top="#6B7442", top2="#C9B98A",
+                     legs="#B8A57A", shoes="#4A3020", freckles=True, fringe="#C8642E", buttons=True, jaw=0.1, prop=None),
+    "doc":      dict(name="Doc", skin="#C99470", iris="#3A2A1E", face="round", hair="m1", hair_c="#5E6B2E", top="#6B7442", top2="#C9B98A",
+                     legs="#B8A57A", shoes="#4A3020", moustache="#2A1C14", buttons=True, jaw=0.2, prop=None),
+    "pierre":   dict(name="Pierre", skin="#EBC09E", iris="#5B3A29", face="long", hair="flatcap", hair_c="#7C7F84", top="#F4F1EA", top2="#F4F1EA",
+                     legs="#5A4E44", shoes="#3A2618", vest="#D9A93A", stubble=True, jaw=0.4, prop=None),
+    "marcel":   dict(name="Marcel", skin="#E9BC98", iris="#3E5A7A", face="round", hair="beret", hair_c="#24314F", top="#7FA7E0", top2="#F4F1EA",
+                     legs="#4A4440", shoes="#2A1A10", moustache_big="#BDB8B0", buttons=True, jaw=0.2, prop=None),
 }
 
 # expressions: eyelid height (0 = fully open, 1 = closed), brow shapes (left, right) as (inner_dy, outer_dy), mouth
@@ -123,6 +136,13 @@ EXPR = {
     "bored":      dict(lid=0.7, brow=((2, 4), (2, 4)), mouth="flat_down"),
     "smile":      dict(lid=0.35, brow=((-3, -5), (-3, -5)), mouth="smile"),   # B-007: gentle closed smile
     "angry":      dict(lid=0.35, brow=((14, -6), (14, -6)), mouth="grit"),
+    # A-038 acting pack (7 Dec 2026): two extremes (jawdrop, panic) + grin, laugh, squint, wince
+    "jawdrop":    dict(lid=0.0, brow=((-22, -18), (-22, -18)), mouth="gape", pupil=0.55),
+    "panic":      dict(lid=0.0, brow=((-24, -6), (-24, -6)), mouth="scream", pupil=0.6, look=(0, -1)),
+    "grin":       dict(lid=0.3, brow=((-6, -8), (-6, -8)), mouth="grin"),
+    "laugh":      dict(lid=1.0, brow=((-8, -10), (-8, -10)), mouth="laugh", arcs=True),
+    "squint":     dict(lid=0.68, brow=((12, 2), (12, 2)), mouth="side", look=(1, 0)),
+    "wince":      dict(lid=0.85, brow=((-10, 8), (-10, 8)), mouth="grit"),
 }
 
 
@@ -176,6 +196,12 @@ def _head(s, e, view="front"):
         (di, do) = e["brow"][i]
         inner, outer = (cx + 12, cx - 16) if i == 0 else (cx - 12, cx + 16)
         p.append(f'<path d="M{outer} {-540 + do} L{inner} {-540 + di}" fill="none" stroke-width="9"/>')
+    if e.get("arcs"):
+        for cx in (-26, 26):
+            p.append(f'<path d="M{cx-12} -510 Q{cx} -526 {cx+12} -510" fill="none" stroke-width="6"/>')
+    if s.get("freckles"):
+        for fx, fy in ((-38, -494), (-30, -488), (-44, -486), (38, -494), (30, -488), (44, -486)):
+            p.append(f'<circle cx="{fx}" cy="{fy}" r="2.6" fill="#B5652E" stroke="none"/>')
     if s.get("glasses"):
         p.append('<rect x="-45" y="-532" width="38" height="32" rx="9" fill="none" stroke-width="6"/>'
                  '<rect x="7" y="-532" width="38" height="32" rx="9" fill="none" stroke-width="6"/><path d="M-7 -518 L7 -518" stroke-width="6"/>')
@@ -189,6 +215,9 @@ def _head(s, e, view="front"):
         beard_svg = f'<path d="M-{w} -486 Q-{jx} -412 0 -404 Q{jx} -412 {w} -486 Q40 -468 22 -470 Q0 -462 -22 -470 Q-40 -468 -{w} -486 Z" fill="{b}"/>'
         if view != "3q":
             p.append(beard_svg)
+    if s.get("moustache_big"):    # A-038 Marcel: big walrus moustache
+        mb = s["moustache_big"]
+        p.append(f'<path d="M-40 -462 Q-30 -484 0 -474 Q30 -484 40 -462 Q34 -450 22 -458 Q10 -462 0 -460 Q-10 -462 -22 -458 Q-34 -450 -40 -462 Z" fill="{mb}"/>')
     if s.get("moustache"):
         p.append(f'<path d="M-26 -470 Q-12 -480 0 -472 Q12 -480 26 -470 Q12 -464 0 -468 Q-12 -464 -26 -470 Z" fill="{s["moustache"]}"/>')
     # mouth
@@ -198,6 +227,18 @@ def _head(s, e, view="front"):
          "smile": "M-15 -461 Q0 -449 15 -461"}
     if m == "o":
         p.append('<ellipse cx="0" cy="-456" rx="9" ry="12" fill="#6E2430" stroke-width="6"/>')
+    elif m == "gape":           # A-038 extreme: jaw on the floor
+        p.append('<path d="M-17 -466 Q0 -472 17 -466 Q22 -420 0 -404 Q-22 -420 -17 -466 Z" fill="#6E2430" stroke-width="6"/>'
+                 '<path d="M-10 -416 Q0 -424 10 -416 Q0 -408 -10 -416 Z" fill="#D9707A" stroke="none"/>')
+    elif m == "scream":
+        p.append('<path d="M-24 -468 Q0 -476 24 -468 Q26 -432 0 -426 Q-26 -432 -24 -468 Z" fill="#6E2430" stroke-width="6"/>'
+                 '<path d="M-20 -466 Q0 -472 20 -466 L18 -458 L-18 -458 Z" fill="#FFFFFF" stroke-width="3"/>')
+    elif m == "grin":
+        p.append('<path d="M-24 -466 Q0 -462 24 -466 Q18 -440 0 -438 Q-18 -440 -24 -466 Z" fill="#FFFFFF" stroke-width="6"/>'
+                 '<path d="M-20 -455 Q0 -451 20 -455" fill="none" stroke-width="3"/>')
+    elif m == "laugh":
+        p.append('<path d="M-24 -468 Q0 -462 24 -468 Q20 -430 0 -426 Q-20 -430 -24 -468 Z" fill="#6E2430" stroke-width="6"/>'
+                 '<path d="M-20 -465 Q0 -460 20 -465 L18 -456 Q0 -452 -18 -456 Z" fill="#FFFFFF" stroke-width="3"/>')
     elif m == "grit":
         p.append(f'<path d="{M[m]}" fill="#FFFFFF" stroke-width="6"/><path d="M-15 -456 L15 -456" stroke-width="3"/>')
     else:
@@ -226,6 +267,18 @@ def _head(s, e, view="front"):
     elif h == "helmet":
         p.append(f'<path d="M-{w+12} -536 Q-{w+8} -626 0 -628 Q{w+8} -626 {w+12} -536 Z" fill="{hc}"/>'
                  f'<path d="M-{w+22} -536 L{w+22} -536" stroke-width="14"/><path d="M0 -628 L0 -540" stroke="{shade(hc, 0.75)}" stroke-width="10"/>')
+    elif h == "m1":           # A-038: WWII-style steel helmet (generic, no insignia): round dome, low wide brim, side straps
+        for sd in (-1, 1):
+            p.append(f'<path d="M{sd*(w+8)} -536 L{sd*(w+4)} -482" fill="none" stroke="#4A3A24" stroke-width="7"/>')
+        if s.get("fringe"):
+            p.append(f'<path d="M-{w} -532 Q-30 -548 -10 -536 Q10 -552 40 -534 Q{w} -546 {w} -532 L{w} -548 L-{w} -548 Z" fill="{s["fringe"]}"/>')
+        p.append(f'<path d="M-{w+16} -538 Q-{w+14} -640 0 -642 Q{w+14} -640 {w+16} -538 Q0 -548 -{w+16} -538 Z" fill="{hc}"/>'
+                 f'<path d="M-{w+30} -534 Q0 -552 {w+30} -534 Q0 -540 -{w+30} -534 Z" fill="{shade(hc, 0.85)}" stroke-width="7"/>'
+                 f'<path d="M-30 -626 Q-10 -634 6 -630" fill="none" stroke="{shade(hc, 1.35)}" stroke-width="8"/>')
+    elif h == "beret":
+        p.append(f'<path d="M-{w} -524 Q-{w+4} -590 0 -592 Q{w+4} -590 {w} -524 Q40 -556 0 -556 Q-40 -556 -{w} -524 Z" fill="#8A8278"/>'
+                 f'<path d="M-{w+12} -552 Q-{w+4} -628 10 -626 Q{w+24} -622 {w+18} -566 Q0 -540 -{w+12} -552 Z" fill="{hc}"/>'
+                 f'<path d="M6 -626 L8 -644" stroke-width="7"/>')
     elif h == "crown_long":
         p.append(f'<path d="M-{w} -520 Q-{w} -606 0 -606 Q{w} -606 {w} -520 Q20 -576 0 -566 Q-20 -576 -{w} -520 Z" fill="{hc}"/>'
                  f'<path d="M-44 -592 L-50 -636 L-24 -612 L0 -646 L24 -612 L50 -636 L44 -592 Z" fill="{s["top2"]}"/>')
@@ -288,9 +341,12 @@ def _body(s):
     fem = s.get("female")
     p = []
     # legs + shoes
-    if not s.get("gown"):
+    legs = s.get("_legs", "stand")
+    if not s.get("gown") and legs == "stand":
         p.append(f'<path d="M-46 -210 L-50 -14 L-14 -14 L-6 -190 L6 -190 L14 -14 L50 -14 L46 -210 Z" fill="{lg}"/>')
         p.append(f'<path d="M-58 0 Q-60 -26 -30 -24 L-12 -24 L-12 0 Z" fill="{sh}"/><path d="M58 0 Q60 -26 30 -24 L12 -24 L12 0 Z" fill="{sh}"/>')
+    elif not s.get("gown"):
+        p.append(_legs_svg(legs, lg, sh))
     # torso with shoulders (trapezoid), slightly narrower for female characters
     sw, hw = (82, 58) if fem else (92, 62)
     if s.get("gown"):
@@ -330,6 +386,31 @@ def _body(s):
     return "".join(p)
 
 
+# A-038 acting pack: leg poses (front view). Each leg = hip -> knee -> foot as a thick bent stroke + a shoe; feet at y~0.
+LEGS = {   # (hip_x, knee(x, y), foot(x, y)) for the SCREEN-RIGHT leg; mirrored for the left unless a pair is given
+    "wide":  ((28, -210), (70, -110), (96, -10)),
+    "jump":  ((28, -210), (64, -150), (40, -70)),          # knees pulled up (airborne: lift the figure in 2D)
+    "ride":  ((28, -210), (58, -150), (34, -60)),          # sitting on a bicycle coming toward camera, feet on pedals
+    "squat": ((28, -210), (90, -120), (60, -10)),          # bent knees, braced (lifting)
+    "kick":  [((-28, -210), (-40, -110), (-46, -10)), ((28, -210), (110, -200), (190, -230))],   # one leg flung out (falling)
+    "step":  [((-28, -210), (-34, -110), (-40, -10)), ((28, -210), (40, -110), (70, -16))],
+}
+
+
+def _legs_svg(name, lg, sh):
+    spec = LEGS[name]
+    pair = spec if isinstance(spec, list) else [((-spec[0][0], spec[0][1]), (-spec[1][0], spec[1][1]), (-spec[2][0], spec[2][1])), spec]
+    out = [f'<path d="M-52 -230 L52 -230 L48 -196 L-48 -196 Z" fill="{lg}"/>']     # pelvis
+    for (hx, hy), (kx, ky), (fx, fy) in pair:
+        cx, cy = 2 * kx - (hx + fx) / 2, 2 * ky - (hy + fy) / 2
+        d = f"M{hx} {hy} Q{cx:.1f} {cy:.1f} {fx} {fy}"
+        out.append(f'<path d="{d}" fill="none" stroke-width="{44 + 2 * SW}"/><path d="{d}" fill="none" stroke="{lg}" stroke-width="44"/>')
+        sd = 1 if fx >= 0 else -1
+        out.append(f'<path d="M{fx - sd * 14} {fy + 10} Q{fx - sd * 16} {fy - 16} {fx + sd * 14} {fy - 14} L{fx + sd * 34} {fy - 10} '
+                   f'Q{fx + sd * 40} {fy + 10} {fx + sd * 20} {fy + 12} Z" fill="{sh}"/>')
+    return "".join(out)
+
+
 # arm poses (v2.2): elbow + hand offsets from the shoulder for the SCREEN-RIGHT arm (side +1); mirrored for side -1.
 # Poses can be blended: pose = (name_a, name_b, u) gives a smooth in-between (char2/pose_at use this for gradual moves).
 ARM = {
@@ -348,8 +429,25 @@ ARM = {
     "clasp":   ((52, 104), (-66, 74)),       # A-036: hands meet in front of the chest (fingers laced)
     "push":    ((46, 70), (-58, 50)),        # A-036: laced hands pushed out (knuckle crack)
     "wag":     ((58, 30), (60, -92)),        # A-036: raised index finger (warning wag)
+    # A-038 acting pack (7 Dec 2026)
+    "lift":    ((58, -50), (52, -176)),      # both hands up overhead, palms up (carrying something above the head)
+    "shoulder": ((66, 30), (40, -60)),       # hands at shoulder height (lifting something to the shoulder)
+    "brace":   ((50, 50), (96, -6)),         # hands pushed forward at chest height
+    "carry":   ((40, 96), (70, 60)),         # forearms forward at the waist (carrying a folded load)
+    "headset": ((64, 40), (-6, -104)),       # hand pressed to the ear (headphones / earphone)
+    "ears":    ((70, 30), (-4, -112)),       # hands over the ears (loud noise)
+    "cover_mouth": ((44, 48), (-70, -58)),   # hand over the mouth (gasp)
+    "facepalm": ((50, 60), (-60, -116)),     # hand over the eyes
+    "flail":   ((84, -40), (130, -150)),     # wild arms up (panic)
+    "thumbs":  ((48, 84), (74, -6)),         # thumbs-up at chest height
+    "salute":  ((92, -10), (-30, -150)),     # hand to the helmet brim
+    "point_up": ((44, -20), (36, -180)),     # index finger to the sky
+    "hands_up": ((92, -6), (96, -140)),      # both hands raised, palms out (whoa / surrender-free 'stop')
+    "flex":    ((112, -4), (86, -118)),      # bicep flex (fist up)
+    "handlebar": ((34, 96), (64, 120)),      # hands on bicycle handlebars (front view)
+    "mic":     ((40, 80), (-40, -40)),       # holding a microphone to the mouth
 }
-PALM = {"wave", "shrug", "explain", "up"}          # open hand facing out
+PALM = {"wave", "shrug", "explain", "up", "lift", "hands_up", "brace", "flail", "shoulder"}          # open hand facing out
 
 
 def _arm_pts(side, pose):
@@ -395,9 +493,21 @@ def _arm(s, side, pose):
     if name == "wag":          # index finger pointing along the forearm, past the fist
         hand = (f'<path d="M-17 -4 Q-20 30 0 32 Q20 30 17 -4 Q0 -12 -17 -4 Z" fill="{skin}"/>'
                 f'<path d="M-5 26 L-5 66 Q0 74 6 66 L6 26 Z" fill="{skin}"/>')
+    if name in ("point_up",):  # index finger along the forearm
+        hand = (f'<path d="M-17 -4 Q-20 30 0 32 Q20 30 17 -4 Q0 -12 -17 -4 Z" fill="{skin}"/>'
+                f'<path d="M-5 26 L-5 66 Q0 74 6 66 L6 26 Z" fill="{skin}"/>')
+    if name == "thumbs":       # fist with the thumb up (screen up, whatever the forearm angle)
+        hand = (f'<path d="M-17 -4 Q-20 30 0 32 Q20 30 17 -4 Q0 -12 -17 -4 Z" fill="{skin}"/>')
+    if name == "flex":
+        hand = f'<path d="M-19 -4 Q-22 32 0 34 Q22 32 19 -4 Q0 -12 -19 -4 Z" fill="{skin}"/>'
     if name == "count":
         hand += f'<path d="M-4 -2 L-6 -40 Q0 -48 6 -40 L6 -2 Z" fill="{skin}"/>'
     p.append(f'<g transform="translate({hx:.1f},{hy:.1f}) rotate({ang:.1f})">{hand}</g>')
+    if name == "thumbs":
+        p.append(f'<path d="M{hx - 7:.1f} {hy - 8:.1f} L{hx - 7:.1f} {hy - 46:.1f} Q{hx:.1f} {hy - 56:.1f} {hx + 7:.1f} {hy - 46:.1f} L{hx + 7:.1f} {hy - 8:.1f} Z" fill="{skin}"/>')
+    if name == "mic":
+        p.append(f'<rect x="{hx - 12:.1f}" y="{hy - 64:.1f}" width="24" height="40" rx="11" fill="#3A4048"/>'
+                 f'<path d="M{hx:.1f} {hy - 24:.1f} L{hx:.1f} {hy + 6:.1f}" stroke-width="10"/>')
     p.append(f'<path d="M{hx - 18:.1f} {hy:.1f} L{hx + 18:.1f} {hy:.1f}" transform="rotate({ang:.1f} {hx:.1f} {hy:.1f})" stroke="{shade(sleeve, 0.7)}" stroke-width="6"/>')
     return "".join(p), (hx, hy + 12)
 
@@ -421,9 +531,12 @@ def _prop(name, at):
     return P.get(name, "")
 
 
-def figure_svg(cid, expr="deadpan", pose_l="down", pose_r="hold", prop=True, view="front"):
-    """view "3q" = three-quarter turn to screen right (flip the drawing to face left): the far (screen-left) arm goes behind the body."""
+def figure_svg(cid, expr="deadpan", pose_l="down", pose_r="hold", prop=True, view="front", legs="stand"):
+    """view "3q" = three-quarter turn to screen right (flip the drawing to face left): the far (screen-left) arm goes behind the body.
+    legs: "stand" (default) | wide | jump | ride | squat | kick | step (A-038 acting pack)."""
     s = CAST[cid]; e = EXPR[expr]
+    if legs != "stand":
+        s = dict(s, _legs=legs)
     if not prop:
         s = dict(s, prop=None)
     al, _ = _arm(s, -1, pose_l)

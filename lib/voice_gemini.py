@@ -218,6 +218,8 @@ def plan_takes(L, dj):
 def take_prompt(ch, T, dj, prev=None, nxt=None):
     moods = dj.get("lines", {})
     note = DIRECTION.get(ch, "")
+    if dj.get("persona"):                          # audit 7 Dec 2026 Part 11.4: narrator persona line per episode
+        note = ("Narrator persona: " + dj["persona"].rstrip(".") + ". " + note).strip()
     if not moods:
         return prompt_for(ch, [l["say"] for l in T])
     # 27 Nov 2026 tests: the model READS ALOUD long [descriptions] put in the transcript, and it ad-libs when the notes quote
