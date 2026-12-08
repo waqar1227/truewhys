@@ -12,7 +12,7 @@ out (one Short ≥ 10,000 views or 3 in one theme ≥ 5,000); decide L11 (Fri 26
 CALENDAR (UTC, verified with videos.list 7 Dec after the 8 audit moves):
 Tue 8 Dec A-035 paper moon (R, AI Yes) · Thu 10 A-030 Christmas lights (F) · Sat 12 A-036 knuckle (T) ·
 Tue 15 A-026 tongue pole (F) · THU 17 NEW-1 Ghost Army (T, produce) · FRI 18 Dec 14:00 L6 brain glitches · Sat 19 L6-C1 phantom buzz ·
-TUE 22 NEW-2 Fake Town Agloe (T, produce) · Thu 24 A-027 reindeer (F) · Sat 26 A-022 padlock (R) ·
+TUE 22 NEW-2 A-039 "The Fake Town That Trapped Its Own Mapmaker" (T; Kaggle a039 queued 8 Dec) · Thu 24 A-027 reindeer (F) · Sat 26 A-022 padlock (R) ·
 Tue 29 A-031 ball drop (F) · THU 31 NEW-3 candle smoke (R objects, Kaggle by Sat 26 Dec) · FRI 1 Jan 14:00 L7 cats vs dogs · Sat 2 L7-C1 puppy eyes ·
 TUE 5 Jan NEW-4 Pigeon missile (T, produce) · Thu 7 L5-C2 spaghetti (F) · Sat 9 A-032 bubble wrap (F) ·
 Tue 12 A-019 ambulance (R) · Thu 14 NEW-5 (T or R, not F) · FRI 15 Jan 14:00 L8 inventions · Sat 16 L8-C1 microwave candy ·
