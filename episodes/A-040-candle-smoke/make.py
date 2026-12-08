@@ -19,11 +19,11 @@ SMOKE, SAFFRON = "#F2EEE6", "#FFB347"
 
 # name, seconds, voice line starting in this shot, voice start (s into the shot), sfx [(s, name, gain)], transition
 SHOTS = [
-    ("hook_jump", 2.0, None, 0.0, [(0.0, "match_flare", 0.30), (0.38, "flame_whoosh", 0.32)], "cut"),
+    ("hook_jump", 2.0, None, 0.0, [(0.0, "match_flare", 0.55), (0.38, "flame_whoosh", 0.75), (0.84, "flame_whoosh", 0.35), (0.95, "candle_flame", 0.30)], "cut"),
     ("slowmo_macro", 4.0, "L1", 0.10, [(0.0, "candle_flame", 0.12)], "cut"),
     ("wick_macro", 3.5, "L2", 0.05, [(0.0, "candle_flame", 0.10)], "cut"),
-    ("side_repeat", 3.0, "L3", 1.75, [(0.22, "candle_blow", 0.35), (1.05, "match_strike", 0.22), (1.95, "flame_whoosh", 0.30)], "cut"),
-    ("loop_top", 1.6, None, 0.0, [(0.22, "candle_blow", 0.35)], "cut"),
+    ("side_repeat", 3.0, "L3", 1.75, [(0.22, "candle_blow", 0.50), (1.05, "match_strike", 0.45), (1.95, "flame_whoosh", 0.55)], "cut"),
+    ("loop_top", 1.6, None, 0.0, [(0.22, "candle_blow", 0.50)], "cut"),
 ]
 
 

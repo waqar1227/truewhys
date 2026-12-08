@@ -178,8 +178,8 @@ def candle_flame(n, taus, ev, M):
     for f in range(n + 1):
         tau = taus[min(f, len(taus) - 1)]
         sc, lean, alive = flame_state(tau, ev)
-        fl_ = 0.035 * math.sin(tau * 23 + ph[0]) + 0.02 * math.sin(tau * 41 + ph[1])       # gentle flicker (event time, so slow-mo slows it)
-        sw = 0.0006 * math.sin(tau * 9 + ph[2]) + 0.0003 * math.sin(tau * 17 + ph[3])
+        fl_ = 0.05 * math.sin(tau * 23 + ph[0]) + 0.03 * math.sin(tau * 41 + ph[1]) + 0.02 * math.sin(tau * 67 + ph[2])       # gentle flicker (event time, so slow-mo slows it)
+        sw = 0.0008 * math.sin(tau * 9 + ph[2]) + 0.0004 * math.sin(tau * 17 + ph[3])
         s = max(sc, 0.0005)
         key_obj(fl, f, loc=(0.0016 + sw + 0.004 * lean, 0, ZW - 0.0035 * s), rot=(0, 0.9 * lean, 0),
                 scale=(s * (1 - 0.3 * lean), s * (1 - 0.3 * lean), s * (1 + fl_) * (1 - 0.35 * lean)))
@@ -248,7 +248,7 @@ def head_A(tau):
     TI, ZI = EV_A["TI"], EV_A["ZI"]
     p0, p1, p2 = Vector((0.085, -0.008, ZW + ZI + 0.030)), Vector((0.0065, -0.002, ZW + ZI - 0.004)), Vector((0.030, -0.004, ZW + ZI + 0.012))
     if tau < TI:
-        k = ease(min(1.0, max(0.0, (tau - (TI - 0.40)) / 0.40)))
+        k = ease(min(1.0, max(0.0, (tau - (TI - 0.80)) / 0.80)))
         k = 1 - (1 - k) ** 2
         return p0.lerp(p1, k)
     k = ease(min(1.0, max(0.0, (tau - TI - 0.12) / 0.6)))
@@ -258,9 +258,9 @@ def head_A(tau):
 def head_B(tau):
     """Match for event B (side angle): comes down from the upper left."""
     TI, ZI = EV_B["TI"], EV_B["ZI"]
-    p0, p1, p2 = Vector((-0.045, -0.010, ZW + ZI + 0.030)), Vector((-0.0062, -0.002, ZW + ZI - 0.004)), Vector((-0.028, -0.006, ZW + ZI + 0.016))
+    p0, p1, p2 = Vector((-0.110, -0.020, ZW + ZI + 0.075)), Vector((-0.0062, -0.002, ZW + ZI - 0.004)), Vector((-0.028, -0.006, ZW + ZI + 0.016))
     if tau < TI:
-        k = ease(min(1.0, max(0.0, (tau - (TI - 0.45)) / 0.45)))
+        k = ease(min(1.0, max(0.0, (tau - (TI - 0.60)) / 0.60)))
         return p0.lerp(p1, k)
     k = ease(min(1.0, max(0.0, (tau - TI - 0.10) / 0.5)))
     return p1.lerp(p2, k)
@@ -299,7 +299,7 @@ def wick_macro(sh, cam, n):
     taus = tau_map([(0, 1.5), (3.5, 3.25)], n)
     M = candle_set(); lights()
     candle_flame(n, taus, EV_A, M)
-    cam_move(cam, n, ((-0.030, -0.092, ZW + 0.004), (0.001, 0.0, ZW + 0.011), 100), ((-0.022, -0.084, ZW + 0.006), (0.001, 0.0, ZW + 0.011), 100),
+    cam_move(cam, n, ((-0.045, -0.090, ZW + 0.002), (0.001, 0.0, ZW + 0.012), 92), ((0.012, -0.082, ZW + 0.007), (0.001, 0.0, ZW + 0.010), 108),
              focus=(0.0016, 0.0, ZW + 0.006), fstop=9.0)
 
 
