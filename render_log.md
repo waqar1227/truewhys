@@ -132,3 +132,4 @@
 - 7 Dec 16:33 UTC: a038 v1 pushed (A-038 Ghost Army, Style T, 20 static toon plates: 9 sets 1080×1920 + 11 dummy cut-outs 1600×900 RGBA, Cycles 128 spp, T4). Dataset anam318/truewhys-ep-a038 (confirmed ready before push), kernel truewhys-render-a038.
 - 8 Dec 04:44 UTC: a039 v1 pushed (A-039 Fake Town, Style T, 12 static toon plates 1080×1920, 5 of them at 1.25–2× for 2D zooms, Cycles 128 spp, T4). Dataset anam318/truewhys-ep-a039 (confirmed ready before push), kernel truewhys-render-a039. QUEUED (a038 also queued).
 - 8 Dec 05:37 UTC: a040 v1 pushed (A-040 candle smoke, NEW-3, Style R objects only, 5 shots / 423 frames, 1080×1920, Cycles 64 spp + mblur, procedural volumes, T4). Dataset anam318/truewhys-ep-a040 (confirmed ready before push), kernel truewhys-render-a040. QUEUED.
+- 8 Dec 06:44 UTC: a039 v1 still QUEUED after 2 h (a038 also queued); waiter stopped at its 2-h limit, next check on the 10 Dec voice day (reminder set).
