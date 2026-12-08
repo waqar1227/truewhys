@@ -125,6 +125,15 @@ CAST = {
                      legs="#5A4E44", shoes="#3A2618", vest="#D9A93A", stubble=True, jaw=0.4, prop=None),
     "marcel":   dict(name="Marcel", skin="#E9BC98", iris="#3E5A7A", face="round", hair="beret", hair_c="#24314F", top="#7FA7E0", top2="#F4F1EA",
                      legs="#4A4440", shoes="#2A1A10", moustache_big="#BDB8B0", buttons=True, jaw=0.2, prop=None),
+    # A-039 (7 Dec 2026) "The Fake Town": original 1930s stand-ins (no likeness of the real mapmakers). Palette look.md A-039.
+    "otis":     dict(name="Otis", skin="#EFC8A8", iris="#4A3A2C", face="long", hair="slick", hair_c="#2A1C1E", top="#F3EBDA", top2="#F3EBDA",
+                     legs="#5F7A6E", shoes="#3A2618", vest="#7A2631", bowtie="#C98B2B", moustache="#2A1C1E", jaw=0.35, prop=None),
+    "pip":      dict(name="Pip", skin="#C99470", iris="#3A2A1E", face="round", hair="short", hair_c="#3A2416", top="#9C8FBF", top2="#F3EBDA",
+                     legs="#4C5E56", shoes="#2A1A10", jaw=0.1, prop=None),
+    "lawyer":   dict(name="Rival's lawyer", skin="#E3B48E", iris="#3E4A5A", face="square", hair="slick", hair_c="#7A6A5A", top="#5F7A6E", top2="#F3EBDA",
+                     legs="#4C5E56", shoes=INK, coat=True, tie="#7A2631", jaw=0.5, prop=None),
+    "dot":      dict(name="Dot", skin="#F1C9A8", iris="#4A5A3A", face="round", hair="bun", hair_c="#8A5A2E", top="#C98B2B", top2="#F3EBDA",
+                     legs="#5F7A6E", shoes="#3A2618", plaid=True, overalls="#5F7A6E", jaw=0.0, prop=None, female=True),
 }
 
 # expressions: eyelid height (0 = fully open, 1 = closed), brow shapes (left, right) as (inner_dy, outer_dy), mouth
@@ -143,6 +152,9 @@ EXPR = {
     "laugh":      dict(lid=1.0, brow=((-8, -10), (-8, -10)), mouth="laugh", arcs=True),
     "squint":     dict(lid=0.68, brow=((12, 2), (12, 2)), mouth="side", look=(1, 0)),
     "wince":      dict(lid=0.85, brow=((-10, 8), (-10, 8)), mouth="grit"),
+    # A-039 acting pack: two extreme expressions
+    "triumph":    dict(lid=0.05, brow=((-14, -16), (-14, -16)), mouth="grin_open"),
+    "gasp":       dict(lid=0.0, brow=((-22, -10), (-22, -10)), mouth="gasp", pupil=0.55),
 }
 
 
@@ -239,6 +251,12 @@ def _head(s, e, view="front"):
     elif m == "laugh":
         p.append('<path d="M-24 -468 Q0 -462 24 -468 Q20 -430 0 -426 Q-20 -430 -24 -468 Z" fill="#6E2430" stroke-width="6"/>'
                  '<path d="M-20 -465 Q0 -460 20 -465 L18 -456 Q0 -452 -18 -456 Z" fill="#FFFFFF" stroke-width="3"/>')
+    elif m == "gasp":       # A-039: jaw-drop
+        p.append('<path d="M-13 -466 Q0 -472 13 -466 Q16 -440 0 -432 Q-16 -440 -13 -466 Z" fill="#6E2430" stroke-width="6"/>'
+                 '<path d="M-8 -440 Q0 -446 8 -440 Q0 -434 -8 -440 Z" fill="#E07A7A" stroke="none"/>')
+    elif m == "grin_open":  # A-039: big open triumphant grin
+        p.append('<path d="M-22 -466 Q0 -462 22 -466 Q20 -440 0 -438 Q-20 -440 -22 -466 Z" fill="#6E2430" stroke-width="6"/>'
+                 '<path d="M-19 -464 Q0 -460 19 -464 L17 -456 Q0 -453 -17 -456 Z" fill="#FFFFFF" stroke="none"/>')
     elif m == "grit":
         p.append(f'<path d="{M[m]}" fill="#FFFFFF" stroke-width="6"/><path d="M-15 -456 L15 -456" stroke-width="3"/>')
     else:
@@ -256,6 +274,9 @@ def _head(s, e, view="front"):
                  f'<path d="M-6 -600 Q-6 -650 26 -648 Q56 -644 46 -618 Q38 -600 18 -606" fill="none" stroke-width="4"/>')
     elif h == "short":
         p.append(f'<path d="M-{w} -522 Q-{w+4} -604 0 -602 Q{w+4} -604 {w} -522 Q50 -572 10 -568 Q-40 -572 -{w} -522 Z" fill="{hc}"/>')
+    elif h == "slick":      # A-039: 1930s slicked hair with a side parting
+        p.append(f'<path d="M-{w} -520 Q-{w+6} -606 -10 -606 Q{w+8} -604 {w} -522 Q48 -580 -18 -572 L-24 -590 Q-60 -566 -{w} -520 Z" fill="{hc}"/>'
+                 f'<path d="M-22 -600 Q-10 -580 -24 -572" fill="none" stroke="{shade(hc, 1.8 if hc in ("#2A1C1E",) else 0.75)}" stroke-width="4"/>')
     elif h == "tricorn":
         p.append(f'<path d="M-112 -556 Q0 -536 112 -556 Q86 -600 50 -598 Q30 -640 0 -640 Q-30 -640 -50 -598 Q-86 -600 -112 -556 Z" fill="{hc}"/>'
                  f'<path d="M-104 -560 Q0 -542 104 -560" fill="none" stroke="{s["top2"]}" stroke-width="7"/>')
@@ -370,6 +391,22 @@ def _body(s):
         p.append(f'<path d="M-{hw+8} -372 L-30 -396 L0 -330 L30 -396 L{hw+8} -372 L{hw} -210 L-{hw} -210 Z" fill="{s["vest"]}" stroke-width="6"/>')
         for yy in (-300, -260):
             p.append(f'<path d="M-{hw-8} {yy} L{hw-8} {yy}" stroke="{shade(s["vest"], 0.85)}" stroke-width="5"/>')
+    if s.get("plaid"):       # A-039: plaid shirt lines
+        for xx in (-44, -16, 16, 44):
+            p.append(f'<path d="M{xx} -392 L{xx*0.86:.0f} -206" stroke="{shade(top, 0.72)}" stroke-width="6"/>')
+        for yy in (-350, -300, -250):
+            p.append(f'<path d="M-{hw+12} {yy} L{hw+12} {yy}" stroke="{shade(top, 0.72)}" stroke-width="6"/>')
+    if s.get("overalls"):    # A-039: bib overalls over the shirt
+        o = s["overalls"]
+        p.append(f'<path d="M-40 -330 L40 -330 L{hw} -200 L-{hw} -200 Z" fill="{o}" stroke-width="6"/>'
+                 f'<path d="M-40 -330 L-56 -396 M40 -330 L56 -396" stroke="{o}" stroke-width="14"/>'
+                 f'<circle cx="-34" cy="-322" r="6" fill="#C9A23A" stroke-width="3"/><circle cx="34" cy="-322" r="6" fill="#C9A23A" stroke-width="3"/>')
+        p.append(f'<path d="M-46 -210 L-50 -14 L-14 -14 L-6 -190 L6 -190 L14 -14 L50 -14 L46 -210 Z" fill="{o}" stroke-width="0"/>')
+    if s.get("tie"):         # A-039: long necktie
+        p.append(f'<path d="M-10 -394 L10 -394 L6 -380 L16 -270 L0 -252 L-16 -270 L-6 -380 Z" fill="{s["tie"]}" stroke-width="5"/>')
+    if s.get("bowtie"):      # A-039: bow tie
+        b = s["bowtie"]
+        p.append(f'<path d="M0 -388 L-30 -402 L-30 -372 Z M0 -388 L30 -402 L30 -372 Z" fill="{b}" stroke-width="5"/><circle cx="0" cy="-388" r="8" fill="{b}" stroke-width="4"/>')
     if s.get("buttons"):
         for yy in (-370, -330, -290, -250):
             p.append(f'<circle cx="0" cy="{yy}" r="7" fill="{t2}" stroke-width="3"/>')
@@ -446,6 +483,9 @@ ARM = {
     "flex":    ((112, -4), (86, -118)),      # bicep flex (fist up)
     "handlebar": ((34, 96), (64, 120)),      # hands on bicycle handlebars (front view)
     "mic":     ((40, 80), (-40, -40)),       # holding a microphone to the mouth
+    "fist":    ((54, -56), (58, -168)),      # A-039: raised fist (triumph)
+    "cheeks":  ((58, 40), (-22, -64)),       # A-039: hand flies to the cheek (gasp)
+    "thumb":   ((40, 70), (74, -10)),        # A-039: thumbs-up in front of the chest
 }
 PALM = {"wave", "shrug", "explain", "up", "lift", "hands_up", "brace", "flail", "shoulder"}          # open hand facing out
 
@@ -500,6 +540,8 @@ def _arm(s, side, pose):
         hand = (f'<path d="M-17 -4 Q-20 30 0 32 Q20 30 17 -4 Q0 -12 -17 -4 Z" fill="{skin}"/>')
     if name == "flex":
         hand = f'<path d="M-19 -4 Q-22 32 0 34 Q22 32 19 -4 Q0 -12 -19 -4 Z" fill="{skin}"/>'
+    if name == "thumb":
+        hand += f'<path d="M-6 -2 L-8 -34 Q0 -42 8 -34 L8 -2 Z" fill="{skin}"/>'
     if name == "count":
         hand += f'<path d="M-4 -2 L-6 -40 Q0 -48 6 -40 L6 -2 Z" fill="{skin}"/>'
     p.append(f'<g transform="translate({hx:.1f},{hy:.1f}) rotate({ang:.1f})">{hand}</g>')
@@ -526,6 +568,12 @@ def _prop(name, at):
                  f'<path d="M{x} {y-320} L{x+16} {y-262} L{x-16} {y-262} Z" fill="#C8CED6"/>',
         "scroll": f'<rect x="{x-38}" y="{y-14}" width="76" height="30" rx="6" fill="#F3E2BC"/>'
                   f'<circle cx="{x-38}" cy="{y+1}" r="15" fill="#E6CF9E"/><circle cx="{x+38}" cy="{y+1}" r="15" fill="#E6CF9E"/>',
+        "briefcase": f'<rect x="{x-46}" y="{y+6}" width="92" height="66" rx="8" fill="#5A3A26"/><path d="M{x-16} {y+6} L{x-16} {y-6} L{x+16} {y-6} L{x+16} {y+6}" fill="none" stroke-width="6"/>'
+                     f'<path d="M{x-46} {y+30} L{x+46} {y+30}" stroke="#3A2416" stroke-width="4"/><rect x="{x-6}" y="{y+24}" width="12" height="12" fill="#C9A23A" stroke-width="3"/>',
+        "roadmap": f'<path d="M{x-70} {y-70} L{x-24} {y-62} L{x+24} {y-74} L{x+70} {y-64} L{x+70} {y+30} L{x+24} {y+22} L{x-24} {y+34} L{x-70} {y+26} Z" fill="#DDE3C8"/>'
+                   f'<path d="M{x-24} {y-62} L{x-24} {y+34} M{x+24} {y-74} L{x+24} {y+22}" stroke="#B9C0A2" stroke-width="4"/>'
+                   f'<path d="M{x-60} {y+10} Q{x-10} {y-10} {x+10} {y-30} T{x+62} {y-50}" fill="none" stroke="#C98B2B" stroke-width="7"/>'
+                   f'<circle cx="{x+12}" cy="{y-28}" r="8" fill="#7A2631" stroke-width="3"/>',
         "phone": f'<rect x="{x-14}" y="{y-40}" width="28" height="50" rx="6" fill="#22181B"/><rect x="{x-9}" y="{y-34}" width="18" height="36" rx="3" fill="#7FC8E8" stroke="none"/>',
     }
     return P.get(name, "")

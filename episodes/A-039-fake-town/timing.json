@@ -1,0 +1,850 @@
+[
+ {
+  "id": "H1",
+  "chapter": 0,
+  "text": "This town was invented to catch thieves.",
+  "dur": 2.347,
+  "words": [
+   {
+    "w": "This",
+    "s": 0.0,
+    "e": 0.18
+   },
+   {
+    "w": "town",
+    "s": 0.18,
+    "e": 0.5
+   },
+   {
+    "w": "was",
+    "s": 0.5,
+    "e": 0.72
+   },
+   {
+    "w": "invented",
+    "s": 0.72,
+    "e": 1.12
+   },
+   {
+    "w": "to",
+    "s": 1.12,
+    "e": 1.4
+   },
+   {
+    "w": "catch",
+    "s": 1.4,
+    "e": 1.66
+   },
+   {
+    "w": "thieves.",
+    "s": 1.66,
+    "e": 2.06
+   }
+  ],
+  "heard": "This town was invented to catch thieves."
+ },
+ {
+  "id": "L01",
+  "chapter": 0,
+  "text": "The trap worked. That was the problem.",
+  "dur": 2.136,
+  "words": [
+   {
+    "w": "The",
+    "s": 0.0,
+    "e": 0.14
+   },
+   {
+    "w": "trap",
+    "s": 0.14,
+    "e": 0.4
+   },
+   {
+    "w": "worked.",
+    "s": 0.4,
+    "e": 0.8
+   },
+   {
+    "w": "That",
+    "s": 1.12,
+    "e": 1.22
+   },
+   {
+    "w": "was",
+    "s": 1.22,
+    "e": 1.38
+   },
+   {
+    "w": "the",
+    "s": 1.38,
+    "e": 1.52
+   },
+   {
+    "w": "problem.",
+    "s": 1.52,
+    "e": 1.78
+   }
+  ],
+  "heard": "The trap worked. That was the problem."
+ },
+ {
+  "id": "L02",
+  "chapter": 1,
+  "text": "Nearly a hundred years ago, mapmakers had a nightmare: copycats.",
+  "dur": 4.053,
+  "words": [
+   {
+    "w": "Nearly",
+    "s": 0.0,
+    "e": 0.3
+   },
+   {
+    "w": "a",
+    "s": 0.3,
+    "e": 0.48
+   },
+   {
+    "w": "hundred",
+    "s": 0.48,
+    "e": 0.74
+   },
+   {
+    "w": "years",
+    "s": 0.74,
+    "e": 1.02
+   },
+   {
+    "w": "ago,",
+    "s": 1.02,
+    "e": 1.36
+   },
+   {
+    "w": "mapmakers",
+    "s": 1.74,
+    "e": 2.1
+   },
+   {
+    "w": "had",
+    "s": 2.1,
+    "e": 2.4
+   },
+   {
+    "w": "a",
+    "s": 2.4,
+    "e": 2.52
+   },
+   {
+    "w": "nightmare:",
+    "s": 2.52,
+    "e": 2.9
+   },
+   {
+    "w": "copycats.",
+    "s": 3.38,
+    "e": 3.72
+   }
+  ],
+  "heard": "Nearly a hundred years ago, mapmakers had a nightmare. Copycats."
+ },
+ {
+  "id": "L03",
+  "chapter": 1,
+  "text": "Rivals copied their maps... and how do you prove someone copied a real road?",
+  "dur": 4.587,
+  "words": [
+   {
+    "w": "Rivals",
+    "s": 0.0,
+    "e": 0.46
+   },
+   {
+    "w": "copied",
+    "s": 0.46,
+    "e": 0.84
+   },
+   {
+    "w": "their",
+    "s": 0.84,
+    "e": 1.1
+   },
+   {
+    "w": "maps...",
+    "s": 1.1,
+    "e": 1.98
+   },
+   {
+    "w": "and",
+    "s": 1.98,
+    "e": 2.06
+   },
+   {
+    "w": "how",
+    "s": 2.06,
+    "e": 2.22
+   },
+   {
+    "w": "do",
+    "s": 2.22,
+    "e": 2.36
+   },
+   {
+    "w": "you",
+    "s": 2.36,
+    "e": 2.5
+   },
+   {
+    "w": "prove",
+    "s": 2.5,
+    "e": 2.74
+   },
+   {
+    "w": "someone",
+    "s": 2.74,
+    "e": 3.12
+   },
+   {
+    "w": "copied",
+    "s": 3.12,
+    "e": 3.44
+   },
+   {
+    "w": "a",
+    "s": 3.44,
+    "e": 3.66
+   },
+   {
+    "w": "real",
+    "s": 3.66,
+    "e": 3.88
+   },
+   {
+    "w": "road?",
+    "s": 3.88,
+    "e": 4.3
+   }
+  ],
+  "heard": "Rivals copied their maps... and how do you prove someone copied a real road?"
+ },
+ {
+  "id": "L04",
+  "chapter": 1,
+  "text": "So two mapmakers invented a town. On an empty dirt road in New York.",
+  "dur": 4.629,
+  "words": [
+   {
+    "w": "So",
+    "s": 0.0,
+    "e": 0.18
+   },
+   {
+    "w": "two",
+    "s": 0.18,
+    "e": 0.44
+   },
+   {
+    "w": "mapmakers",
+    "s": 0.44,
+    "e": 1.08
+   },
+   {
+    "w": "invented",
+    "s": 1.08,
+    "e": 1.56
+   },
+   {
+    "w": "a",
+    "s": 1.56,
+    "e": 1.76
+   },
+   {
+    "w": "town.",
+    "s": 1.76,
+    "e": 2.16
+   },
+   {
+    "w": "On",
+    "s": 2.58,
+    "e": 2.72
+   },
+   {
+    "w": "an",
+    "s": 2.72,
+    "e": 2.84
+   },
+   {
+    "w": "empty",
+    "s": 2.84,
+    "e": 3.2
+   },
+   {
+    "w": "dirt",
+    "s": 3.2,
+    "e": 3.48
+   },
+   {
+    "w": "road",
+    "s": 3.48,
+    "e": 3.8
+   },
+   {
+    "w": "in",
+    "s": 3.8,
+    "e": 4.0
+   },
+   {
+    "w": "New",
+    "s": 4.0,
+    "e": 4.12
+   },
+   {
+    "w": "York.",
+    "s": 4.12,
+    "e": 4.42
+   }
+  ],
+  "heard": "So two mapmakers invented a town. On an empty dirt road in New York."
+ },
+ {
+  "id": "L05",
+  "chapter": 2,
+  "text": "The name? Their initials, scrambled. Agloe.",
+  "dur": 2.496,
+  "words": [
+   {
+    "w": "The",
+    "s": 0.0,
+    "e": 0.14
+   },
+   {
+    "w": "name?",
+    "s": 0.14,
+    "e": 0.4
+   },
+   {
+    "w": "Their",
+    "s": 0.66,
+    "e": 0.78
+   },
+   {
+    "w": "initials,",
+    "s": 0.78,
+    "e": 1.18
+   },
+   {
+    "w": "scrambled.",
+    "s": 1.26,
+    "e": 1.7
+   },
+   {
+    "w": "Agloe.",
+    "s": 2.02,
+    "e": 2.26
+   }
+  ],
+  "heard": "The name? Their initials, scrambled. Agloe."
+ },
+ {
+  "id": "L06",
+  "chapter": 2,
+  "text": "Population: zero. Perfect trap.",
+  "dur": 2.364,
+  "words": [
+   {
+    "w": "Population:",
+    "s": 0.0,
+    "e": 0.58
+   },
+   {
+    "w": "zero.",
+    "s": 0.58,
+    "e": 1.12
+   },
+   {
+    "w": "Perfect",
+    "s": 1.56,
+    "e": 1.72
+   },
+   {
+    "w": "trap.",
+    "s": 1.72,
+    "e": 2.1
+   }
+  ],
+  "heard": "Population zero. Perfect trap."
+ },
+ {
+  "id": "L07",
+  "chapter": 2,
+  "text": "Years later, a rival's map lands on the desk...",
+  "dur": 2.816,
+  "words": [
+   {
+    "w": "Years",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": "later,",
+    "s": 0.26,
+    "e": 0.68
+   },
+   {
+    "w": "a",
+    "s": 0.9,
+    "e": 0.96
+   },
+   {
+    "w": "rival's",
+    "s": 0.96,
+    "e": 1.44
+   },
+   {
+    "w": "map",
+    "s": 1.44,
+    "e": 1.64
+   },
+   {
+    "w": "lands",
+    "s": 1.64,
+    "e": 1.98
+   },
+   {
+    "w": "on",
+    "s": 1.98,
+    "e": 2.18
+   },
+   {
+    "w": "the",
+    "s": 2.18,
+    "e": 2.28
+   },
+   {
+    "w": "desk...",
+    "s": 2.28,
+    "e": 2.56
+   }
+  ],
+  "heard": "Years later, a rival's map lands on the desk."
+ },
+ {
+  "id": "L08",
+  "chapter": 2,
+  "text": "and there it is. Agloe.",
+  "dur": 1.632,
+  "words": [
+   {
+    "w": "and",
+    "s": 0.0,
+    "e": 0.18
+   },
+   {
+    "w": "there",
+    "s": 0.18,
+    "e": 0.36
+   },
+   {
+    "w": "it",
+    "s": 0.36,
+    "e": 0.5
+   },
+   {
+    "w": "is.",
+    "s": 0.5,
+    "e": 0.82
+   },
+   {
+    "w": "Agloe.",
+    "s": 1.04,
+    "e": 1.38
+   }
+  ],
+  "heard": "And there it is. Agloe."
+ },
+ {
+  "id": "L09",
+  "chapter": 2,
+  "text": "Gotcha!",
+  "dur": 0.795,
+  "words": [
+   {
+    "w": "Gotcha!",
+    "s": 0.0,
+    "e": 0.6
+   }
+  ],
+  "heard": "Gotcha!"
+ },
+ {
+  "id": "L10",
+  "chapter": 3,
+  "text": "But the rival's lawyers just smiled. Agloe is real.",
+  "dur": 3.406,
+  "words": [
+   {
+    "w": "But",
+    "s": 0.0,
+    "e": 0.1
+   },
+   {
+    "w": "the",
+    "s": 0.1,
+    "e": 0.22
+   },
+   {
+    "w": "rival's",
+    "s": 0.22,
+    "e": 0.72
+   },
+   {
+    "w": "lawyers",
+    "s": 0.72,
+    "e": 1.02
+   },
+   {
+    "w": "just",
+    "s": 1.02,
+    "e": 1.3
+   },
+   {
+    "w": "smiled.",
+    "s": 1.3,
+    "e": 1.76
+   },
+   {
+    "w": "Agloe",
+    "s": 2.34,
+    "e": 2.6
+   },
+   {
+    "w": "is",
+    "s": 2.6,
+    "e": 2.9
+   },
+   {
+    "w": "real.",
+    "s": 2.9,
+    "e": 3.18
+   }
+  ],
+  "heard": "But the rival's lawyers just smiled. Agloe is real."
+ },
+ {
+  "id": "L11",
+  "chapter": 3,
+  "text": "Someone had opened a business right on that spot, and named it Agloe...",
+  "dur": 4.067,
+  "words": [
+   {
+    "w": "Someone",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "w": "had",
+    "s": 0.32,
+    "e": 0.5
+   },
+   {
+    "w": "opened",
+    "s": 0.5,
+    "e": 0.8
+   },
+   {
+    "w": "a",
+    "s": 0.8,
+    "e": 0.96
+   },
+   {
+    "w": "business",
+    "s": 0.96,
+    "e": 1.3
+   },
+   {
+    "w": "right",
+    "s": 1.3,
+    "e": 1.72
+   },
+   {
+    "w": "on",
+    "s": 1.72,
+    "e": 1.9
+   },
+   {
+    "w": "that",
+    "s": 1.9,
+    "e": 2.08
+   },
+   {
+    "w": "spot,",
+    "s": 2.08,
+    "e": 2.48
+   },
+   {
+    "w": "and",
+    "s": 2.9,
+    "e": 3.0
+   },
+   {
+    "w": "named",
+    "s": 3.0,
+    "e": 3.24
+   },
+   {
+    "w": "it",
+    "s": 3.24,
+    "e": 3.46
+   },
+   {
+    "w": "Agloe...",
+    "s": 3.46,
+    "e": 4.04
+   }
+  ],
+  "heard": "Someone had opened a business right on that spot, and named it Agloe..."
+ },
+ {
+  "id": "L12",
+  "chapter": 3,
+  "text": "because they'd seen the name on a gas-station road map. His map.",
+  "dur": 3.776,
+  "words": [
+   {
+    "w": "because",
+    "s": 0.0,
+    "e": 0.2
+   },
+   {
+    "w": "they'd",
+    "s": 0.2,
+    "e": 0.48
+   },
+   {
+    "w": "seen",
+    "s": 0.48,
+    "e": 0.64
+   },
+   {
+    "w": "the",
+    "s": 0.64,
+    "e": 0.82
+   },
+   {
+    "w": "name",
+    "s": 0.82,
+    "e": 1.04
+   },
+   {
+    "w": "on",
+    "s": 1.04,
+    "e": 1.22
+   },
+   {
+    "w": "a",
+    "s": 1.22,
+    "e": 1.36
+   },
+   {
+    "w": "gas-station",
+    "s": 1.36,
+    "e": 2.04
+   },
+   {
+    "w": "road",
+    "s": 2.04,
+    "e": 2.32
+   },
+   {
+    "w": "map.",
+    "s": 2.32,
+    "e": 2.7
+   },
+   {
+    "w": "His",
+    "s": 3.14,
+    "e": 3.24
+   },
+   {
+    "w": "map.",
+    "s": 3.24,
+    "e": 3.54
+   }
+  ],
+  "heard": "Because they'd seen the name on a gas -station road map. His map."
+ },
+ {
+  "id": "L13",
+  "chapter": 4,
+  "text": "The fake town had made itself real.",
+  "dur": 2.048,
+  "words": [
+   {
+    "w": "The",
+    "s": 0.0,
+    "e": 0.12
+   },
+   {
+    "w": "fake",
+    "s": 0.12,
+    "e": 0.36
+   },
+   {
+    "w": "town",
+    "s": 0.36,
+    "e": 0.76
+   },
+   {
+    "w": "had",
+    "s": 0.76,
+    "e": 0.96
+   },
+   {
+    "w": "made",
+    "s": 0.96,
+    "e": 1.12
+   },
+   {
+    "w": "itself",
+    "s": 1.12,
+    "e": 1.4
+   },
+   {
+    "w": "real.",
+    "s": 1.4,
+    "e": 1.78
+   }
+  ],
+  "heard": "The fake town had made itself real."
+ },
+ {
+  "id": "L14",
+  "chapter": 4,
+  "text": "Decades later, the US government even added it to its list of place names.",
+  "dur": 4.736,
+  "words": [
+   {
+    "w": "Decades",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": "later,",
+    "s": 0.44,
+    "e": 0.8
+   },
+   {
+    "w": "the",
+    "s": 1.22,
+    "e": 1.3
+   },
+   {
+    "w": "US",
+    "s": 1.3,
+    "e": 1.68
+   },
+   {
+    "w": "government",
+    "s": 1.68,
+    "e": 2.16
+   },
+   {
+    "w": "even",
+    "s": 2.16,
+    "e": 2.56
+   },
+   {
+    "w": "added",
+    "s": 2.56,
+    "e": 2.96
+   },
+   {
+    "w": "it",
+    "s": 2.96,
+    "e": 3.16
+   },
+   {
+    "w": "to",
+    "s": 3.16,
+    "e": 3.32
+   },
+   {
+    "w": "its",
+    "s": 3.32,
+    "e": 3.48
+   },
+   {
+    "w": "list",
+    "s": 3.48,
+    "e": 3.66
+   },
+   {
+    "w": "of",
+    "s": 3.66,
+    "e": 3.86
+   },
+   {
+    "w": "place",
+    "s": 3.86,
+    "e": 4.04
+   },
+   {
+    "w": "names.",
+    "s": 4.04,
+    "e": 4.38
+   }
+  ],
+  "heard": "Decades later, the US government even added it to its list of place names."
+ },
+ {
+  "id": "L15",
+  "chapter": 4,
+  "text": "Marked: not official.",
+  "dur": 1.258,
+  "words": [
+   {
+    "w": "Marked:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "not",
+    "s": 0.56,
+    "e": 0.64
+   },
+   {
+    "w": "official.",
+    "s": 0.64,
+    "e": 0.9
+   }
+  ],
+  "heard": "Marked not official."
+ },
+ {
+  "id": "L16",
+  "chapter": 4,
+  "text": "The trap caught... itself.",
+  "dur": 1.638,
+  "words": [
+   {
+    "w": "The",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "trap",
+    "s": 0.16,
+    "e": 0.38
+   },
+   {
+    "w": "caught...",
+    "s": 0.38,
+    "e": 1.0
+   },
+   {
+    "w": "itself.",
+    "s": 1.0,
+    "e": 1.22
+   }
+  ],
+  "heard": "The trap caught... itself."
+ }
+]

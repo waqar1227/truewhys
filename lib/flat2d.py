@@ -676,6 +676,7 @@ class Video:
                               music=mood if sh is s.shots[0] or sh["music"] else None, amb=sh.get("amb")))
         pl = dict(fps=FPS, resolution=[W, H], style="F", episode=s.sid, duration=s.duration, shots=shots, music=s.music0, amb=s.amb)
         if s.sound: pl["sound"] = s.sound
+        if getattr(s, "music_changes", False): pl["music_changes"] = True     # A-039: music may drop out on gags (same track resumes)
         return pl
 
     def env(s, gt):
