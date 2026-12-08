@@ -1,0 +1,17 @@
+{
+ "title": "The Rats That Lost Their Tails On Purpose 🐀",
+ "description": "In 1902 Hanoi ran a rat bounty: one cent per rat tail. Then officials saw rats running around with no tails.\nPeople had found the loophole — and the city ended up paying them to breed rats.\n\nHanoi's brand-new sewers had filled with rats, and officials feared the plague. Hired rat catchers killed over twenty thousand rats in a single day — still not enough. So the city offered a reward to anyone: one cent per rat, and the only proof needed was the tail. Tails poured in by the thousands... until rats without tails were spotted alive in the streets. Many catchers were taking the tail and letting the rat go, so it could keep breeding. Then rat farms turned up outside the city. Historian Michael G. Vann calls it the real \"rat effect\": a reward that creates more of the problem it pays to fix (often called the cobra effect).\n\nWould you have spotted the loophole? Tell us below.\n\nMore true stories: https://www.youtube.com/@truewhys?sub_confirmation=1\n\nSources: Michael G. Vann, \"Of Rats, Rice, and Race: The Great Hanoi Rat Massacre, an Episode in French Colonial History\", French Colonial History 4 (2003); Michael G. Vann & Liz Clarke, \"The Great Hanoi Rat Hunt\" (Oxford University Press); Saigoneer / Urbanist Hanoi interview with Michael G. Vann (2019); IFLScience, \"The Great Rat Massacre Of 1902\" (2021); Wikipedia, \"Great Hanoi Rat Massacre\".\nAnimation and sound design: TrueWhys. Sound effects: Freesound (CC0).\nMusic: \"Mischief Maker\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n\n#shorts #history #cobraeffect #hanoi #rats #weirdhistory #strangehistory #truestory",
+ "tags": ["rat bounty", "hanoi rat bounty", "rat bounty tails", "hanoi rat", "hanoi rat massacre", "great hanoi rat massacre", "great hanoi rat hunt", "rat effect",
+          "cobra effect", "cobra effect explained", "cobra effect examples", "perverse incentive", "rats with no tails", "rat tails", "rat farm", "hanoi 1902",
+          "weird history", "strange history", "history facts", "true story", "TrueWhys"],
+ "categoryId": "24",
+ "publishAt": "2027-01-05T13:00:00Z",
+ "playlist": "True Stories",
+ "video": "final/A-041.mp4",
+ "style": "T (3D toon sets on Kaggle GPU + cast v2.2 acting pack + flat_rat toon rats)",
+ "lane": "A Story (audit NEW-4)",
+ "ai_disclosure": {
+  "synthetic": false,
+  "reason": "No by the docs/ai_disclosure.md test: clearly animated 3D toon sets (toy-like office, sewer, street, shed) with 2D cartoon characters and cartoon rats; no photoreal people, places or events; no real person drawn (the official, rat catcher and locals are original characters; historian Vann is not shown); no real footage; no voice clone (generic prebuilt Gemini TTS narrator 'Charon', imitates nobody); real-instrument CC BY music. 8 Dec 2026."
+ }
+}
