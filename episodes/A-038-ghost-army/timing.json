@@ -3,772 +3,837 @@
   "id": "H1",
   "chapter": 0,
   "text": "Four soldiers just lifted a thirty-ton tank.",
-  "dur": 2.873,
+  "dur": 4.11,
   "words": [
    {
     "w": "Four",
     "s": 0.0,
-    "e": 0.28
+    "e": 0.38
    },
    {
     "w": "soldiers",
-    "s": 0.28,
-    "e": 0.76
+    "s": 0.38,
+    "e": 1.0
    },
    {
     "w": "just",
-    "s": 0.76,
-    "e": 1.04
-   },
-   {
-    "w": "lifted",
-    "s": 1.04,
+    "s": 1.0,
     "e": 1.5
    },
    {
-    "w": "a",
+    "w": "lifted",
     "s": 1.5,
-    "e": 1.72
+    "e": 1.98
+   },
+   {
+    "w": "a",
+    "s": 1.98,
+    "e": 2.26
    },
    {
     "w": "thirty-ton",
-    "s": 1.72,
-    "e": 2.24
+    "s": 2.26,
+    "e": 3.2
    },
    {
     "w": "tank.",
-    "s": 2.24,
-    "e": 2.6
+    "s": 3.2,
+    "e": 3.84
    }
   ],
-  "heard": "Four soldiers just lifted a thirty -ton tank."
+  "heard": "Four soldiers just lifted a thirty -ton tank.",
+  "match": 0.8,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L01",
   "chapter": 0,
   "text": "Two Frenchmen on bicycles saw it... and that was a big problem.",
-  "dur": 3.85,
+  "dur": 4.57,
   "words": [
    {
     "w": "Two",
-    "s": 0.0,
-    "e": 0.16
+    "s": 0.04,
+    "e": 0.4
    },
    {
     "w": "Frenchmen",
-    "s": 0.16,
-    "e": 0.7
+    "s": 0.4,
+    "e": 0.84
    },
    {
     "w": "on",
-    "s": 0.7,
-    "e": 0.86
+    "s": 0.84,
+    "e": 1.12
    },
    {
     "w": "bicycles",
-    "s": 0.86,
-    "e": 1.32
+    "s": 1.12,
+    "e": 1.54
    },
    {
     "w": "saw",
-    "s": 1.32,
-    "e": 1.72
+    "s": 1.54,
+    "e": 1.98
    },
    {
     "w": "it...",
-    "s": 1.72,
-    "e": 2.38
+    "s": 1.98,
+    "e": 2.72
    },
    {
     "w": "and",
-    "s": 2.38,
-    "e": 2.46
+    "s": 2.72,
+    "e": 2.74
    },
    {
     "w": "that",
-    "s": 2.46,
-    "e": 2.64
+    "s": 2.74,
+    "e": 3.22
    },
    {
     "w": "was",
-    "s": 2.64,
-    "e": 2.8
+    "s": 3.22,
+    "e": 3.44
    },
    {
     "w": "a",
-    "s": 2.8,
-    "e": 2.96
+    "s": 3.44,
+    "e": 3.64
    },
    {
     "w": "big",
-    "s": 2.96,
-    "e": 3.12
+    "s": 3.64,
+    "e": 3.84
    },
    {
     "w": "problem.",
-    "s": 3.12,
-    "e": 3.56
+    "s": 3.84,
+    "e": 4.32
    }
   ],
-  "heard": "Two Frenchmen on bicycles saw it... and that was a big problem."
+  "heard": "Two Frenchmen on bicycles saw it... and that was a big problem.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L02",
   "chapter": 0,
   "text": "Because if the enemy ever found out... the whole trick was dead.",
-  "dur": 3.604,
+  "dur": 2.878,
   "words": [
    {
     "w": "Because",
-    "s": 0.0,
-    "e": 0.24
+    "s": 0.03,
+    "e": 0.33
    },
    {
     "w": "if",
-    "s": 0.24,
-    "e": 0.42
+    "s": 0.33,
+    "e": 0.45
    },
    {
     "w": "the",
-    "s": 0.42,
-    "e": 0.6
+    "s": 0.45,
+    "e": 0.57
    },
    {
     "w": "enemy",
-    "s": 0.6,
-    "e": 0.86
+    "s": 0.57,
+    "e": 0.77
    },
    {
     "w": "ever",
-    "s": 0.86,
-    "e": 1.16
+    "s": 0.77,
+    "e": 1.03
    },
    {
     "w": "found",
-    "s": 1.16,
-    "e": 1.48
+    "s": 1.03,
+    "e": 1.29
    },
    {
     "w": "out...",
-    "s": 1.48,
-    "e": 2.22
+    "s": 1.29,
+    "e": 1.73
    },
    {
     "w": "the",
-    "s": 2.22,
-    "e": 2.32
+    "s": 1.73,
+    "e": 1.97
    },
    {
     "w": "whole",
-    "s": 2.32,
-    "e": 2.54
+    "s": 1.97,
+    "e": 2.13
    },
    {
     "w": "trick",
-    "s": 2.54,
-    "e": 2.84
+    "s": 2.13,
+    "e": 2.31
    },
    {
     "w": "was",
-    "s": 2.84,
-    "e": 3.08
+    "s": 2.31,
+    "e": 2.49
    },
    {
     "w": "dead.",
-    "s": 3.08,
-    "e": 3.36
+    "s": 2.49,
+    "e": 2.71
    }
   ],
-  "heard": "Because if the enemy ever found out... the whole trick was dead."
+  "heard": "Because if the enemy ever found out... the whole trick was dead.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L03",
   "chapter": 1,
   "text": "The tank? Rubber. Full of air.",
-  "dur": 1.747,
+  "dur": 2.216,
   "words": [
    {
     "w": "The",
     "s": 0.0,
-    "e": 0.14
+    "e": 0.16
    },
    {
     "w": "tank?",
-    "s": 0.14,
-    "e": 0.38
+    "s": 0.16,
+    "e": 0.46
    },
    {
     "w": "Rubber.",
-    "s": 0.52,
-    "e": 0.78
-   },
-   {
-    "w": "Full",
-    "s": 1.02,
-    "e": 1.08
-   },
-   {
-    "w": "of",
-    "s": 1.08,
+    "s": 1.22,
     "e": 1.22
    },
    {
+    "w": "Full",
+    "s": 1.7,
+    "e": 1.76
+   },
+   {
+    "w": "of",
+    "s": 1.76,
+    "e": 1.9
+   },
+   {
     "w": "air.",
-    "s": 1.22,
-    "e": 1.52
+    "s": 1.9,
+    "e": 2.04
    }
   ],
-  "heard": "The tank? Rubber. Full of air."
+  "heard": "The tank? Rubber. Full of air.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L04",
   "chapter": 1,
   "text": "This was the Ghost Army. France, 1944. About eleven hundred Americans... pretending to be thirty thousand.",
-  "dur": 8.08,
+  "dur": 8.492,
   "words": [
    {
     "w": "This",
-    "s": 0.0,
-    "e": 0.2
+    "s": 0.04,
+    "e": 0.22
    },
    {
     "w": "was",
-    "s": 0.2,
-    "e": 0.4
+    "s": 0.22,
+    "e": 0.38
    },
    {
     "w": "the",
-    "s": 0.4,
+    "s": 0.38,
     "e": 0.58
    },
    {
     "w": "Ghost",
     "s": 0.58,
-    "e": 0.88
+    "e": 0.94
    },
    {
     "w": "Army.",
-    "s": 0.88,
-    "e": 1.38
+    "s": 0.94,
+    "e": 1.44
    },
    {
     "w": "France,",
-    "s": 2.2,
-    "e": 2.2
+    "s": 1.9,
+    "e": 2.12
    },
    {
     "w": "1944.",
-    "s": 2.48,
-    "e": 3.28
+    "s": 2.42,
+    "e": 3.22
    },
    {
     "w": "About",
-    "s": 4.32,
-    "e": 4.38
+    "s": 3.9,
+    "e": 4.08
    },
    {
     "w": "eleven",
-    "s": 4.38,
-    "e": 4.72
+    "s": 4.08,
+    "e": 4.66
    },
    {
     "w": "hundred",
-    "s": 4.72,
-    "e": 5.14
+    "s": 4.66,
+    "e": 4.96
    },
    {
     "w": "Americans...",
-    "s": 5.14,
-    "e": 6.34
+    "s": 4.96,
+    "e": 6.04
    },
    {
     "w": "pretending",
-    "s": 6.34,
-    "e": 6.56
+    "s": 6.04,
+    "e": 6.32
    },
    {
     "w": "to",
-    "s": 6.56,
-    "e": 6.86
+    "s": 6.32,
+    "e": 6.82
    },
    {
     "w": "be",
-    "s": 6.86,
-    "e": 7.02
+    "s": 6.82,
+    "e": 7.28
    },
    {
     "w": "thirty",
-    "s": 7.02,
-    "e": 7.3
+    "s": 7.28,
+    "e": 7.76
    },
    {
     "w": "thousand.",
-    "s": 7.3,
-    "e": 7.76
+    "s": 7.76,
+    "e": 8.36
    }
   ],
-  "heard": "This was the Ghost Army. France, 1944. About eleven hundred Americans... pretending to be thirty thousand."
+  "heard": "This was the Ghost Army. France, 1944. About eleven hundred Americans... pretending to be thirty thousand.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L05",
   "chapter": 2,
   "text": "Their weapons? Balloon tanks, balloon trucks, balloon cannons.",
-  "dur": 3.925,
+  "dur": 4.368,
   "words": [
    {
     "w": "Their",
     "s": 0.0,
-    "e": 0.18
+    "e": 0.12
    },
    {
     "w": "weapons?",
-    "s": 0.18,
-    "e": 0.64
+    "s": 0.12,
+    "e": 0.58
    },
    {
     "w": "Balloon",
-    "s": 1.28,
-    "e": 1.42
+    "s": 1.27,
+    "e": 1.27
    },
    {
     "w": "tanks,",
-    "s": 1.42,
-    "e": 1.84
+    "s": 1.27,
+    "e": 1.81
    },
    {
     "w": "balloon",
-    "s": 2.22,
-    "e": 2.22
+    "s": 2.29,
+    "e": 2.39
    },
    {
     "w": "trucks,",
-    "s": 2.22,
-    "e": 2.7
+    "s": 2.39,
+    "e": 2.93
    },
    {
     "w": "balloon",
-    "s": 2.86,
-    "e": 3.12
+    "s": 3.27,
+    "e": 3.49
    },
    {
     "w": "cannons.",
-    "s": 3.12,
-    "e": 3.6
+    "s": 3.49,
+    "e": 4.09
    }
   ],
-  "heard": "Their weapons? Balloon tanks, balloon trucks, balloon cannons."
+  "heard": "Their weapons? Balloon tanks, balloon trucks, balloon cannons.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L06",
   "chapter": 2,
   "text": "Giant speakers blasted recorded tank noise you could hear miles away.",
-  "dur": 4.626,
+  "dur": 4.04,
   "words": [
    {
     "w": "Giant",
-    "s": 0.0,
-    "e": 0.36
+    "s": 0.26,
+    "e": 0.46
    },
    {
     "w": "speakers",
-    "s": 0.36,
-    "e": 0.9
+    "s": 0.46,
+    "e": 0.98
    },
    {
     "w": "blasted",
-    "s": 0.9,
-    "e": 1.8
+    "s": 0.98,
+    "e": 1.38
    },
    {
     "w": "recorded",
-    "s": 1.8,
-    "e": 2.32
+    "s": 1.38,
+    "e": 1.88
    },
    {
     "w": "tank",
-    "s": 2.32,
-    "e": 2.68
+    "s": 1.88,
+    "e": 2.22
    },
    {
     "w": "noise",
-    "s": 2.68,
-    "e": 3.08
+    "s": 2.22,
+    "e": 2.5
    },
    {
     "w": "you",
-    "s": 3.08,
-    "e": 3.32
+    "s": 2.5,
+    "e": 2.68
    },
    {
     "w": "could",
-    "s": 3.32,
-    "e": 3.46
+    "s": 2.68,
+    "e": 2.78
    },
    {
     "w": "hear",
-    "s": 3.46,
-    "e": 3.68
+    "s": 2.78,
+    "e": 2.98
    },
    {
     "w": "miles",
-    "s": 3.68,
-    "e": 4.04
+    "s": 2.98,
+    "e": 3.44
    },
    {
     "w": "away.",
-    "s": 4.04,
-    "e": 4.44
+    "s": 3.44,
+    "e": 3.9
    }
   ],
-  "heard": "Giant speakers blasted recorded tank noise you could hear miles away."
+  "heard": "Giant speakers blasted recorded tank noise you could hear miles away.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L07",
   "chapter": 2,
   "text": "And radio operators chatted all night... with nobody.",
-  "dur": 3.608,
+  "dur": 3.418,
   "words": [
    {
     "w": "And",
-    "s": 0.0,
-    "e": 0.16
+    "s": 0.11,
+    "e": 0.21
    },
    {
     "w": "radio",
-    "s": 0.16,
-    "e": 0.64
+    "s": 0.21,
+    "e": 0.57
    },
    {
     "w": "operators",
-    "s": 0.64,
-    "e": 1.22
+    "s": 0.57,
+    "e": 1.19
    },
    {
     "w": "chatted",
-    "s": 1.22,
-    "e": 1.62
+    "s": 1.19,
+    "e": 1.67
    },
    {
     "w": "all",
-    "s": 1.62,
-    "e": 1.92
+    "s": 1.67,
+    "e": 1.93
    },
    {
     "w": "night...",
-    "s": 1.92,
-    "e": 2.74
+    "s": 1.93,
+    "e": 2.63
    },
    {
     "w": "with",
-    "s": 2.74,
-    "e": 2.84
+    "s": 2.63,
+    "e": 2.75
    },
    {
     "w": "nobody.",
-    "s": 2.84,
-    "e": 3.2
+    "s": 2.75,
+    "e": 3.25
    }
   ],
-  "heard": "And radio operators chatted all night... with nobody."
+  "heard": "And radio operators chatted all night... with nobody.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L08",
   "chapter": 3,
   "text": "Every night they let the air out, packed up the whole army... and did it again somewhere else.",
-  "dur": 5.126,
+  "dur": 5.156,
   "words": [
    {
     "w": "Every",
     "s": 0.0,
-    "e": 0.28
+    "e": 0.22
    },
    {
     "w": "night",
-    "s": 0.28,
-    "e": 0.5
+    "s": 0.22,
+    "e": 0.44
    },
    {
     "w": "they",
-    "s": 0.5,
-    "e": 0.68
+    "s": 0.44,
+    "e": 0.82
    },
    {
     "w": "let",
-    "s": 0.68,
-    "e": 0.8
+    "s": 0.82,
+    "e": 0.98
    },
    {
     "w": "the",
-    "s": 0.8,
-    "e": 0.96
+    "s": 0.98,
+    "e": 1.12
    },
    {
     "w": "air",
-    "s": 0.96,
-    "e": 1.18
+    "s": 1.12,
+    "e": 1.24
    },
    {
     "w": "out,",
-    "s": 1.18,
-    "e": 1.48
+    "s": 1.24,
+    "e": 1.5
    },
    {
     "w": "packed",
-    "s": 1.72,
-    "e": 1.88
+    "s": 1.69,
+    "e": 1.91
    },
    {
     "w": "up",
-    "s": 1.88,
-    "e": 2.08
+    "s": 1.91,
+    "e": 2.11
    },
    {
     "w": "the",
-    "s": 2.08,
-    "e": 2.18
+    "s": 2.11,
+    "e": 2.23
    },
    {
     "w": "whole",
-    "s": 2.18,
-    "e": 2.42
+    "s": 2.23,
+    "e": 2.63
    },
    {
     "w": "army...",
-    "s": 2.42,
-    "e": 3.42
+    "s": 2.63,
+    "e": 3.03
    },
    {
     "w": "and",
-    "s": 3.42,
-    "e": 3.52
+    "s": 3.5,
+    "e": 3.72
    },
    {
     "w": "did",
-    "s": 3.52,
-    "e": 3.64
+    "s": 3.72,
+    "e": 3.88
    },
    {
     "w": "it",
-    "s": 3.64,
-    "e": 3.76
-   },
-   {
-    "w": "again",
-    "s": 3.76,
+    "s": 3.88,
     "e": 4.04
    },
    {
-    "w": "somewhere",
+    "w": "again",
     "s": 4.04,
-    "e": 4.46
+    "e": 4.28
+   },
+   {
+    "w": "somewhere",
+    "s": 4.28,
+    "e": 4.7
    },
    {
     "w": "else.",
-    "s": 4.46,
-    "e": 4.8
+    "s": 4.7,
+    "e": 5.0
    }
   ],
-  "heard": "Every night they let the air out, packed up the whole army... and did it again somewhere else."
+  "heard": "Every night they let the air out, packed up the whole army, and did it again somewhere else.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L09",
   "chapter": 4,
   "text": "And it worked. Their tricks are credited with saving thousands of lives.",
-  "dur": 4.239,
+  "dur": 4.408,
   "words": [
    {
     "w": "And",
     "s": 0.0,
-    "e": 0.16
+    "e": 0.22
    },
    {
     "w": "it",
-    "s": 0.16,
-    "e": 0.28
+    "s": 0.22,
+    "e": 0.34
    },
    {
     "w": "worked.",
-    "s": 0.28,
-    "e": 0.68
+    "s": 0.34,
+    "e": 0.62
    },
    {
     "w": "Their",
-    "s": 1.18,
-    "e": 1.3
+    "s": 1.07,
+    "e": 1.21
    },
    {
     "w": "tricks",
-    "s": 1.3,
-    "e": 1.58
+    "s": 1.21,
+    "e": 1.49
    },
    {
     "w": "are",
-    "s": 1.58,
-    "e": 1.8
+    "s": 1.49,
+    "e": 1.71
    },
    {
     "w": "credited",
-    "s": 1.8,
-    "e": 2.14
+    "s": 1.71,
+    "e": 2.01
    },
    {
     "w": "with",
-    "s": 2.14,
-    "e": 2.42
+    "s": 2.01,
+    "e": 2.33
    },
    {
     "w": "saving",
-    "s": 2.42,
-    "e": 2.76
+    "s": 2.33,
+    "e": 2.71
    },
    {
     "w": "thousands",
-    "s": 2.76,
-    "e": 3.28
+    "s": 2.71,
+    "e": 3.23
    },
    {
     "w": "of",
-    "s": 3.28,
-    "e": 3.54
+    "s": 3.23,
+    "e": 3.73
    },
    {
     "w": "lives.",
-    "s": 3.54,
-    "e": 3.94
+    "s": 3.73,
+    "e": 4.13
    }
   ],
-  "heard": "And it worked. Their tricks are credited with saving thousands of lives."
+  "heard": "And it worked. Their tricks are credited with saving thousands of lives.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L10",
   "chapter": 4,
   "text": "It stayed secret for about fifty years.",
-  "dur": 2.314,
+  "dur": 2.66,
   "words": [
    {
     "w": "It",
-    "s": 0.0,
-    "e": 0.14
+    "s": 0.04,
+    "e": 0.18
    },
    {
     "w": "stayed",
-    "s": 0.14,
+    "s": 0.18,
     "e": 0.42
    },
    {
     "w": "secret",
     "s": 0.42,
-    "e": 0.88
+    "e": 0.78
    },
    {
     "w": "for",
-    "s": 0.88,
-    "e": 1.12
+    "s": 0.78,
+    "e": 1.06
    },
    {
     "w": "about",
-    "s": 1.12,
-    "e": 1.32
+    "s": 1.06,
+    "e": 1.3
    },
    {
     "w": "fifty",
-    "s": 1.32,
-    "e": 1.62
+    "s": 1.3,
+    "e": 1.84
    },
    {
     "w": "years.",
-    "s": 1.62,
-    "e": 2.0
+    "s": 1.84,
+    "e": 2.48
    }
   ],
-  "heard": "It stayed secret for about fifty years."
+  "heard": "It stayed secret for about fifty years.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L11",
   "chapter": 5,
   "text": "So what did the guard tell the two Frenchmen?",
-  "dur": 2.418,
+  "dur": 2.13,
   "words": [
    {
     "w": "So",
     "s": 0.0,
-    "e": 0.24
+    "e": 0.26
    },
    {
     "w": "what",
-    "s": 0.24,
-    "e": 0.52
+    "s": 0.26,
+    "e": 0.42
    },
    {
     "w": "did",
-    "s": 0.52,
-    "e": 0.66
+    "s": 0.42,
+    "e": 0.5
    },
    {
     "w": "the",
-    "s": 0.66,
-    "e": 0.8
+    "s": 0.5,
+    "e": 0.62
    },
    {
     "w": "guard",
-    "s": 0.8,
-    "e": 1.04
+    "s": 0.62,
+    "e": 0.88
    },
    {
     "w": "tell",
-    "s": 1.04,
-    "e": 1.34
+    "s": 0.88,
+    "e": 1.2
    },
    {
     "w": "the",
-    "s": 1.34,
-    "e": 1.5
+    "s": 1.2,
+    "e": 1.36
    },
    {
     "w": "two",
-    "s": 1.5,
-    "e": 1.74
+    "s": 1.36,
+    "e": 1.52
    },
    {
     "w": "Frenchmen?",
-    "s": 1.74,
-    "e": 2.26
+    "s": 1.52,
+    "e": 2.0
    }
   ],
-  "heard": "So what did the guard tell the two Frenchmen?"
+  "heard": "So what did the guard tell the two Frenchmen?",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  },
  {
   "id": "L12",
   "chapter": 5,
   "text": "The Americans... are very strong.",
-  "dur": 1.99,
+  "dur": 2.558,
   "words": [
    {
     "w": "The",
-    "s": 0.0,
-    "e": 0.14
+    "s": 0.03,
+    "e": 0.31
    },
    {
     "w": "Americans...",
-    "s": 0.14,
-    "e": 0.64
+    "s": 0.31,
+    "e": 1.53
    },
    {
     "w": "are",
-    "s": 0.64,
-    "e": 1.1
+    "s": 1.53,
+    "e": 1.53
    },
    {
     "w": "very",
-    "s": 1.1,
-    "e": 1.34
+    "s": 1.53,
+    "e": 1.97
    },
    {
     "w": "strong.",
-    "s": 1.34,
-    "e": 1.72
+    "s": 1.97,
+    "e": 2.39
    }
   ],
-  "heard": "The Americans are very strong."
+  "heard": "The Americans... are very strong.",
+  "match": 1.0,
+  "pauses_trimmed": [
+   0.32,
+   0.45
+  ]
  }
 ]

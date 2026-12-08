@@ -1,0 +1,299 @@
+{
+ "verdict": "PASS",
+ "issues": [
+  [
+   "join 12.61",
+   {
+    "at": 12.61,
+    "loud_jump_db": 5.11,
+    "floor_jump_db": 45.84,
+    "pitch_jump_st": 2.86
+   },
+   "WARN"
+  ],
+  [
+   "join 24.02",
+   {
+    "at": 24.02,
+    "loud_jump_db": 3.06,
+    "floor_jump_db": 47.57,
+    "pitch_jump_st": 0.91
+   },
+   "WARN"
+  ],
+  [
+   "join 36.89",
+   {
+    "at": 36.89,
+    "loud_jump_db": 0.89,
+    "floor_jump_db": 57.95,
+    "pitch_jump_st": 2.75
+   },
+   "WARN"
+  ],
+  [
+   "join 42.4",
+   {
+    "at": 42.4,
+    "loud_jump_db": 2.49,
+    "floor_jump_db": 47.24,
+    "pitch_jump_st": 1.03
+   },
+   "WARN"
+  ],
+  [
+   "join 50.17",
+   {
+    "at": 50.17,
+    "loud_jump_db": 7.76,
+    "floor_jump_db": 0,
+    "pitch_jump_st": 3.33
+   },
+   "WARN"
+  ]
+ ],
+ "overall": {
+  "dur": 55.55,
+  "speech": 48.18,
+  "f0_median": 115.3,
+  "pitch_std_st": 4.15,
+  "pitch_range_st": 14.02,
+  "mono_longest_s": 0,
+  "mono_frac": 0.0,
+  "rate": 3.66,
+  "rate_cv": 0.193,
+  "pauses_per_min": 31.1,
+  "pause_mean": 0.258,
+  "pause_cv": 0.563,
+  "energy_std_db": 2.25,
+  "dyn_db": 21.81,
+  "clip_frac": 0.0,
+  "clicks": 1,
+  "dropouts": 0,
+  "contrast": 1.57,
+  "line_pitch_sd_st": 2.08,
+  "line_rate_cv": 0.173,
+  "line_loud_sd_db": 1.6,
+  "line_range_sd_st": 1.99,
+  "joins": [
+   {
+    "at": 12.61,
+    "loud_jump_db": 5.11,
+    "floor_jump_db": 45.84,
+    "pitch_jump_st": 2.86
+   },
+   {
+    "at": 24.02,
+    "loud_jump_db": 3.06,
+    "floor_jump_db": 47.57,
+    "pitch_jump_st": 0.91
+   },
+   {
+    "at": 36.89,
+    "loud_jump_db": 0.89,
+    "floor_jump_db": 57.95,
+    "pitch_jump_st": 2.75
+   },
+   {
+    "at": 42.4,
+    "loud_jump_db": 2.49,
+    "floor_jump_db": 47.24,
+    "pitch_jump_st": 1.03
+   },
+   {
+    "at": 50.17,
+    "loud_jump_db": 7.76,
+    "floor_jump_db": 0,
+    "pitch_jump_st": 3.33
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "direction": "deadpan, flat, matter-of-fact about something impossible",
+   "dur": 4.11,
+   "f0_med": 107.08325017434383,
+   "pitch_std_st": 4.13,
+   "pitch_range_st": 12.94,
+   "mono_longest_s": 0,
+   "rate": 3.51,
+   "loud_db": -22.24,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L01",
+   "direction": "quicker, tense, a little worried",
+   "dur": 4.57,
+   "f0_med": 108.51329115167505,
+   "pitch_std_st": 4.28,
+   "pitch_range_st": 13.9,
+   "mono_longest_s": 0,
+   "rate": 4.69,
+   "loud_db": -22.04,
+   "pauses": 3,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L02",
+   "direction": "hushed, serious, tight",
+   "dur": 2.88,
+   "f0_med": 109.5124555320966,
+   "pitch_std_st": 3.45,
+   "pitch_range_st": 10.6,
+   "mono_longest_s": 0,
+   "rate": 5.19,
+   "loud_db": -22.67,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L03",
+   "direction": "dry, almost bored, short pauses",
+   "dur": 2.22,
+   "f0_med": 86.87728739032764,
+   "pitch_std_st": 3.52,
+   "pitch_range_st": 12.35,
+   "mono_longest_s": 0,
+   "rate": 3.66,
+   "loud_db": -21.81,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L04",
+   "direction": "lively, amused, then impressed",
+   "dur": 8.49,
+   "f0_med": 114.74729145223566,
+   "pitch_std_st": 3.83,
+   "pitch_range_st": 13.19,
+   "mono_longest_s": 0,
+   "rate": 3.64,
+   "loud_db": -19.66,
+   "pauses": 2,
+   "weak": 0.78,
+   "same": 0.78
+  },
+  {
+   "id": "L05",
+   "direction": "playful, grinning",
+   "dur": 4.37,
+   "f0_med": 114.54629324499984,
+   "pitch_std_st": 2.75,
+   "pitch_range_st": 8.16,
+   "mono_longest_s": 0,
+   "rate": 3.7,
+   "loud_db": -19.43,
+   "pauses": 1,
+   "weak": 1.1,
+   "same": 0.78
+  },
+  {
+   "id": "L06",
+   "direction": "proud, big, excited",
+   "dur": 4.04,
+   "f0_med": 120.22463737371378,
+   "pitch_std_st": 4.07,
+   "pitch_range_st": 14.33,
+   "mono_longest_s": 0,
+   "rate": 4.58,
+   "loud_db": -18.7,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L07",
+   "direction": "dry deadpan joke, pause before the end",
+   "dur": 3.42,
+   "f0_med": 118.86600887287126,
+   "pitch_std_st": 4.16,
+   "pitch_range_st": 12.8,
+   "mono_longest_s": 0,
+   "rate": 3.73,
+   "loud_db": -17.35,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L08",
+   "direction": "brisk, matter-of-fact, then smiling",
+   "dur": 5.16,
+   "f0_med": 130.38282113261494,
+   "pitch_std_st": 4.13,
+   "pitch_range_st": 13.61,
+   "mono_longest_s": 0,
+   "rate": 3.95,
+   "loud_db": -18.98,
+   "pauses": 3,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L09",
+   "direction": "sincere, warm, respectful",
+   "dur": 4.41,
+   "f0_med": 138.98527602363905,
+   "pitch_std_st": 4.08,
+   "pitch_range_st": 13.88,
+   "mono_longest_s": 0,
+   "rate": 3.86,
+   "loud_db": -19.21,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L10",
+   "direction": "low, slow, nearly a whisper",
+   "dur": 2.66,
+   "f0_med": 105.77087660519877,
+   "pitch_std_st": 3.96,
+   "pitch_range_st": 11.04,
+   "mono_longest_s": 0,
+   "rate": 3.5,
+   "loud_db": -21.39,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L11",
+   "direction": "curious, leaning in",
+   "dur": 2.13,
+   "f0_med": 117.26593600171105,
+   "pitch_std_st": 3.9,
+   "pitch_range_st": 15.89,
+   "mono_longest_s": 0,
+   "rate": 5.47,
+   "loud_db": -19.5,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L12",
+   "direction": "deadpan, confident, held pause, smile at the end",
+   "dur": 2.56,
+   "f0_med": 93.13877914330212,
+   "pitch_std_st": 3.01,
+   "pitch_range_st": 10.01,
+   "mono_longest_s": 0,
+   "rate": 2.97,
+   "loud_db": -18.99,
+   "pauses": 1,
+   "weak": 0.06,
+   "same": 0.0
+  }
+ ],
+ "weakest": [
+  "L05",
+  "L04"
+ ]
+}

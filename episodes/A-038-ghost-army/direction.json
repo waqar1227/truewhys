@@ -23,5 +23,9 @@
   "L10": "low, slow, nearly a whisper",
   "L11": "curious, leaning in",
   "L12": "deadpan, confident, held pause, smile at the end"
+ },
+ "gain_db": {
+  "L12": 6.0,
+  "L10": 2.5
  }
 }
