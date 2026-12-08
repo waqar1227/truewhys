@@ -1,4 +1,4 @@
-# SEO — The Fake Town That Accidentally Became Real 🗺️ (A-039, NEW-2)
+# SEO — The Fake Town That Trapped Its Own Mapmaker 🗺️ (A-039, NEW-2)
 Research 2026-12-08 (owner 6 Dec rule) · tool: tools/seo_research.py "agloe" --seed "fake town" --seed "paper town" --seed "copyright trap map" (cache research/seo_cache/)
 
 ## Research
@@ -14,7 +14,10 @@ Research 2026-12-08 (owner 6 Dec rule) · tool: tools/seo_research.py "agloe" --
   #papertowns 4, #historyfacts 3.
 
 ## Decisions
-- **Title:** The Fake Town That Accidentally Became Real 🗺️ (45 chars; "fake town" at the front; not a "Why"; one emoji) — brief title, pending PM answer.
+- **Title (changed 8 Dec, production manager approved):** The Fake Town That Trapped Its Own Mapmaker 🗺️ (46 chars; searched phrase "fake town" at the front;
+  "The … That …" story promise; not a "Why"; one emoji). Reason: the brief title "The Fake Town That Accidentally Became Real 🗺️" was almost identical to 3 existing
+  Shorts ("The Fake Town That Became Real 🗺️" 15.8k, "… 🗺️😮 #shorts" 17.6k, "… Agloe New York." 16k). G1 freshness + CLAUDE.md "never copy titles";
+  the new title also states our twist (the trap caught its own maker).
 - **Description line 1 (hook as a statement + main keyword):** "Mapmakers invented a fake town to catch thieves — Agloe, New York — and the trap worked a little too well."
 - **Line 2 (twist teaser):** "Years later someone opened a business named Agloe on the exact spot… because of the map. Then the US government listed it."
 - **Tags (22):** agloe, agloe new york, agloe ny, agloe new york history, agloe general store, fake town, fake towns, fake town on map, fake towns in america,

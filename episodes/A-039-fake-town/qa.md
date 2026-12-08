@@ -7,7 +7,10 @@ Gemini voice (Achird, 5 scene takes) planned 10–11 Dec; then re-time, final co
 ## Quality standard v3 (audit Part 7)
 - [x] G1 topic: 4-S test in topic.md (stakes: a trap for map thieves; surprise: the trap made the town real + "not official"; story: smug mapmaker vs his own trap;
       share line written). religion check: clear. Freshness (8 Dec): mid-length explainers + 3 Shorts at 15–17k with near-identical titles → our angle
-      (government "not official" twist, lodge-vs-store honesty, acted comedy) is different; title question raised with the production manager.
+      (government "not official" twist, lodge-vs-store honesty, acted comedy) is different; title changed 8 Dec (production manager approved) to "The Fake Town That Trapped Its Own Mapmaker 🗺️" because 3 Shorts at 15–17k use
+      almost the brief title (seo.md); frame 1 also checked against the 9 top Agloe videos' thumbnails (scratchpad grid, third-party images not committed):
+      they open on cartoon characters, an AGLOE sign/store or people at a map table; ours is a top-down pen-on-map close-up with no characters → clearly different.
+      Thumbnail plan: Otis's extreme gasp face + the pen on the AGLOE dot, words "IT BACKFIRED" — no store, no AGLOE sign board, no two-character line-up.
 - [x] G2 script: line 1 "This town was invented to catch thieves." (7 words, statement); line 2 "The trap worked. That was the problem." raises stakes;
       17 lines ≈ a new beat every 3–5 s; humour beats ~8 s apart (copycat at the window ~6 s, shrug ~13 s, crow ~18 s, "Population: zero" ~23 s,
       "Gotcha!" jump ~29 s, waving owner ~37 s, "His map" gasp ~41 s, "not official" stamp ~50 s); twist ("Agloe is real" → business → his map) at 31–42 s

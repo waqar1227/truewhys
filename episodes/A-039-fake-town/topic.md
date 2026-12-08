@@ -1,10 +1,11 @@
-# A-039 — The Fake Town That Accidentally Became Real 🗺️  (NEW-2, audit 7 Dec Part 8)
+# A-039 — The Fake Town That Trapped Its Own Mapmaker 🗺️  (NEW-2, audit 7 Dec Part 8)
 
 - **Type:** A (standalone Short), **Story lane**, **Style T** (3D toon sets rendered on Kaggle GPU + acting 2D cast composited), 1080×1920, 45–60 s (script 139 words ≈ 52 s).
 - **Slot:** Tue 22 Dec 2026 13:00 UTC (`publishAt 2026-12-22T13:00:00Z`). Kaggle plates submitted ≥ 2 days before (target: by Sat 12 Dec).
 - **Category:** skill §8 cat 1 "Hidden history" (a map-company story, also 10 "company story") → YouTube **24 Entertainment** (history story, audit brief).
   Neighbours: Sat 19 L6-C1 phantom buzz (psychology, F) · Thu 24 A-027 reindeer (animals, F) → different category on both sides.
-- **Title:** The Fake Town That Accidentally Became Real 🗺️ (45 chars; "The … That …" pattern; not "Why"; one emoji). Given by the audit.
+- **Title:** The Fake Town That Trapped Its Own Mapmaker 🗺️ (46 chars; "The … That …"; not "Why"; one emoji). Changed 8 Dec from the audit's "The Fake Town That
+  Accidentally Became Real 🗺️" (production manager approved): 3 existing Shorts use almost that exact title (seo.md).
 - **Freshness (G1, 7 Dec):** YouTube search "Agloe fake town": ~15 mid-length explainers (2–10 min) with near-identical titles, all small (0–542 views) except
   vlogbrothers "Agloe, New York" (297 K, a 3-min vlog, 2014) and BRIGHT SIDE "Why Cartographers Put Fake Towns on a Map" (28 K). No Short on it in the
   top 20 (#shorts search returns only songs). Our angle is different and stronger: a 50-s story with a three-beat twist (trap → "Gotcha!" → it's real
