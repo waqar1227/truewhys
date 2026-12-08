@@ -38,7 +38,7 @@ def label(name, txt, x, y, x2, y2, t0=0.6):
                 with g.group(min(1.0, (c.t - t0) / 0.2)):
                     g.line(f"M {x} {y + 40} L {x2} {y2}", SMOKE, 6)
                     g.circle(x2, y2, 10, SAFFRON, INK, lw=4)
-                g.text(txt, x, y, 118, SAFFRON, sw=118 * 0.2, depth=118 * 0.08, sc=k, rot=-0.03)
+                g.text(txt, x, y, 104, SAFFRON, sw=104 * 0.2, depth=104 * 0.08, sc=k, rot=-0.03)
     return fn
 
 
@@ -46,7 +46,7 @@ class FixedVideo(Video):
     def build(s, end=False):
         t, out = 0.0, []
         for k, (name, dur, line, v0, sfx, tr) in enumerate(SHOTS):
-            fn = label(name, "WAX GAS", 300, 560, 520, 1180) if name == "wick_macro" else plate(name)
+            fn = label(name, "WAX GAS", 235, 900, 520, 1275) if name == "wick_macro" else plate(name)
             sh = dict(line=line, fn=fn, part=(0, 1), cam=still(), sfx=list(sfx), music=None, tr=tr, cap=False, cap_y=None, name=name, amb=None,
                       id=f"A-040_{k:02d}", start=round(t, 4), dur=dur, kind="3d", line_start=round(t + v0 - 0.05, 4))
             if line:
@@ -62,6 +62,28 @@ V.title_y = 0.78                     # low, over the dark candle body: the smoke
 V.build()
 
 
+def bloom(src, dst, thr=0.72, radius=0.018, gain=0.55):
+    """Soft camera glow around the flames (a real lens blooms on a candle in a dark room): bright pixels above `thr`
+    are blurred and added back. src/dst: renders dirs with <shot>/f_####.(png|jpg)."""
+    import numpy as np
+    from PIL import Image, ImageFilter
+    src, dst = Path(src), Path(dst)
+    for f in sorted(list(src.glob("*/f_*.png")) + list(src.glob("*/f_*.jpg"))):
+        out = dst / f.parent.name / (f.stem + ".jpg")
+        if out.exists():
+            continue
+        out.parent.mkdir(parents=True, exist_ok=True)
+        im = Image.open(f).convert("RGB"); a = np.asarray(im).astype(np.float32) / 255.0
+        lum = a.max(2, keepdims=True)
+        hi = np.clip((lum - thr) / (1 - thr), 0, 1) * a
+        bl = Image.fromarray((hi * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(radius * im.width))
+        b2 = Image.fromarray((hi * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(radius * im.width * 3.5))
+        o = a + gain * (np.asarray(bl).astype(np.float32) / 255.0) + gain * 0.5 * (np.asarray(b2).astype(np.float32) / 255.0)
+        o = np.clip(o, 0, 1)
+        Image.fromarray((o * 255).astype(np.uint8)).save(out, quality=95)
+    print("bloom done ->", dst)
+
+
 def write_plan():
     out = [dict(id=sh["id"], name=sh["name"], line=sh["line"], start=sh["start"], dur=sh["dur"], frames=int(round(sh["dur"] * FPS)), words={})
            for sh in V.shots]
@@ -75,6 +97,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "plan"
     if cmd == "plan":
         write_plan()
+    elif cmd == "bloom":                      # make.py bloom <renders_dir> -> <renders_dir>_bloom
+        bloom(RDIR, str(RDIR).rstrip("/") + "_bloom")
     elif cmd == "sheet":
         V.sheet(str(EP / "animatic/sheet.jpg"), per_shot=2, cols=5, scale=0.18)
     elif cmd == "anim":

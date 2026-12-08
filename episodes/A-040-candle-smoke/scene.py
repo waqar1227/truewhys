@@ -41,7 +41,7 @@ def mats():
         brass=C.pbr("brass", BRASS, 0.30, metal=1.0, bump="noise", bscale=400, bstr=0.04, cvar=0.12, cscale=30, color2="#6E5026"),
         slate=C.pbr("slate", "#2A2F33", 0.62, bump="noise", bscale=120, bstr=0.10, cvar=0.18, cscale=9, color2="#1C2023"),
         wall=C.pbr("plaster", SPRUCE, 0.92, bump="noise", bscale=45, bstr=0.12, cvar=0.10, cscale=3),
-        char=C.pbr("char", "#151110", 0.85),
+        char=C.pbr("char", "#0A0807", 0.9),
         wood=C.pbr("matchwood", "#C9A877", 0.6, bump="noise", bscale=900, bstr=0.05, stretch=(1, 1, 12), cvar=0.15, cscale=60),
         head=C.pbr("matchhead", "#5A1E14", 0.55, bump="noise", bscale=2500, bstr=0.2),
     )
@@ -108,9 +108,7 @@ def flame_mat(name, hot=1.0):
     tc = b.N("ShaderNodeTexCoord"); gx, gy, gz = b.sep(tc.outputs["Generated"])
     x = b.mul(b.sub(gx, 0.5), 2.0); y = b.mul(b.sub(gy, 0.5), 2.0)
     z = b.clamp01(gz)
-    up = b.pw(b.add(b.div(z, 0.28), 0.0001), 0.6)
-    dn = b.pw(b.add(b.div(b.sub(1.0, z), 0.72), 0.0001), 1.35)
-    rp = b.m("MAXIMUM", b.m("MINIMUM", up, dn), 0.02)
+    rp = b.m("MAXIMUM", b.pw(b.m("MAXIMUM", b.m("SINE", b.mul(b.pw(b.add(z, 0.0001), 0.7), math.pi)), 0.0), 0.9), 0.02)   # same profile as teardrop()
     d = b.div(b.m("SQRT", b.add(b.mul(x, x), b.mul(y, y))), rp)
     shape = b.ramp(d, 1.0, 0.30)
     lum = b.add(b.mul(b.ramp(z, 0.08, 0.40), 0.85), 0.15)
@@ -120,12 +118,12 @@ def flame_mat(name, hot=1.0):
     base = b.mul(b.ramp(z, 0.16, 0.0), b.ramp(d, 0.45, 0.85))           # blue skirt at the very bottom
     hot_ = b.N("ShaderNodeMix"); hot_.data_type = "RGBA"
     b.L(b.pw(shape, 1.6), hot_.inputs["Factor"])
-    hot_.inputs["A"].default_value = (1.0, 0.36, 0.05, 1); hot_.inputs["B"].default_value = (1.0, 0.80, 0.42, 1)
+    hot_.inputs["A"].default_value = (1.0, 0.30, 0.03, 1); hot_.inputs["B"].default_value = (1.0, 0.62, 0.20, 1)
     blue = b.N("ShaderNodeMix"); blue.data_type = "RGBA"
     b.L(b.clamp01(b.mul(base, 1.4)), blue.inputs["Factor"]); b.L(hot_.outputs["Result"], blue.inputs["A"])
     blue.inputs["B"].default_value = (0.15, 0.32, 1.0, 1)
     em = b.N("ShaderNodeEmission"); b.L(blue.outputs["Result"], em.inputs["Color"])
-    stren = b.mul(b.add(b.mul(shape, lum), b.mul(base, 0.35)), 4200.0 * hot)
+    stren = b.mul(b.add(b.mul(shape, lum), b.mul(base, 0.35)), 2600.0 * hot)
     b.L(stren, em.inputs["Strength"])
     o = b.N("ShaderNodeOutputMaterial"); b.L(em.outputs[0], o.inputs["Volume"])
     return m
@@ -136,10 +134,7 @@ def teardrop(name, h=0.030, r=0.0050, mat=None, seg=48, rings=40):
     prof = []
     for i in range(rings + 1):
         t = i / rings
-        if t < 0.28:
-            rr = r * math.sin(0.5 * math.pi * (t / 0.28)) ** 0.75
-        else:
-            rr = r * ((1 - t) / 0.72) ** 1.35
+        rr = r * max(0.0, math.sin(math.pi * t ** 0.7)) ** 0.9        # round base, widest at ~37 %, soft taper
         prof.append((max(rr, 1e-5), t * h))
     verts, faces = [(0, 0, 0)], []
     for (rr, z) in prof:
@@ -312,9 +307,9 @@ def side_repeat(sh, cam, n):
     """Another angle, low from the left: the lit candle is blown out by a gust, the ribbon rises, the match comes down
     from the upper left and the fire jumps down again (slowed only during the jump)."""
     taus = tau_map([(0, 0.0), (0.5, 0.35), (1.6, 0.98), (2.2, 1.10), (3.0, 1.50)], n)
-    event_scene(n, taus, EV_B, head_B, (1.05, math.pi - 0.25), length=0.22)
-    cam_move(cam, n, ((-0.150, -0.235, 0.085), (0.0, 0.0, 0.150), 56), ((-0.135, -0.220, 0.090), (0.0, 0.0, 0.152), 58),
-             focus=(0.0, 0.0, 0.14), fstop=6.0)
+    event_scene(n, taus, EV_B, head_B, (0.80, math.pi - 0.45))
+    cam_move(cam, n, ((-0.150, -0.215, 0.100), (0.0, 0.0, 0.168), 72), ((-0.140, -0.205, 0.104), (0.0, 0.0, 0.170), 76),
+             focus=(0.0, 0.0, 0.15), fstop=6.5)
 
 
 def loop_top(sh, cam, n):

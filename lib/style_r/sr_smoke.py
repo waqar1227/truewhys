@@ -106,12 +106,20 @@ def smoke_material(ev, color="#F2EEE6", dens=900.0, ems=260.0):
     qx = b.add(b.add(b.sub(x, cx), b.mul(wa, b.sub(wr, 0.5))), b.mul(wd, b.sub(dr, 0.5)))
     qy = b.add(b.add(b.sub(y, cy), b.mul(wa, b.sub(wg, 0.5))), b.mul(wd, b.sub(dg, 0.5)))
     r2 = b.add(b.mul(qx, qx), b.mul(qy, qy))
-    g = b.gauss(r2, b.mul(w, w))
+    # a thin SHEET that slowly twists as it rises (the bright/dim banding of real candle smoke in back-light)
+    th = b.add(b.mul(te, 7.0), b.mul(b.noise(b.vec(b.mul(te, 1.3), o + 9.0, 0.0), scale=1.0, detail=1.0, dim="2D"), 9.0))
+    ct, st = b.m("COSINE", th), b.m("SINE", th)
+    ua = b.add(b.mul(qx, ct), b.mul(qy, st))
+    va = b.sub(b.mul(qy, ct), b.mul(qx, st))
+    wu = b.mul(w, b.add(1.0, b.mul(h, 1.6)))                     # wide across the sheet higher up ...
+    wv = b.mul(w, b.sub(1.0, b.mul(h, 0.55)))                    # ... and thin through it
+    g = b.m("EXPONENT", b.mul(b.add(b.div(b.mul(ua, ua), b.mul(wu, wu)), b.div(b.mul(va, va), b.mul(wv, wv))), -1.0))
     fine = b.noise(adv, w=b.mul(T, 0.5), scale=520.0, detail=2.0, rough=0.6, dim="4D")
     body = b.mul(g, b.pw(b.div(0.0009, w), 0.9))
     body = b.mul(body, b.pw(b.add(0.25, b.mul(fine, 1.2)), 2.0))          # streaky, sheet-like density
     body = b.mul(body, b.ramp(z, 0.25, 0.15))                    # thins out near the top of the box
     body = b.mul(body, b.ramp(z, 0.0, 0.0015))
+    body = b.mul(body, b.add(0.30, b.mul(b.ramp(z, 0.004, 0.03), 0.70)))
     # event mask
     alive_t = b.ramp(te, ev["TB"], ev["TB"] + 0.025)
     up = b.N("ShaderNodeMapRange"); up.interpolation_type = "SMOOTHSTEP"; up.clamp = True    # 1 where te < TCUT
@@ -122,8 +130,8 @@ def smoke_material(ev, color="#F2EEE6", dens=900.0, ems=260.0):
     density = b.mul(b.mul(body, b.mul(alive_t, keep)), dens)
     # flame front: blue leading edge at ZF, yellow-orange tail above it, plus the short upward flash at ZU
     dzf = b.sub(z, ZF)
-    front = b.gauss(b.mul(dzf, dzf), 0.0035 ** 2)
-    tail = b.mul(b.m("EXPONENT", b.mul(b.div(b.m("MAXIMUM", dzf, 0.0), 0.0075), -1.0)), b.ramp(dzf, -0.002, 0.0005))
+    front = b.mul(b.gauss(b.mul(dzf, dzf), 0.0026 ** 2), 1.4)
+    tail = b.mul(b.m("EXPONENT", b.mul(b.div(b.m("MAXIMUM", dzf, 0.0), 0.0060), -1.0)), b.ramp(dzf, -0.002, 0.0005))
     dzu = b.sub(z, ZU)
     upf = b.mul(b.gauss(b.mul(dzu, dzu), 0.004 ** 2), FU)
     wf = b.add(b.mul(w, 1.9), 0.0024)

@@ -155,6 +155,12 @@ All original (TrueWhys). One episode = `episodes/<ep>/make.py` (`sheet` | `big <
 - `episodes/B-004-shape-secrets/shorts/make_short.py` `split_long(V)`: splits long Short shots into 1.5–2.5 s cuts with alternating framings, story clock and SFX kept.
 - `lib/style_r/sr_walls.py` (Style R): wavy_wall (crinkle-crankle, running bond, per-brick colour), straight_wall (1–2 bricks, piers, topple pivot),
   paper_sheet (flat or zigzag), fruit_tree (espalier), sun_disc, arrow3d. `lib/srplate.py` plate(zoom=, t0=): punch-in cuts inside one rendered shot.
+- **Style R smoke + flame front (A-040, 7 Dec 2026), `lib/style_r/sr_smoke.py`:** `smoke(n, taus, ev, origin, color, dens, ems)` procedural
+  candle "smoke" (wax-vapour ribbon: laminar near the source, twisting wispy sheet higher up, back-lit) as a GPU-friendly volume, no sim bake;
+  `ev = dict(TB blow-out, TI ignition, ZI height, U front speed, V rise speed, DU)` drives blow-out, a flame front running down the vapour
+  (blue edge, orange tail, moving light) and the burnt-out gap; `taus` = per-frame event clock (slow motion = slow clock). `NB` = small shader
+  math builder. Volume flame + teardrop mesh, match, candle set, `tau_map()`: `episodes/A-040-candle-smoke/scene.py` (`flame_mat`, `teardrop`,
+  `candle_flame`, `match`). Bloom pass for flames: `make.py bloom`. Original (TrueWhys).
 - **Style R vehicles + real mirror (A-019, `episodes/A-019-ambulance/scene.py`):** `ambulance(F, x, n)` generic box ambulance (mirrored 3D word, flashing red/blue
   lights via `flasher()`), `car(CF, n, mirror_to, eye)` hatchback whose rear-view mirror is aimed to reflect a point into an eye (ray-traced, reads correctly),
   `text3d()` 3D block lettering (Poppins ExtraBold; mirror/both-sides), `set_stage(road=True)` studio + road strip. Copy into lib/style_r when reused.
