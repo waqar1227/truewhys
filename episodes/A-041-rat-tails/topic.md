@@ -30,7 +30,7 @@ pith helmets; neutral period clothing; no real person's likeness (the official, 
 - Frame 0 (moving): low close-up on the bounty desk: a brass rubber stamp SLAMS down beside a heap of pink rat tails (stamp + tails ≥ 40 % of frame, dust puff,
   camera shake); in the same 0.5 s a grey rat with NO tail skids across the desk past the lens; on-screen "NO TAIL?" (2 words). The official's huge shocked face in the
   background (jaw drop) at 1.0 s.
-- Line 1 (6 words, statement with tension): "This rat lost its tail... on purpose." Line 2 raises stakes: "Because somebody got paid for it."
+- Line 1 (6 words, statement with tension): "This rat lost its tail... on purpose." Line 2 raises stakes and makes "on purpose" honest from second 3: "Because somebody got paid for that tail." (PM 8 Dec: title approved; make clear early that people took the tails; hook + thumbnail must differ from the 15 M Short — grid check vs its frame 1)
 - Button: "And this little guy? Back to work." — the same tailless rat salutes, strolls off along the desk edge past the stamp → cut to frame 0 (the stamp slam) = loop.
 
 ## Production design (owner 27 Nov rule)
