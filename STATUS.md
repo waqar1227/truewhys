@@ -14,7 +14,7 @@ Tue 8 Dec A-035 paper moon (R, AI Yes) · Thu 10 A-030 Christmas lights (F) · S
 Tue 15 A-026 tongue pole (F) · THU 17 NEW-1 Ghost Army (T, produce) · FRI 18 Dec 14:00 L6 brain glitches · Sat 19 L6-C1 phantom buzz ·
 TUE 22 NEW-2 A-039 "The Fake Town That Trapped Its Own Mapmaker" (T; Kaggle a039 queued 8 Dec) · Thu 24 A-027 reindeer (F) · Sat 26 A-022 padlock (R) ·
 Tue 29 A-031 ball drop (F) · THU 31 NEW-3 candle smoke (R objects, Kaggle by Sat 26 Dec) · FRI 1 Jan 14:00 L7 cats vs dogs · Sat 2 L7-C1 puppy eyes ·
-TUE 5 Jan NEW-4 A-041 Rat Bounty, Hanoi 1902 (T, produce; replaced Pigeon missile 8 Dec) · Thu 7 L5-C2 spaghetti (F) · Sat 9 A-032 bubble wrap (F) ·
+TUE 5 Jan NEW-4 A-041 "The Rats That Lost Their Tails On Purpose" (Hanoi 1902, T; replaced Pigeon missile 8 Dec) · Thu 7 L5-C2 spaghetti (F) · Sat 9 A-032 bubble wrap (F) ·
 Tue 12 A-019 ambulance (R) · Thu 14 NEW-5 (T or R, not F) · FRI 15 Jan 14:00 L8 inventions · Sat 16 L8-C1 microwave candy ·
 Tue 19 A-033 plane ashtray (R, AI Yes) · Thu 21 NEW-6 · Sat 23 L4-C2 stop signs (F) ·
 Tue 26 A-024 microwave mesh (R) · Thu 28 NEW-7 (R or F, not T) · FRI 29 Jan 14:00 L9 flight secrets (T) · Sat 30 L9-C1 mask first (T) ·
