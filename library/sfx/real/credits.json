@@ -389,6 +389,19 @@
   "title": "High_School_Germany_Indoor_Ambience_Before_Class.wav",
   "url": "https://freesound.org/people/alexschmidtmeister/sounds/324992/"
  },
+ "amb_sewer": {
+  "author": "Nox_Sound",
+  "category": "ambience",
+  "channels": 2,
+  "file": "ambience/amb_sewer.ogg",
+  "id": 545663,
+  "kind": "ambience",
+  "license": "CC0 1.0",
+  "query": "sewer ambience",
+  "seconds": 25.5,
+  "title": "Ambiance_Stream_Sewer_Small_Loop_Stereo.wav",
+  "url": "https://freesound.org/people/Nox_Sound/sounds/545663/"
+ },
  "amb_street": {
   "author": "szegvari",
   "category": "ambience",
@@ -1012,6 +1025,19 @@
   "seconds": 4.8,
   "title": "Grabbing Handful of Coins Change",
   "url": "https://freesound.org/people/deleted_user_7146007/sounds/383719/"
+ },
+ "crate_wood": {
+  "author": "Fantozzi",
+  "category": "materials",
+  "channels": 2,
+  "file": "materials/crate_wood.ogg",
+  "id": 214871,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "wooden crate put down",
+  "seconds": 2.37,
+  "title": "The Big Squeak (3) Wooden Crate",
+  "url": "https://freesound.org/people/Fantozzi/sounds/214871/"
  },
  "crickets": {
   "author": "ceich93",
@@ -1844,6 +1870,32 @@
   "seconds": 6.0,
   "title": "Shortwave radio FX001",
   "url": "https://freesound.org/people/knasterask1/sounds/717474/"
+ },
+ "rat_squeak": {
+  "author": "toefur",
+  "category": "animals",
+  "channels": 1,
+  "file": "animals/rat_squeak.ogg",
+  "id": 288941,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "rat squeak",
+  "seconds": 1.4,
+  "title": "rat-squeak.wav",
+  "url": "https://freesound.org/people/toefur/sounds/288941/"
+ },
+ "rat_squeaks": {
+  "author": "egomassive",
+  "category": "animals",
+  "channels": 1,
+  "file": "animals/rat_squeaks.ogg",
+  "id": 536753,
+  "kind": "sfx",
+  "license": "CC0 1.0",
+  "query": "rats squeaking",
+  "seconds": 0.98,
+  "title": "Rat.ogg",
+  "url": "https://freesound.org/people/egomassive/sounds/536753/"
  },
  "rope_stretch": {
   "author": "qubodup",

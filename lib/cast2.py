@@ -134,6 +134,15 @@ CAST = {
                      legs="#4C5E56", shoes=INK, coat=True, tie="#7A2631", jaw=0.5, prop=None),
     "dot":      dict(name="Dot", skin="#F1C9A8", iris="#4A5A3A", face="round", hair="bun", hair_c="#8A5A2E", top="#C98B2B", top2="#F3EBDA",
                      legs="#5F7A6E", shoes="#3A2618", plaid=True, overalls="#5F7A6E", jaw=0.0, prop=None, female=True),
+    # A-041 (8 Dec 2026) "The Rats That Lost Their Tails": original 1902 stand-ins (no real person's likeness, no uniforms/insignia). Palette look.md A-041.
+    "official": dict(name="The official", skin="#F1CDB0", iris="#3E5A6A", face="long", hair="boater", hair_c="#5A3A22", top="#F4EFE4", top2="#F4EFE4",
+                     legs="#E8E0CC", shoes="#5A3A22", vest="#E6DCC4", bowtie="#B5482E", glasses=True, moustache="#5A3A22", jaw=0.35, prop=None),
+    "bao":      dict(name="Bao", skin="#D9A57E", iris="#3A2A1E", face="square", hair="short", hair_c="#1E1A24", top="#7FAF3F", top2="#F2E8D2",
+                     legs="#5A3A22", shoes="#2E3A3A", jaw=0.3, prop="lantern", buttons=True),
+    "lan":      dict(name="Lan", skin="#E3B48E", iris="#3A2A1E", face="round", hair="bun", hair_c="#1E1A24", top="#B5482E", top2="#F2E8D2",
+                     legs="#3A3046", shoes="#2A1A10", jaw=0.0, prop="tally", female=True),
+    "minh":     dict(name="Minh", skin="#D8A580", iris="#3A2A1E", face="round", hair="flatcap", hair_c="#5A3A22", top="#F2E8D2", top2="#F2E8D2",
+                     legs="#4A4440", shoes="#2A1A10", vest="#5A3A22", stubble=True, jaw=0.2, prop=None),
 }
 
 # expressions: eyelid height (0 = fully open, 1 = closed), brow shapes (left, right) as (inner_dy, outer_dy), mouth
@@ -322,6 +331,11 @@ def _head(s, e, view="front"):
         p.append(f'<path d="M-{w} -528 Q-{w+4} -590 0 -592 Q{w+4} -590 {w} -528 Q40 -560 0 -560 Q-40 -560 -{w} -528 Z" fill="#5B3A29"/>'
                  f'<path d="M-62 -584 Q-60 -654 -20 -646 Q0 -632 20 -646 Q60 -654 62 -584 Z" fill="{hc}"/>'
                  f'<rect x="-62" y="-600" width="124" height="18" fill="#22181B" stroke-width="4"/><path d="M-104 -582 Q0 -570 104 -582" stroke-width="14"/>')
+    elif h == "boater":     # A-041: flat-topped straw boater with a terracotta band
+        p.append(f'<path d="M-{w} -528 Q-{w+4} -588 0 -590 Q{w+4} -588 {w} -528 Q40 -556 0 -556 Q-40 -556 -{w} -528 Z" fill="{hc}"/>'
+                 f'<path d="M-66 -578 L-62 -640 Q0 -650 62 -640 L66 -578 Z" fill="#E8C98A"/>'
+                 f'<rect x="-64" y="-600" width="128" height="20" fill="#B5482E" stroke-width="4"/>'
+                 f'<path d="M-112 -578 Q0 -566 112 -578" stroke-width="18"/><path d="M-110 -578 Q0 -566 110 -578" stroke="#E8C98A" stroke-width="9"/>')
     elif h == "hardhat":
         p.append(f'<path d="M-{w+10} -540 Q-{w+6} -640 0 -642 Q{w+6} -640 {w+10} -540 Z" fill="{hc}"/>'
                  f'<path d="M-{w+26} -540 L{w+26} -540" stroke-width="16"/><path d="M-{w+24} -540 L{w+24} -540" stroke="{hc}" stroke-width="8"/>'
@@ -574,6 +588,11 @@ def _prop(name, at):
                    f'<path d="M{x-24} {y-62} L{x-24} {y+34} M{x+24} {y-74} L{x+24} {y+22}" stroke="#B9C0A2" stroke-width="4"/>'
                    f'<path d="M{x-60} {y+10} Q{x-10} {y-10} {x+10} {y-30} T{x+62} {y-50}" fill="none" stroke="#C98B2B" stroke-width="7"/>'
                    f'<circle cx="{x+12}" cy="{y-28}" r="8" fill="#7A2631" stroke-width="3"/>',
+        "lantern": f'<path d="M{x} {y-6} L{x} {y+14}" stroke-width="5"/><rect x="{x-26}" y="{y+14}" width="52" height="70" rx="8" fill="#FFD27A"/>'
+                   f'<path d="M{x-26} {y+30} L{x+26} {y+30} M{x-26} {y+68} L{x+26} {y+68} M{x} {y+14} L{x} {y+84}" stroke-width="5"/>'
+                   f'<rect x="{x-32}" y="{y+8}" width="64" height="12" rx="4" fill="#3A3A36"/><rect x="{x-32}" y="{y+80}" width="64" height="12" rx="4" fill="#3A3A36"/>',
+        "tally": f'<rect x="{x-34}" y="{y-60}" width="68" height="84" rx="6" fill="#5A3A22"/><rect x="{x-26}" y="{y-52}" width="52" height="68" fill="#F2E8D2" stroke-width="4"/>'
+                 f'<path d="M{x-16} {y-40} L{x-16} {y-10} M{x-6} {y-40} L{x-6} {y-10} M{x+4} {y-40} L{x+4} {y-10} M{x+14} {y-40} L{x+14} {y-10} M{x-22} {y-14} L{x+20} {y-36}" stroke="#B5482E" stroke-width="4"/>',
         "phone": f'<rect x="{x-14}" y="{y-40}" width="28" height="50" rx="6" fill="#22181B"/><rect x="{x-9}" y="{y-34}" width="18" height="36" rx="3" fill="#7FC8E8" stroke="none"/>',
     }
     return P.get(name, "")

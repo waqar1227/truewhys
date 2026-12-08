@@ -32,6 +32,7 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `amb_restaurant` | ambience | ambience - restaurant.WAV | soundtracvkradio | 58.0 | https://freesound.org/people/soundtracvkradio/sounds/394678/ |
 | `amb_room_quiet` | ambience | room tone_M24 | pushkin | 58.0 | https://freesound.org/people/pushkin/sounds/146435/ |
 | `amb_school` | ambience | High_School_Germany_Indoor_Ambience_Before_Class.wav | alexschmidtmeister | 58.0 | https://freesound.org/people/alexschmidtmeister/sounds/324992/ |
+| `amb_sewer` | ambience | Ambiance_Stream_Sewer_Small_Loop_Stereo.wav | Nox_Sound | 25.5 | https://freesound.org/people/Nox_Sound/sounds/545663/ |
 | `amb_street` | ambience | Street People Cars City Fantasy Traffic Noise Ambience Atmosphere - Mastered ST.wav | szegvari | 58.0 | https://freesound.org/people/szegvari/sounds/608158/ |
 | `amb_suburb` | ambience | Suburban ambience - Moscow region, birds, airplane pass-by, summer XY mics.wav | gladkiy | 58.0 | https://freesound.org/people/gladkiy/sounds/348117/ |
 | `amb_supermarket` | ambience | Supermarket_Ambience.wav | ivolipa | 58.0 | https://freesound.org/people/ivolipa/sounds/328732/ |
@@ -45,6 +46,8 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `cat_purr` | animals | Cat Happy Purr/Twitter2.wav | steffcaffrey | 0.53 | https://freesound.org/people/steffcaffrey/sounds/262307/ |
 | `crickets` | animals | cricket.wav | ceich93 | 6.0 | https://freesound.org/people/ceich93/sounds/263865/ |
 | `dog_bark` | animals | Single Dog Bark | kwahmah_02 | 0.27 | https://freesound.org/people/kwahmah_02/sounds/277058/ |
+| `rat_squeak` | animals | rat-squeak.wav | toefur | 1.4 | https://freesound.org/people/toefur/sounds/288941/ |
+| `rat_squeaks` | animals | Rat.ogg | egomassive | 0.98 | https://freesound.org/people/egomassive/sounds/536753/ |
 | `cupboard` | doors | Door open and close.wav | deleted_user_2104797 | 3.56 | https://freesound.org/people/deleted_user_2104797/sounds/164524/ |
 | `door_close` | doors | dorm door close.wav | pagancow | 1.62 | https://freesound.org/people/pagancow/sounds/15418/ |
 | `door_creak` | doors | Slow Creaky Piano Pedal Press | Werra | 3.56 | https://freesound.org/people/Werra/sounds/338286/ |
@@ -110,6 +113,7 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `splash` | liquids | Waboba Moon Ball Water Splash 3 | qubodup | 1.13 | https://freesound.org/people/qubodup/sounds/867458/ |
 | `air_hiss` | materials | air_hiss_cola.wav | typeoo | 2.78 | https://freesound.org/people/typeoo/sounds/521506/ |
 | `balloon_squeak` | materials | balloon rub.wav | simosco | 1.13 | https://freesound.org/people/simosco/sounds/235535/ |
+| `crate_wood` | materials | The Big Squeak (3) Wooden Crate | Fantozzi | 2.37 | https://freesound.org/people/Fantozzi/sounds/214871/ |
 | `glass_break` | materials | Glass Break 8 | ElevatorFan2020 | 0.72 | https://freesound.org/people/ElevatorFan2020/sounds/848289/ |
 | `glass_clink` | materials | Giant Beer Glass | steffcaffrey | 1.38 | https://freesound.org/people/steffcaffrey/sounds/451659/ |
 | `glass_set_down` | materials | Glass: Putting down 1 | Sheyvan | 6.0 | https://freesound.org/people/Sheyvan/sounds/471914/ |

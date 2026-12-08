@@ -1,0 +1,38 @@
+{
+ "voice": "Charon",
+ "split": "scenes",
+ "max_takes": 5,
+ "persona": "A witty, dry storyteller talking to one friend across a table; smiles on punchlines; never an announcer.",
+ "0": "A YouTube Short. Start instantly, no breath: a low, intriguing, slightly amused statement with a clear pause before 'on purpose', then a knowing, conspiratorial second line. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "1": "Conversational story mode: scene-setting and a little grand on 'Hanoi, 1902', then a delighted, smiling joke about the rats loving the sewers, a short serious beat on the plague, and real amazement on the huge number. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "2": "Mock-proud and playful: impersonate the official's confidence on the brilliant idea, a quick deadpan joke about the desk after a short pause, building excitement as the tails pour in, and gently ironic on 'thrilled'. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "3": "The twist: hushed suspense, then three slow separate words with pauses between them, then sly admiration for the clever locals, and a dry, smiling punchline. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "4": "Calm disbelief on the farms, a slow, dry, delicious summary line, then a warm, smiling, affectionate last line with a short pause after the question. Persona: a witty, dry storyteller talking to one friend; smiles on the punchlines.",
+ "lines": {
+  "H1": "low, intriguing, amused; pause before 'on purpose'",
+  "L01": "conspiratorial, knowing",
+  "L02": "scene-setting, a little grand",
+  "L03": "delighted, smiling",
+  "L04": "serious, a touch urgent",
+  "L05": "amazed, pause before 'In one day'",
+  "L06": "mock-proud, impersonating the official",
+  "L07": "brisk, pleased",
+  "L08": "deadpan, pause before 'Nobody'",
+  "L09": "building excitement",
+  "L10": "gently ironic",
+  "L11": "hushed suspense, slower",
+  "L12": "three slow words, pauses between",
+  "L13": "sly admiration, pause before 'and letting them go'",
+  "L14": "dry, smiling punchline",
+  "L15": "calm disbelief",
+  "L16": "slow, dry, savouring",
+  "L17": "warm, smiling, affectionate; pause after the question"
+ },
+ "scenes": [
+  ["H1", "L01"],
+  ["L02", "L03", "L04", "L05"],
+  ["L06", "L07", "L08", "L09", "L10"],
+  ["L11", "L12", "L13", "L14"],
+  ["L15", "L16", "L17"]
+ ]
+}

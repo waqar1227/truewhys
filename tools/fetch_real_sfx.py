@@ -18,6 +18,10 @@ BAD = re.compile(r"synth|8.?bit|chiptune|retro game|video ?game|cartoon|arcade|b
 
 # name: (category, query, kind)  kind: s = short sfx, a = ambience bed
 WANT = {
+    # ---- A-041 (8 Dec 2026): rat bounty (rats, sewer, bounty office)
+    "rat_squeak": ("animals", "rat squeak", "s"), "rat_squeaks": ("animals", "rats squeaking", "s"),
+    "rat_scurry": ("animals", "mice in the wall", "s"), "crate_wood": ("materials", "wooden crate put down", "s"),
+    "amb_sewer": ("ambience", "sewer ambience", "a"),
     # ---- A-038 (7 Dec 2026): Ghost Army (road, rubber decoys, sound truck, radio tent, archive)
     "bike_brakes": ("vehicles", "bicycle brake", "s"), "rubber_squeak": ("materials", "rubber squeak", "s"),
     "air_hiss": ("materials", "air hiss", "s"), "air_compressor": ("objects", "air compressor", "s"),

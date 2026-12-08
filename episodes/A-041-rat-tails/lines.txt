@@ -1,0 +1,19 @@
+# A-041 v1 (8 Dec 2026), NEW-4 Story Short, Style T. Facts: sources.md. Story lane (audit 7 Dec Part 8, topic changed 8 Dec).
+H1|0|This rat lost its tail... on purpose.
+L01|0|Because somebody got paid for it.
+L02|1|Hanoi, 1902. The city has shiny new sewers...
+L03|1|and the rats absolutely love them.
+L04|1|Officials fear the plague, so they hire rat catchers.
+L05|1|Over twenty thousand rats. In one day.
+L06|2|Still not enough. So, a brilliant idea:
+L07|2|anyone can bring in a rat. One cent each.
+L08|2|Proof? Just the tail. Nobody wants a whole rat on the desk.
+L09|2|Tails pour in. Thousands of them.
+L10|2|The official is thrilled.
+L11|3|Then officials notice something in the streets...
+L12|3|rats. Alive. With no tails.
+L13|3|People were catching rats, taking the tail... and letting them go.
+L14|3|Why kill your income? A rat with no tail can still have babies.
+L15|4|Then they found rat farms outside the city.
+L16|4|The city was paying people to breed rats.
+L17|4|And this little guy? Back to work.
