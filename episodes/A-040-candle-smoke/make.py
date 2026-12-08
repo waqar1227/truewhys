@@ -46,7 +46,7 @@ class FixedVideo(Video):
     def build(s, end=False):
         t, out = 0.0, []
         for k, (name, dur, line, v0, sfx, tr) in enumerate(SHOTS):
-            fn = label(name, "WAX GAS", 235, 900, 520, 1275) if name == "wick_macro" else plate(name)
+            fn = label(name, "WAX GAS", 205, 900, 520, 1275) if name == "wick_macro" else plate(name)
             sh = dict(line=line, fn=fn, part=(0, 1), cam=still(), sfx=list(sfx), music=None, tr=tr, cap=False, cap_y=None, name=name, amb=None,
                       id=f"A-040_{k:02d}", start=round(t, 4), dur=dur, kind="3d", line_start=round(t + v0 - 0.05, 4))
             if line:
@@ -57,8 +57,8 @@ class FixedVideo(Video):
         return s
 
 
-V = FixedVideo(EP, title=("WATCH THE", "SMOKE"), keys=set(), music="none", amb="amb_room_quiet", title_out=1.45, sound="real")
-V.title_y = 0.78                     # low, over the dark candle body: the smoke and the jump stay clear at the top
+V = FixedVideo(EP, title=("WATCH THE", "SMOKE"), keys=set(), music="none", amb="amb_room_quiet", title_out=1.25, sound="real")
+V.title_y = 0.055                    # very top: the match, the jump and the relit wick (middle/low) stay clear
 V.build()
 
 
