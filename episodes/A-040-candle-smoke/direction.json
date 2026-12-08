@@ -1,0 +1,9 @@
+{
+ "voice": "Achird",
+ "0": "A very short video. Talk quietly to one friend at night, next to a candle you both just watched do something impossible. Hushed and amazed at first, then a calm, clear little explanation with a secret-sharing smile, and a soft, satisfied grin on the last line. Natural pauses, no announcer tone, unhurried. Speak only the transcript.",
+ "lines": {
+  "L1": "hushed, amazed, leaning in, a short pause after the question",
+  "L2": "calm and clear, a little conspiratorial, slower on 'wax gas'",
+  "L3": "soft, satisfied grin, gentle"
+ }
+}

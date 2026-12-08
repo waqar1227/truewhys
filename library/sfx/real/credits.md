@@ -11,6 +11,7 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `amb_car_inside` | ambience | Car Driving Interior | squareal | 58.0 | https://freesound.org/people/squareal/sounds/237374/ |
 | `amb_city` | ambience | City Noise Inside Apartment.wav | Joao_Janz | 25.72 | https://freesound.org/people/Joao_Janz/sounds/473698/ |
 | `amb_classroom` | ambience | classroom_ambiance.wav | joedeshon | 58.0 | https://freesound.org/people/joedeshon/sounds/258094/ |
+| `amb_countryside` | ambience | Early Morning Birds at a Fazenda in Goiás, Brazil | marc.om | 58.0 | https://freesound.org/people/marc.om/sounds/426276/ |
 | `amb_crowd` | ambience | Small Crowd Walla | IENBA | 25.5 | https://freesound.org/people/IENBA/sounds/653920/ |
 | `amb_factory` | ambience | Industrial factory working 02.wav | dersinnsspace | 58.0 | https://freesound.org/people/dersinnsspace/sounds/439402/ |
 | `amb_forest` | ambience | Forest Ambience 1.wav | Fester993 | 58.0 | https://freesound.org/people/Fester993/sounds/564436/ |
@@ -42,6 +43,7 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `birds_chirp` | animals | Happy Bird Chirp | se2001 | 3.56 | https://freesound.org/people/se2001/sounds/510314/ |
 | `cat_meow` | animals | cat meow | tuberatanka | 1.54 | https://freesound.org/people/tuberatanka/sounds/110011/ |
 | `cat_purr` | animals | Cat Happy Purr/Twitter2.wav | steffcaffrey | 0.53 | https://freesound.org/people/steffcaffrey/sounds/262307/ |
+| `crickets` | animals | cricket.wav | ceich93 | 6.0 | https://freesound.org/people/ceich93/sounds/263865/ |
 | `dog_bark` | animals | Single Dog Bark | kwahmah_02 | 0.27 | https://freesound.org/people/kwahmah_02/sounds/277058/ |
 | `cupboard` | doors | Door open and close.wav | deleted_user_2104797 | 3.56 | https://freesound.org/people/deleted_user_2104797/sounds/164524/ |
 | `door_close` | doors | dorm door close.wav | pagancow | 1.62 | https://freesound.org/people/pagancow/sounds/15418/ |
@@ -74,6 +76,7 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `rubber_band` | foley | Elastic band c note | mudflea2 | 1.58 | https://freesound.org/people/mudflea2/sounds/708182/ |
 | `scissors` | foley | Scissors Cutting Paper | aldenroth2 | 1.76 | https://freesound.org/people/aldenroth2/sounds/272035/ |
 | `seatbelt_click` | foley | Seat belt unbuckle & buckling | Caitlin_100 | 6.0 | https://freesound.org/people/Caitlin_100/sounds/384406/ |
+| `stamp` | foley | es-stamp.wav | eddies2000 | 4.95 | https://freesound.org/people/eddies2000/sounds/448474/ |
 | `switch_light` | foley | Light Switch Click On and Off | SomeoneCool15 | 3.78 | https://freesound.org/people/SomeoneCool15/sounds/423512/ |
 | `tap_glass` | foley | wine glass clink | fleurescence | 1.38 | https://freesound.org/people/fleurescence/sounds/573157/ |
 | `tap_table` | foley | 190135_Tapping nails on a table.wav | AlbertCoetser | 6.0 | https://freesound.org/people/AlbertCoetser/sounds/492141/ |
@@ -90,6 +93,7 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `ball_bounce` | impacts | pool-ball-bounce-off-rail.wav | mccarthy@bedmas.com | 0.49 | https://freesound.org/people/mccarthy@bedmas.com/sounds/42364/ |
 | `body_fall` | impacts | Body fall 1.wav | deleted_user_2104797 | 0.7 | https://freesound.org/people/deleted_user_2104797/sounds/325270/ |
 | `box_drop` | impacts | Box Falling Down | danlucaz | 0.43 | https://freesound.org/people/danlucaz/sounds/500283/ |
+| `crowd_cheer` | impacts | yay.wav | dr_skitz | 3.41 | https://freesound.org/people/dr_skitz/sounds/353923/ |
 | `impact_soft` | impacts | soft-hit.wav | Krokulator | 0.26 | https://freesound.org/people/Krokulator/sounds/653910/ |
 | `pop_balloon` | impacts | Balloon-Burst-04.wav | Gniffelbaf | 0.84 | https://freesound.org/people/Gniffelbaf/sounds/82116/ |
 | `pop_cork` | impacts | Cork pop | dr19 | 3.23 | https://freesound.org/people/dr19/sounds/575527/ |
@@ -104,6 +108,8 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `pour_water` | liquids | pouring_water_in_glass1.wav | vibe_crc | 6.0 | https://freesound.org/people/vibe_crc/sounds/50624/ |
 | `sink_tap` | liquids | Faucet In Sink | mhtaylor67 | 6.0 | https://freesound.org/people/mhtaylor67/sounds/126040/ |
 | `splash` | liquids | Waboba Moon Ball Water Splash 3 | qubodup | 1.13 | https://freesound.org/people/qubodup/sounds/867458/ |
+| `air_hiss` | materials | air_hiss_cola.wav | typeoo | 2.78 | https://freesound.org/people/typeoo/sounds/521506/ |
+| `balloon_squeak` | materials | balloon rub.wav | simosco | 1.13 | https://freesound.org/people/simosco/sounds/235535/ |
 | `glass_break` | materials | Glass Break 8 | ElevatorFan2020 | 0.72 | https://freesound.org/people/ElevatorFan2020/sounds/848289/ |
 | `glass_clink` | materials | Giant Beer Glass | steffcaffrey | 1.38 | https://freesound.org/people/steffcaffrey/sounds/451659/ |
 | `glass_set_down` | materials | Glass: Putting down 1 | Sheyvan | 6.0 | https://freesound.org/people/Sheyvan/sounds/471914/ |
@@ -113,10 +119,12 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `plastic_bag` | materials | Plastic bags rustling.mp3 | Caitlin_100 | 6.0 | https://freesound.org/people/Caitlin_100/sounds/365520/ |
 | `plastic_crinkle` | materials | PlasticBaggy.aif | kbnevel | 5.84 | https://freesound.org/people/kbnevel/sounds/119850/ |
 | `plastic_tap` | materials | Tapping Plastic3.wav | 18hiltc | 0.46 | https://freesound.org/people/18hiltc/sounds/228609/ |
+| `rubber_squeak` | materials | Tires Squeaking.aif | RutgerMuller | 1.69 | https://freesound.org/people/RutgerMuller/sounds/104026/ |
 | `stone_drop` | materials | Bricks/Stones/Rocks/Gravel Falling | iwanPlays | 3.97 | https://freesound.org/people/iwanPlays/sounds/567249/ |
 | `wood_break` | materials | few small branches snapping, close up, high frequency,H6.wav | Bini_trns | 2.24 | https://freesound.org/people/Bini_trns/sounds/354103/ |
 | `wood_creak` | materials | Creaking Wood 1.wav | Greg_Surr | 1.91 | https://freesound.org/people/Greg_Surr/sounds/590150/ |
 | `wood_thud` | materials | FrogBlock05.wav | Jagadamba | 0.23 | https://freesound.org/people/Jagadamba/sounds/219162/ |
+| `air_compressor` | objects | Air compressor - Start run | ldezem | 3.0 | https://freesound.org/people/ldezem/sounds/386140/ |
 | `alarm_bell` | objects | alarm_clock.wav | xyzr_kx | 6.0 | https://freesound.org/people/xyzr_kx/sounds/14262/ |
 | `bell_small` | objects | small bell_3.wav | 15HVojta_Michael | 6.0 | https://freesound.org/people/15HVojta_Michael/sounds/462043/ |
 | `bike_bell` | objects | Bicycle_Bell_from_BikeKitchen_Augsburg_07.wav | geraldfiebig | 0.51 | https://freesound.org/people/geraldfiebig/sounds/323127/ |
@@ -125,6 +133,8 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `bubble_wrap` | objects | Bubble wrap | Macif | 6.0 | https://freesound.org/people/Macif/sounds/214675/ |
 | `camera_shutter` | objects | Shutter | Mafon2 | 0.39 | https://freesound.org/people/Mafon2/sounds/275307/ |
 | `can_open` | objects | Open Soda Can Tab | WavJunction.com | 2.14 | https://freesound.org/people/WavJunction.com/sounds/512682/ |
+| `candle_blow` | objects | Man Blowing Candle Out.wav | bbrocer | 6.0 | https://freesound.org/people/bbrocer/sounds/382667/ |
+| `candle_flame` | objects | Matches burning_01.WAV | Leandri140029 | 5.13 | https://freesound.org/people/Leandri140029/sounds/437547/ |
 | `cash_register` | objects | Cash Register Purchase | Zott820 | 1.48 | https://freesound.org/people/Zott820/sounds/209578/ |
 | `chop_knife` | objects | Chopping Lettuce on a Cutting Board | Colonnades | 6.0 | https://freesound.org/people/Colonnades/sounds/760374/ |
 | `clock_tick` | objects | ticking of the clock 02.wav | blukotek | 5.2 | https://freesound.org/people/blukotek/sounds/412750/ |
@@ -135,6 +145,7 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `drill` | objects | drill.flac | Streety | 6.0 | https://freesound.org/people/Streety/sounds/26344/ |
 | `elevator_ding` | objects | Elevator Bell | NachtmahrTV | 1.28 | https://freesound.org/people/NachtmahrTV/sounds/556700/ |
 | `fan` | objects | FR ventilador 01.wav | wirebaby | 6.0 | https://freesound.org/people/wirebaby/sounds/246168/ |
+| `flame_whoosh` | objects | Gas furnace - Relaxed ignition  | ldezem | 3.87 | https://freesound.org/people/ldezem/sounds/386162/ |
 | `fridge_open` | objects | Fridge open and close.m4a | thebeigee | 5.47 | https://freesound.org/people/thebeigee/sounds/530824/ |
 | `hair_dryer` | objects | HairDryer.wav | jakobhandersen | 6.0 | https://freesound.org/people/jakobhandersen/sounds/213910/ |
 | `hammer_nail` | objects | Outside Hammer | sgrowe | 1.37 | https://freesound.org/people/sgrowe/sounds/342542/ |
@@ -144,11 +155,14 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `keys_jingle` | objects | keys jingle.wav | jrssandoval | 1.77 | https://freesound.org/people/jrssandoval/sounds/68139/ |
 | `lightbulb_buzz` | objects | ELECMisc-INT_NOISES-Electrical Hums And Crackles Of A Light Fixture With A Loose Light Bulb_YMLT_NONE_08982261 | YouMightLikeThis | 6.0 | https://freesound.org/people/YouMightLikeThis/sounds/814061/ |
 | `lighter` | objects | lighter flick | SamsterBirdies | 0.67 | https://freesound.org/people/SamsterBirdies/sounds/398977/ |
+| `match_flare` | objects | Match Ignition 2 | HunteR4708 | 1.3 | https://freesound.org/people/HunteR4708/sounds/256791/ |
 | `match_strike` | objects | Match strike 01 | scalywhale | 0.86 | https://freesound.org/people/scalywhale/sounds/423809/ |
 | `microwave` | objects | Microwave door close | supersnd | 0.98 | https://freesound.org/people/supersnd/sounds/400686/ |
+| `morse_key` | objects | Morse.wav | davidou | 2.51 | https://freesound.org/people/davidou/sounds/88469/ |
 | `phone_vibrate` | objects | Cell phone vibrate, on table hard surface.wav | SpliceSound | 6.0 | https://freesound.org/people/SpliceSound/sounds/369839/ |
 | `plate_set` | objects | KITCH_Cinematis_CutleryForkPlastic_PickUpPutDown_PlatePorcelane_Fast_02_Freebie | guidofm | 4.82 | https://freesound.org/people/guidofm/sounds/822485/ |
 | `printer` | objects | epson receipt printer3 | azumarill | 5.64 | https://freesound.org/people/azumarill/sounds/345056/ |
+| `radio_static` | objects | Shortwave radio FX001 | knasterask1 | 6.0 | https://freesound.org/people/knasterask1/sounds/717474/ |
 | `saw_hand` | objects | Hand Saw.wav | LiezelDippenaar | 6.0 | https://freesound.org/people/LiezelDippenaar/sounds/707527/ |
 | `scrape_ice` | objects | Freezer Ice Scrape Knife 20.wav | Glitchedtones | 0.72 | https://freesound.org/people/Glitchedtones/sounds/380262/ |
 | `sewing_machine` | objects | Sewing Machine Short 02 | Rudmer_Rotteveel | 1.74 | https://freesound.org/people/Rudmer_Rotteveel/sounds/699197/ |
@@ -162,12 +176,14 @@ SFX peak -1 dBFS (max 6 s), ambiences RMS -26 dBFS (loopable, max 58 s). Fetch/r
 | `washing_machine` | objects | washing machine Slow Spin .wav | afnan808 | 6.0 | https://freesound.org/people/afnan808/sounds/384119/ |
 | `wrapper` | objects | Candy Bar Plastic Wrapper.wav | WavJunction.com | 6.0 | https://freesound.org/people/WavJunction.com/sounds/456765/ |
 | `bicycle` | vehicles | Stationary bicycle | 13GPanska_Lakota_Jan | 6.0 | https://freesound.org/people/13GPanska_Lakota_Jan/sounds/378353/ |
+| `bike_brakes` | vehicles | bycicle stop.wav | cupido-1 | 3.5 | https://freesound.org/people/cupido-1/sounds/433537/ |
 | `bus_brakes` | vehicles | Jbrake_sim_96k.wav | vacuumfan7072 | 0.8 | https://freesound.org/people/vacuumfan7072/sounds/422442/ |
 | `car_door` | vehicles | Car Door Handle.wav | RutgerMuller | 0.72 | https://freesound.org/people/RutgerMuller/sounds/50697/ |
 | `car_horn` | vehicles | 05 Horn.wav | 15HPanska_Ruttner_Jan | 3.51 | https://freesound.org/people/15HPanska_Ruttner_Jan/sounds/461679/ |
 | `car_idle` | vehicles | Car Ignition Key - Engine Starting Running Idle 2.wav | RutgerMuller | 4.78 | https://freesound.org/people/RutgerMuller/sounds/50898/ |
 | `car_pass` | vehicles | Car by Med Smart Car DonFX.wav | Donmann | 6.0 | https://freesound.org/people/Donmann/sounds/233465/ |
 | `car_start` | vehicles | SFX_Car_Engine_Outside_Start.wav | GiocoSound | 2.45 | https://freesound.org/people/GiocoSound/sounds/401558/ |
+| `engine_rumble` | vehicles | engine_idle_loop.wav | ReadeOnly | 6.0 | https://freesound.org/people/ReadeOnly/sounds/186935/ |
 | `plane_flyover` | vehicles | Small_Jet_flypast | Kevaaq | 6.0 | https://freesound.org/people/Kevaaq/sounds/607302/ |
 | `seatbelt_chime` | vehicles | A320 tritone chime.wav | nachosose | 2.87 | https://freesound.org/people/nachosose/sounds/244583/ |
 | `train_pass` | vehicles | Train Passing By 109 with Bell and Track Noises.mp3 | FunWithSound | 6.0 | https://freesound.org/people/FunWithSound/sounds/593056/ |

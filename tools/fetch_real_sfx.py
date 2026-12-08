@@ -25,6 +25,9 @@ WANT = {
     "morse_key": ("objects", "morse code", "s"), "crickets": ("animals", "crickets chirping night", "s"),
     "stamp": ("foley", "rubber stamp paper", "s"), "balloon_squeak": ("materials", "balloon rubbing", "s"), "crowd_cheer": ("impacts", "small group cheer yay", "s"),
     "amb_countryside": ("ambience", "countryside morning birds field", "a"),
+    # ---- A-040 (7 Dec 2026): candle relit through its smoke
+    "candle_blow": ("objects", "blowing out candle", "s"), "match_flare": ("objects", "match lighting", "s"),
+    "flame_whoosh": ("objects", "gas ignition", "s"), "candle_flame": ("objects", "candle flame burning crackle", "s"),
     # ---- A-036 (29 Nov 2026): body + clinic
     "knuckle_crack": ("foley", "knuckle crack", "s"), "finger_crack": ("foley", "cracking knuckles", "s"),
     # ---- foley: hands / desk / paper / cloth
