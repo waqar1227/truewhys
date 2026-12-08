@@ -15,7 +15,7 @@ import cast2
 cast2.CAST["dot_map"] = dict(cast2.CAST["dot"], prop="roadmap")          # Dot holding up the gas-station road map
 cast2.CAST["lawyer"] = dict(cast2.CAST["lawyer"], prop="briefcase")
 
-OXB, OCHRE, SAGE, LAV, PAPER = "#7A2631", "#C98B2B", "#5F7A6E", "#9C8FBF", "#DDE3C8"
+OXB, OCHRE, SAGE, PLUM, PAPER = "#7A2631", "#C98B2B", "#5F7A6E", "#5E3A6E", "#DDE3C8"
 OXB_D = "#4A1820"
 PL_DIR = EP / "renders" / "plates" if (EP / "renders" / "plates" / "office_bg.png").exists() else EP / "plates_lo"
 _PL = {}

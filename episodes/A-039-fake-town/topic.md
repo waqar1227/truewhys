@@ -37,7 +37,7 @@ Not shown: courtroom/judge (not 2-sourced), "General Store" sign, logos, likenes
 ## Production design (owner 27 Nov rule)
 - **Style:** T — real 3D toon sets (lib/sets39.py, Blender Cycles on Kaggle GPU), 2D acting cast v2.2 composited (lib/cast2.py, new characters).
 - **Characters (all NEW, original):** **Otis** the mapmaker (lead; smug; slicked dark hair, thin moustache, oxblood waistcoat over a cream shirt, ochre bow tie,
-  sleeve garters) · **Pip** his assistant (young, lavender shirt, slate trousers, pencil) · **the rival's lawyer** (slate-grey suit, oxblood tie, briefcase) ·
+  sleeve garters) · **Pip** his assistant (young, plum shirt, slate trousers, pencil) · **the rival's lawyer** (slate-grey suit, oxblood tie, briefcase) ·
   **Dot** the owner of the Agloe business (ochre plaid shirt, slate overalls, waving). Not used before; different from NEW-1's soldiers/farmers.
 - **Voice:** Gemini **Achird** (friendly, warm; not used by the neighbours: A-036 Charon, older Shorts Charon/default, A-037/A-035 Puck).
   Narrator persona: "a witty, dry storyteller talking to one friend; smiles on punchlines". `"split": "scenes"`, a mood per line, 0.3–0.5 s pauses before punchlines.
@@ -47,4 +47,4 @@ Not shown: courtroom/judge (not 2-sourced), "General Store" sign, logos, likenes
 - **Ambience + real SFX per scene:** map office: room tone + distant typewriters, pen nib scratch, ink stamp thud, paper rustle/slap, chair creak ·
   copycat window: tracing pencil · dirt road: outdoor countryside birds/wind, crow caw, screen-door/hammer at the business · rival office: clock tick, briefcase latch ·
   records office: page turn, rubber-stamp slam ("NOT OFFICIAL"). All real recordings (Freesound CC0 / library/sfx/bsb / library/sfx/real).
-- **Look:** look.md (oxblood / ochre / slate-sage / dusk lavender / map-paper sage).
+- **Look:** look.md (oxblood / ochre / slate-sage / deep plum / map-paper sage).

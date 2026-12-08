@@ -130,3 +130,4 @@
 - 3 Dec 16:15 UTC: a037 v2 still QUEUED (P100) after 6 h 20 min; 3 Dec slot missed, no CPU final shipped. Kernel left queued; owner asked about a new slot.
 - 4 Dec 06:05 UTC: a037 v2 COMPLETE (ran overnight after ~20 h queue; wall 34 min, 2 GPUs, 288/288 frames 1080×1920 s96 mblur). Composed, QA PASS, uploaded Q2e9foBEd98 for Sun 6 Dec 13:00 UTC.
 - 7 Dec 16:33 UTC: a038 v1 pushed (A-038 Ghost Army, Style T, 20 static toon plates: 9 sets 1080×1920 + 11 dummy cut-outs 1600×900 RGBA, Cycles 128 spp, T4). Dataset anam318/truewhys-ep-a038 (confirmed ready before push), kernel truewhys-render-a038.
+- 8 Dec 04:44 UTC: a039 v1 pushed (A-039 Fake Town, Style T, 12 static toon plates 1080×1920, 5 of them at 1.25–2× for 2D zooms, Cycles 128 spp, T4). Dataset anam318/truewhys-ep-a039 (confirmed ready before push), kernel truewhys-render-a039. QUEUED (a038 also queued).

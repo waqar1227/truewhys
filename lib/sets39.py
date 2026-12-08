@@ -1,6 +1,6 @@
 """Toon sets for A-039 "The Fake Town That Accidentally Became Real" (Style T, vertical 1080x1920). Registered into sets.BUILDERS on import.
 TrueWhys original (no real map, logo or building copied). Metres, Z up. Palette (episodes/A-039-fake-town/look.md): oxblood #7A2631,
-ochre #C98B2B, slate-sage #5F7A6E, dusk lavender #9C8FBF, map-paper sage #DDE3C8. Variants ending "_bg" hide collection FG, "_fg" render
+ochre #C98B2B, slate-sage #5F7A6E, deep plum #5E3A6E, map-paper sage #DDE3C8. Variants ending "_bg" hide collection FG, "_fg" render
 only FG on a transparent film (2D-cast layers).
 
 mapoffice (day[_bg|_fg])  1930s map-drafting office. Back wall y=2.4 (wall map of an imaginary state, window right), drafting tables
@@ -23,7 +23,7 @@ import sets36
 from sets import mat, cyl, sphere, world, sun, area, point, hexrgb, prism_roof
 from sets36 import box, plane, _coll, _to, _emit, _layers, _split, _room, _window, _clock, _plant
 
-OXB, OCHRE, SAGE, LAV, PAPER = "#7A2631", "#C98B2B", "#5F7A6E", "#9C8FBF", "#DDE3C8"
+OXB, OCHRE, SAGE, PLUM, PAPER = "#7A2631", "#C98B2B", "#5F7A6E", "#5E3A6E", "#DDE3C8"
 WOOD, WOOD_D, BRASS, INK = "#8A5A3A", "#5E3B26", "#C9A23A", "#22181B"
 
 
@@ -89,17 +89,17 @@ def _drafting_table(x, y, rz=0.0, lamp=True, paper=PAPER):
 # ---------------------------------------------------------------- 1930s map office
 def set_mapoffice(variant):
     v, layer = _split(variant)
-    world("#C9C2DD", "#FFE9C7", 0.35)
+    world("#D9C7C2", "#FFE9C7", 0.35)
     m_floor = mat("mofloor", "#7B5A40", rough=0.5, noise=0.18, scale=2.0,
                   bricks=dict(scale=3, mortar=0.004, c2="#6E4E36", mortar_c="#4E3626", w=1.0, h=0.16))
     m_wall = mat("mowall", OXB, rough=0.85, noise=0.05)
     _room(3.2, 6.5, 3.2, m_floor, m_wall, mat("moside", "#6E2029", rough=0.85, noise=0.05), back_y=2.4)
     box((0, 2.36, 0.55), (3.2, 0.04, 0.55), mat("mowain", WOOD_D, rough=0.5, noise=0.08), bevel=0.0)
     box((0, 2.31, 1.1), (3.2, 0.03, 0.025), _brass(), bevel=0.0)
-    # wall map (left/centre) + big window (right) with a lavender city sky
+    # wall map (left/centre) + big window (right) with a warm city sky
     _wall_map(-0.55, 2.33, 2.0, 0.95, 0.62)
-    _window(2.0, 2.36, 1.95, 0.6, 0.75, "#BDB3DA", 3.2, frame_col="#E9DDC0")
-    m_roof = mat("cityroof", "#6B6390", rough=0.9, noise=0.05)
+    _window(2.0, 2.36, 1.95, 0.6, 0.75, "#F0D6BC", 3.2, frame_col="#E9DDC0")
+    m_roof = mat("cityroof", PLUM, rough=0.9, noise=0.05)
     for k, (dx, h) in enumerate(((-0.4, 0.35), (-0.05, 0.55), (0.3, 0.28), (0.5, 0.45))):   # city roofs seen through the window
         box((2.0 + dx, 2.42, 1.2 + h / 2), (0.14, 0.01, h / 2), m_roof, bevel=0.0)
     _clock(-2.25, 2.33, 2.6, r=0.17, face="#FBF6EA", rim=BRASS)
@@ -138,7 +138,7 @@ def set_mapoffice(variant):
     fg = [o for o in bpy.data.objects if o.name not in n0]
     _to(_coll("FG"), fg)
     sun((55, 0, -35), "#FFF0DA", 2.2, 3.0)
-    area((2.0, 1.6, 2.0), (90, 0, 180), 1.4, "#E6E0FF", 180)       # window light
+    area((2.0, 1.6, 2.0), (90, 0, 180), 1.4, "#FFE6D2", 180)       # window light
     area((0, -3.4, 2.9), (40, 0, 0), 4, "#FFE8CC", 330)             # warm key from the front
     area((-2.6, -1.0, 2.6), (60, 0, -60), 2, "#FFD7A8", 120)        # warm rim
     _layers(layer, fg)
@@ -147,7 +147,7 @@ def set_mapoffice(variant):
 # ---------------------------------------------------------------- top-down drafting table
 def set_maptable(variant):
     night = variant == "night"
-    world("#3A3352" if night else "#D9D2E8", "#FFE9C7", 0.2 if night else 0.4)
+    world("#3A2A40" if night else "#E8DCD2", "#FFE9C7", 0.2 if night else 0.4)
     m_w = mat("tablewood", WOOD, rough=0.45, noise=0.2, scale=1.4,
               bricks=dict(scale=1.2, mortar=0.002, c2="#7A4E32", mortar_c="#4E3020", w=3.0, h=0.22))
     box((0, 0, 0.76), (1.4, 1.6, 0.04), m_w, bevel=0.01)
@@ -169,11 +169,11 @@ def set_maptable(variant):
     cyl((-0.62, -0.9, 0.815), 0.085, 0.004, mat("lens", "#DDEBEF", rough=0.05, noise=0.0), verts=24)
     if night:
         point((0.9, 0.9, 1.6), "#FFC98A", 260, 0.3)
-        area((0, 0, 3.4), (0, 0, 0), 1.5, "#BDB3DA", 40)
+        area((0, 0, 3.4), (0, 0, 0), 1.5, "#C9A0C8", 40)
     else:
         sun((25, 10, -30), "#FFF0DA", 2.0, 4.0)
         area((0.6, 0.8, 2.6), (20, -20, 0), 2, "#FFE8CC", 160)
-        area((-1.5, -1.0, 2.2), (40, 30, 0), 2, "#E6E0FF", 60)
+        area((-1.5, -1.0, 2.2), (40, 30, 0), 2, "#F2E6DA", 60)
 
 
 # ---------------------------------------------------------------- Catskill crossroads
@@ -219,7 +219,7 @@ def _pine(x, y, z, s=1.0, col="#3F5A4E"):
 def set_road(variant):
     dusk = variant == "agloe"
     if dusk:
-        world("#8A7EC0", "#F6B98A", 1.1)
+        world("#7A4E86", "#F6B07E", 1.8)
     else:
         world("#9FC4E6", "#F4E6C8", 0.9)
     _hills("#5F7A6E", "#7E9784" if not dusk else "#6F8476")
@@ -277,8 +277,8 @@ def set_road(variant):
         for sx in (-0.45, 0.45):
             for sy in (0.5, 1.75):
                 cyl((0.9 + sx, sy, 0.6), 0.2, 0.12, mat("tyre", INK, rough=0.8, noise=0.0), verts=20, rot=(0, math.pi / 2, 0))
-        sun((72, 0, 120), "#FFA070", 2.6, 6.0)
-        area((-3, -8, 6), (50, 0, -20), 8, "#BDB3DA", 650)
+        sun((72, 0, 120), "#FFA070", 3.8, 6.0)
+        area((-3, -8, 6), (50, 0, -20), 8, "#D8B4CC", 1100)
     else:
         sun((40, 0, 150), "#FFF2D8", 3.6, 3.0)
         area((-4, -9, 7), (50, 0, -25), 8, "#E6F0FF", 250)
@@ -332,19 +332,19 @@ def set_lawoffice(variant):
     sun((60, 0, -150), "#FFF6E6", 2.6, 2.0)
     area((-1.5, 1.4, 2.0), (90, 0, 180), 1.4, "#F2F6EA", 220)
     area((0, -3.4, 2.8), (40, 0, 0), 4, "#FFF0DE", 300)
-    area((2.6, -1.0, 2.5), (60, 0, 60), 2, "#E6E0FF", 90)
+    area((2.6, -1.0, 2.5), (60, 0, 60), 2, "#F2E6DA", 90)
     _layers(layer, fg)
 
 
 # ---------------------------------------------------------------- government records room (ledger close-up)
 def set_records(variant):
-    world("#D9D3EA", "#F4EEF8", 0.4)
-    plane((0, 0, 0), (6, 6), mat("rfloor", "#6B6390", rough=0.6, noise=0.05))
-    box((0, 2.4, 1.6), (4, 0.05, 1.6), mat("rwall", LAV, rough=0.85, noise=0.04), bevel=0.0)
+    world("#E4E0D0", "#F6F2E6", 0.4)
+    plane((0, 0, 0), (6, 6), mat("rfloor", "#4A3550", rough=0.6, noise=0.05))
+    box((0, 2.4, 1.6), (4, 0.05, 1.6), mat("rwall", "#D2D9BC", rough=0.85, noise=0.04), bevel=0.0)
     # card-file cabinets (wall of small drawers) behind the desk
-    m_cab = mat("rcab", "#7E7598", rough=0.4, noise=0.03, metal=0.2)
+    m_cab = mat("rcab", PLUM, rough=0.4, noise=0.03, metal=0.2)
     box((0, 2.1, 1.1), (1.6, 0.25, 1.1), m_cab, bevel=0.01)
-    m_dr = mat("rdrawer", "#A79FC2", rough=0.4, noise=0.02, metal=0.1)
+    m_dr = mat("rdrawer", "#7A5488", rough=0.4, noise=0.02, metal=0.1)
     for r in range(7):
         for c in range(8):
             x, z = -1.4 + c * 0.4, 0.2 + r * 0.29
@@ -365,8 +365,8 @@ def set_records(variant):
     cyl((0.55, 0.22, 0.9), 0.02, 0.09, mat("rstamph", WOOD_D, rough=0.4, noise=0.0), verts=12)
     sphere((0.55, 0.22, 0.96), 0.035, mat("rknob", WOOD_D, rough=0.4, noise=0.0))
     cyl((-0.5, 0.05, 0.795), 0.008, 0.2, mat("rpen", INK, rough=0.3, noise=0.0), verts=8, rot=(math.pi / 2, 0, 0.4))
-    sun((50, 10, -20), "#F4F2FF", 2.2, 3.0)
-    area((0, -0.6, 2.6), (20, 0, 0), 2.5, "#F6F2FF", 300)
+    sun((50, 10, -20), "#FFF4E8", 2.2, 3.0)
+    area((0, -0.6, 2.6), (20, 0, 0), 2.5, "#FFF6EA", 300)
     area((1.4, 1.0, 2.0), (50, 0, 120), 1.5, "#FFE8CC", 80)
 
 

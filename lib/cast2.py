@@ -128,7 +128,7 @@ CAST = {
     # A-039 (7 Dec 2026) "The Fake Town": original 1930s stand-ins (no likeness of the real mapmakers). Palette look.md A-039.
     "otis":     dict(name="Otis", skin="#EFC8A8", iris="#4A3A2C", face="long", hair="slick", hair_c="#2A1C1E", top="#F3EBDA", top2="#F3EBDA",
                      legs="#5F7A6E", shoes="#3A2618", vest="#7A2631", bowtie="#C98B2B", moustache="#2A1C1E", jaw=0.35, prop=None),
-    "pip":      dict(name="Pip", skin="#C99470", iris="#3A2A1E", face="round", hair="short", hair_c="#3A2416", top="#9C8FBF", top2="#F3EBDA",
+    "pip":      dict(name="Pip", skin="#C99470", iris="#3A2A1E", face="round", hair="short", hair_c="#3A2416", top="#7A5488", top2="#F3EBDA",
                      legs="#4C5E56", shoes="#2A1A10", jaw=0.1, prop=None),
     "lawyer":   dict(name="Rival's lawyer", skin="#E3B48E", iris="#3E4A5A", face="square", hair="slick", hair_c="#7A6A5A", top="#5F7A6E", top2="#F3EBDA",
                      legs="#4C5E56", shoes=INK, coat=True, tie="#7A2631", jaw=0.5, prop=None),
