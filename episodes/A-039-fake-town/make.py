@@ -231,8 +231,8 @@ def ledger(g, c, write_k=0.0, stamp_k=0.0):
 
 
 # ------------------------------------------------------------------ shots
-V = Video(EP, title=None, keys=set(), gap=0.12, music="mysterious/hard_boiled", amb="amb_room_quiet", badge=0.7, captions=False)
-V.music_changes = True       # one track (Hard Boiled) that drops out on the hook, "Gotcha!", the gasp and the stamp, then resumes
+V = Video(EP, title=None, keys=set(), gap=0.12, music="curious/industrious_ferret", amb="amb_room_quiet", badge=0.7, captions=False)
+V.music_changes = True       # one track (Industrious Ferret) that drops out on the hook, "Gotcha!", the gasp and the stamp, then resumes
 
 
 def s_hook(g, c):
@@ -241,8 +241,8 @@ def s_hook(g, c):
     dive0 = min(1.05, c.T * 0.42)
     if t < dive0 + 0.35:
         map_table(g, c, roads_k=1.0, dot_k=seg(t, 0.2, 0.25), name_k=seg(t, 0.24, 0.3))
-        lift = 260 * (1 - ease_in(seg(t, 0.0, 0.22))) + 120 * ease_out(seg(t, 0.45, 0.4))
-        pen(g, DOT[0] + 4, DOT[1] - 6, lift=lift)
+        lift = 150 * (1 - ease_in(seg(t, 0.0, 0.22))) + 120 * ease_out(seg(t, 0.45, 0.4))
+        pen(g, DOT[0] + 4, DOT[1] - 6, lift=lift, s=1.35)
         ink_splash(g, *DOT, t, 0.22)
         if t > dive0:                                          # flash into the dot
             with g.screen():
@@ -252,7 +252,7 @@ def s_hook(g, c):
         plate(g, "road_agloe_hi", s=1.0 + 0.55 * (1 - ease_out(u)))
         with g.screen():
             g.rect(0, 0, W, H, PAPER, None, a=1 - ease_out(seg(t, dive0 + 0.35, 0.25)))
-    hook_text(g, "FAKE TOWN?", pop(t, 0.0, 0.28), y=290)
+    hook_text(g, "FAKE TOWN?", pop(t, -0.2, 0.28), y=290)
 
 
 def s_problem(g, c):
@@ -439,7 +439,7 @@ def s_button(g, c):
     else:
         map_table(g, c, dot_k=1.0, name_k=1.0)
         u = seg(c.t, t_loop, 0.65)
-        pen(g, DOT[0] + 4, DOT[1] - 6, lift=40 + 220 * ease_out(u))
+        pen(g, DOT[0] + 4, DOT[1] - 6, lift=20 + 130 * ease_out(u), s=1.35)
 
 
 def cpush(z0=1.0, z1=1.06, focus=(W / 2, H / 2), focus1=None):
@@ -466,9 +466,9 @@ def hook_cam(c):
     dive0 = min(1.05, c.T * 0.42)
     t = c.t
     if t < dive0 + 0.35:
-        z = 1.9 + 0.12 * seg(t, 0, dive0) + 6.0 * ease_in(seg(t, dive0, 0.35))
+        z = 2.3 - 0.2 * ease_out(seg(t, 0, dive0)) + 6.0 * ease_in(seg(t, dive0, 0.35))
         sh = 18 * (1 - seg(t, 0.22, 0.25)) * (t > 0.22)
-        x, y = DOT[0] + 40 + sh * wig(c.gt, 23, 1), DOT[1] - 60 + sh * wig(c.gt, 19, 2)
+        x, y = DOT[0] + 70 + sh * wig(c.gt, 23, 1), DOT[1] - 120 + sh * wig(c.gt, 19, 2)
         mx, my = W / (2 * z), H / (2 * z)
         return (clamp(x, mx, W - mx), clamp(y, my, H - my), z, 0.0)
     return (W / 2, H / 2, 1.0, 0.0)
@@ -478,8 +478,8 @@ def button_cam(c):
     t_loop = c.T - 0.65
     if c.t < t_loop:
         return cpush(1.15, 1.32, (560, 760))(c)
-    z = 1.9
-    x, y = DOT[0] + 40, DOT[1] - 60
+    z = 2.3
+    x, y = DOT[0] + 70, DOT[1] - 120
     return (clamp(x, W / (2 * z), W - W / (2 * z)), clamp(y, H / (2 * z), H - H / (2 * z)), z, 0.0)
 
 
@@ -489,7 +489,7 @@ def S(line, part, fn, sfx=(), cam=None, tr="punch", amb=None, music=None, name=N
 
 S("H1", (0, 1), s_hook, [(0.2, "slap_table", 0.75), (0.24, "click_pen", 0.5), (1.05, "whoosh_paper", 0.45), (1.45, "birds_chirp", 0.25)],
   cam=hook_cam, tr="cut", amb="amb_office", music="none", name="hook")
-S("L01", (0, 1), s_problem, [(0.1, "chair_creak", 0.3)], cam=cpush(1.16, 1.24, (560, 780)), tr="cut", music="mysterious/hard_boiled")
+S("L01", (0, 1), s_problem, [(0.1, "chair_creak", 0.3)], cam=cpush(1.16, 1.24, (560, 780)), tr="cut", music="curious/industrious_ferret")
 S("L02", (0, 1), s_nightmare, [(0.4, "pencil_writing", 0.3), ("copycats", "paper_rustle", 0.35)], cam=cpush(1.0, 1.05, (560, 960), (640, 930)), tr="cut")
 S("L03", (0, "how"), s_trace, [(0.05, "whoosh_paper", 0.35), (0.5, "pencil_writing", 0.5)], cam=cpush(1.05, 1.12, (560, 960)), tr="cut")
 S("L03", ("how", 1), s_shrug, [("how", "cloth_rustle", 0.3)], cam=cpush(1.22, 1.14, (560, 800)), tr="cut")
@@ -503,13 +503,13 @@ S("L08", (0, 1), s_there, [(0.15, "glass_set_down", 0.3)], cam=cpush(1.2, 1.9, (
 S("L09", (0, 1), s_gotcha, [(0.14, "hand_clap", 0.5), (0.2, "paper_rustle", 0.6), (0.85, "wood_thud", 0.5)],
   cam=shakecam(1.3, (540, 1060), 0.8), tr="cut", music="none")
 S("L10", (0, 1), s_lawyer, [(0.1, "clock_tick", 0.35)], cam=cpush(1.0, 1.1, (600, 1000)), amb="amb_office", tr="cut",
-  music="mysterious/hard_boiled")
+  music="curious/industrious_ferret")
 S("L11", (0, "and"), s_business_hi, [(0.2, "birds_chirp", 0.3)], cam=cpush(1.0, 1.04), amb="amb_night", tr="cut")
 S("L11", ("and", 1), s_dot_wave, [(0.1, "door_creak", 0.35)], cam=cpush(1.45, 1.6, (680, 1180)), tr="cut")
 S("L12", (0, "His"), s_dot_map, [(0.15, "paper_rustle", 0.45)], cam=cpush(1.9, 2.05, (650, 1240)), tr="cut")
 S("L12", ("His", 1), s_gasp, [(0.05, "whoosh_cloth", 0.4), (0.55, "wood_thud", 0.35)], cam=shakecam(1.45, (540, 1110), 0.2, amp=12),
   amb="amb_office", tr="cut", music="none")
-S("L13", (0, 1), s_real, [(0.3, "birds_chirp", 0.2)], cam=still(540, 960, 1.0), amb="amb_night", tr="cut", music="mysterious/hard_boiled")
+S("L13", (0, 1), s_real, [(0.3, "birds_chirp", 0.2)], cam=still(540, 960, 1.0), amb="amb_night", tr="cut", music="curious/industrious_ferret")
 S("L14", (0, 1), s_list, [(0.3, "page_flip", 0.4), ("list", "pencil_writing", 0.5)], cam=cpush(1.05, 1.45, (560, 960), (660, 980)),
   amb="amb_library", tr="cut")
 S("L15", (0, 1), s_stamp, [("not", "slap_table", 0.8)], cam=shakecam(1.55, (670, 1010), 0.25), tr="cut", music="none")

@@ -17,7 +17,7 @@
 - **Transitions:** whip-pans along a road line; the camera DIVES INTO the map dot to reach the real place (and back out); a map fold-open wipe for "years later".
 - **Camera language:** extreme close-ups of the pen/map, high-angle drone-like moves over the hills, a slow dolly along the drafting tables, a locked
   symmetrical lawyer shot with a slow push. ≥ 3 shot sizes, no two same framings in a row. (NEW-1 uses a French country road at eye level: we go top-down/ECU/aerial.)
-- **Music mood:** sneaky caper pizzicato, then silence for the gags.
+- **Music mood:** sneaky, busy caper ("Industrious Ferret"), dropping out for the hook, "Gotcha!", the gasp and the stamp.
 - **Outfits:** Otis — oxblood waistcoat, cream shirt, ochre bow tie, slate trousers, sleeve garters. Pip — plum shirt, slate trousers, pencil behind ear.
   Lawyer — slate-grey suit, oxblood tie, briefcase. Dot — ochre plaid shirt, slate overalls.
 - Brand only: small Wy ✓ badge (0.7 s) in a corner on the last line; channel fonts (Lilita One, Fredoka).

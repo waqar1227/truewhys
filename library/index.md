@@ -264,3 +264,18 @@ All original (TrueWhys). One episode = `episodes/<ep>/make.py` (`sheet` | `big <
   POV mask, `sweat()`, `burst()`, `strain()` marks, balloon-wobble `label()`.
 - **Real SFX (library/sfx/real, Freesound CC0):** bike_brakes, balloon_squeak, rubber_squeak, air_hiss, air_compressor, engine_rumble, radio_static, morse_key,
   crickets, stamp, crowd_cheer, ambience amb_countryside.
+
+## Added 8 Dec 2026 (A-039 Fake Town, Style T, audit NEW-2)
+- **Sets (lib/sets39.py, Blender, import registers them in sets.BUILDERS):** `mapoffice` (day[_bg|_fg]: 1930s map-drafting office, oxblood walls,
+  beams + pendant lamps, wall map of an imaginary state, plan chest, side drafting tables, FG slanted drafting desk) · `maptable` (day|night:
+  top-down table with a BLANK map sheet x -0.42..0.42 / y -0.75..0.75 for 2D roads, ink, ruler, pencils, magnifier) · `road` (empty|agloe:
+  rolling hills with flat road bands, crossing dirt roads, signpost, fence, pines; "agloe" = plum dusk + small clapboard roadside business with
+  a 3D-text sign, porch, lit windows, generic pickup) · `lawoffice` (day[_bg|_fg]: panelled office, blinds, law bookcase, FG desk) ·
+  `records` (day: card-file wall + open blank ledger, rubber stamp, ink pad). Helpers: `_lamp`, `_text` (3D text sign), `_wall_map`,
+  `_drafting_table`, `_hills`/`_height`, `_pine`. Plates + cameras: episodes/A-039-fake-town/plates.py (per-plate render SCALE for 2D zooms).
+- **Cast (lib/cast2.py):** otis (1930s mapmaker), pip (assistant), lawyer (suit, long tie, briefcase), dot (plaid shirt + overalls).
+  New options: hair "slick"; body `bowtie`, `tie`, `plaid`, `overalls`; expressions "triumph" (mouth grin_open) and "gasp" (jaw-drop);
+  arm poses "fist", "cheeks" (hands to the face), "thumb"; props "briefcase", "roadmap".
+- **2D (episodes/A-039-fake-town/make.py):** map-style `tag()` label with a self-drawing dotted road, `stamp()` rubber-stamp slam,
+  `pen()` giant fountain pen + `ink_splash()`, road-map drawing over a blank sheet (`map_lines`), toon `crow()`.
+- lib/audio.py: music mood "none" = a silent stretch; `V.music_changes = True` lets a Short's one track drop out on gags and resume.

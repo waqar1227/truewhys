@@ -42,7 +42,7 @@ Not shown: courtroom/judge (not 2-sourced), "General Store" sign, logos, likenes
 - **Voice:** Gemini **Achird** (friendly, warm; not used by the neighbours: A-036 Charon, older Shorts Charon/default, A-037/A-035 Puck).
   Narrator persona: "a witty, dry storyteller talking to one friend; smiles on punchlines". `"split": "scenes"`, a mood per line, 0.3–0.5 s pauses before punchlines.
   Voice day: 10–11 Dec (shared quota). Kokoro am_michael only as a fallback.
-- **Music:** sparing — a light, sneaky pizzicato/plucked real-instrument track (caper mood) only under the setup and the twist; silence + ambience on
+- **Music:** sparing — a light, sneaky pizzicato/plucked real-instrument track (caper mood): "Industrious Ferret" (Kevin MacLeod, CC BY 4.0, unused on the channel; A-038 uses "Hard Boiled") under the story; silence + ambience on
   "Gotcha!" and on the button. Avoid the most overused library tracks (not "Onion Capers", used in A-036).
 - **Ambience + real SFX per scene:** map office: room tone + distant typewriters, pen nib scratch, ink stamp thud, paper rustle/slap, chair creak ·
   copycat window: tracing pencil · dirt road: outdoor countryside birds/wind, crow caw, screen-door/hammer at the business · rival office: clock tick, briefcase latch ·
