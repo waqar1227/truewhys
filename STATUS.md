@@ -14,7 +14,7 @@ Tue 8 Dec A-035 paper moon (R, AI Yes) · Thu 10 A-030 Christmas lights (F) · S
 Tue 15 A-026 tongue pole (F) · THU 17 NEW-1 Ghost Army (T, produce) · FRI 18 Dec 14:00 L6 brain glitches · Sat 19 L6-C1 phantom buzz ·
 TUE 22 NEW-2 A-039 "The Fake Town That Trapped Its Own Mapmaker" (T; Kaggle a039 queued 8 Dec) · Thu 24 A-027 reindeer (F) · Sat 26 A-022 padlock (R) ·
 Tue 29 A-031 ball drop (F) · THU 31 NEW-3 candle smoke (R objects, Kaggle by Sat 26 Dec) · FRI 1 Jan 14:00 L7 cats vs dogs · Sat 2 L7-C1 puppy eyes ·
-TUE 5 Jan NEW-4 Pigeon missile (T, produce) · Thu 7 L5-C2 spaghetti (F) · Sat 9 A-032 bubble wrap (F) ·
+TUE 5 Jan NEW-4 A-041 Rat Bounty, Hanoi 1902 (T, produce; replaced Pigeon missile 8 Dec) · Thu 7 L5-C2 spaghetti (F) · Sat 9 A-032 bubble wrap (F) ·
 Tue 12 A-019 ambulance (R) · Thu 14 NEW-5 (T or R, not F) · FRI 15 Jan 14:00 L8 inventions · Sat 16 L8-C1 microwave candy ·
 Tue 19 A-033 plane ashtray (R, AI Yes) · Thu 21 NEW-6 · Sat 23 L4-C2 stop signs (F) ·
 Tue 26 A-024 microwave mesh (R) · Thu 28 NEW-7 (R or F, not T) · FRI 29 Jan 14:00 L9 flight secrets (T) · Sat 30 L9-C1 mask first (T) ·
@@ -26,7 +26,7 @@ NEW titles never start with "Why". NEW-5…10 topics: audit Part 8 backup list o
 TASKS in order:
 1. NEW-1…NEW-4 started 7 Dec, each in its own session (briefs = audit Part 8): NEW-1 A-038 Ghost Army session_01BQj2DeDQJmjyVHga77mAQV (voice 8–9 Dec) ·
    NEW-2 A-039 Fake Town session_01BQj2DccUa7jCnUJFdpPUv8 (voice 10–11 Dec) · NEW-3 A-040 candle session_01BQj2DdVoG2sUfJHH6MZosh (voice 12 Dec, Kaggle by 26 Dec) ·
-   NEW-4 A-041 pigeons session_01BQj2DcaF7nVWUy5Jxiiyuz (voice 13–14 Dec+). Each reports to this production session when uploaded.
+   NEW-4 A-041 Rat Bounty session_01BQj2DcePAah8SWme4ixtNG (voice 13–14 Dec+; the Pigeon session was blocked by the safety filter and archived 8 Dec). Each reports to this production session when uploaded.
 2. Measurement: 48-h checks (stayed %, rel. retention 10 %, avg % viewed, likes/view, shares → topic_results.md, one lesson line):
    A-037 magnet 8–9 Dec (judge by stayed %, not views; 7 Dec: 2,851 views, 8 likes = 0.28 %, analytics not in yet) · A-036 14 Dec · A-035 10 Dec · then every new upload 2 days after it goes public.
    Owner 7 Dec (via session_01BQj2Dg2o8kJNQ8L8C68qLv): NO twice-weekly check, no scheduled check of any kind. Do 48-h/7-day measurements only when he asks.
