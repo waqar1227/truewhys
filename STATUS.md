@@ -1,6 +1,7 @@
 # STATUS (read the NEXT list first)
 
 ## NEXT (keep this list short; heartbeat does only these)
+PAUSED 9 Dec (owner): production manager paused until the owner says resume. Open issue: Kaggle account anam318 runs no jobs (even a CPU test stays QUEUED, render_log 9 Dec); owner to check kaggle.com. Fallback if not fixed by Sat 12 Dec: backlog Shorts on Thu 17 / Tue 22 Dec, NEW-1/NEW-2 to later Thursdays.
 Read only: this list, CLAUDE.md, and the files a task names. Plan source: docs/audit/2026-12-07_growth_audit.md (Parts 6–11) + docs/audit/2026-12-07_schedule.json.
 Old NEXT list (stale, history only): docs/status_archive_2026-12-07.md.
 
