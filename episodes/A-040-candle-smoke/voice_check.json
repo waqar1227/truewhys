@@ -1,0 +1,109 @@
+{
+ "verdict": "PASS",
+ "issues": [
+  [
+   "rate_cv",
+   0.07,
+   "WARN"
+  ],
+  [
+   "join 4.36",
+   {
+    "at": 4.36,
+    "loud_jump_db": 1.42,
+    "floor_jump_db": 13.18,
+    "pitch_jump_st": 2.28
+   },
+   "WARN"
+  ],
+  [
+   "join 8.59",
+   {
+    "at": 8.59,
+    "loud_jump_db": 1.18,
+    "floor_jump_db": 61.78,
+    "pitch_jump_st": 0.62
+   },
+   "WARN"
+  ]
+ ],
+ "overall": {
+  "dur": 11.14,
+  "speech": 8.35,
+  "f0_median": 147.9,
+  "pitch_std_st": 3.92,
+  "pitch_range_st": 12.93,
+  "mono_longest_s": 0,
+  "mono_frac": 0.0,
+  "rate": 4.17,
+  "rate_cv": 0.07,
+  "pauses_per_min": 35.9,
+  "pause_mean": 0.464,
+  "pause_cv": 0.434,
+  "energy_std_db": 2.69,
+  "dyn_db": 27.46,
+  "clip_frac": 0.0,
+  "clicks": 0,
+  "dropouts": 0,
+  "contrast": null,
+  "joins": [
+   {
+    "at": 4.36,
+    "loud_jump_db": 1.42,
+    "floor_jump_db": 13.18,
+    "pitch_jump_st": 2.28
+   },
+   {
+    "at": 8.59,
+    "loud_jump_db": 1.18,
+    "floor_jump_db": 61.78,
+    "pitch_jump_st": 0.62
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "direction": "hushed, amazed, leaning in, a short pause after the question",
+   "dur": 4.01,
+   "f0_med": 135.90476571531738,
+   "pitch_std_st": 3.6,
+   "pitch_range_st": 11.03,
+   "mono_longest_s": 0,
+   "rate": 4.55,
+   "loud_db": -23.68,
+   "pauses": 2,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L2",
+   "direction": "calm and clear, a little conspiratorial, slower on 'wax gas'",
+   "dur": 3.88,
+   "f0_med": 161.3901843450161,
+   "pitch_std_st": 4.43,
+   "pitch_range_st": 13.98,
+   "mono_longest_s": 0,
+   "rate": 4.11,
+   "loud_db": -22.96,
+   "pauses": 2,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L3",
+   "direction": "soft, satisfied grin, gentle",
+   "dur": 2.2,
+   "f0_med": 128.38030170377448,
+   "pitch_std_st": 4.82,
+   "pitch_range_st": 17.02,
+   "mono_longest_s": 0,
+   "rate": 3.86,
+   "loud_db": -22.8,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  }
+ ],
+ "weakest": []
+}

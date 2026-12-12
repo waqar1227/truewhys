@@ -135,3 +135,4 @@
 - 8 Dec 06:44 UTC: a039 v1 still QUEUED after 2 h (a038 also queued); waiter stopped at its 2-h limit, next check on the 10 Dec voice day (reminder set).
 - 9 Dec 00:31 UTC: a038 v1 still QUEUED after 32 h (T4) → v2 pushed with NvidiaTeslaP100 (same dataset; PM agreed).
 - 9 Dec: diagnosis by the production manager: a038/a039/a040 all QUEUED (none running, no other kernel on the account). A tiny CPU-only test script (no GPU, no data, no internet) also stayed QUEUED for 5+ min, so the block is account-wide, not a GPU shortage. Owner asked to check kaggle.com (anam318) for a notice/verification. Test kernel deleted.
+- 12 Dec 09:15 UTC: a040 status check FAILED: Kaggle API returns 401 Unauthenticated (proxy-injected Kaggle token rejected) → owner must renew the Kaggle API token; render state unknown.
