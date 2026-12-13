@@ -174,7 +174,7 @@ def s_hook(g, c):
     # Ratty: dashes in from the right edge, skids to a stop centre-right, then turns to camera on "on purpose"
     turn = wd(c, "on") - 0.15
     if t < turn:
-        x = lerp(1250, 770, ease_out(seg(t, 0.0, 0.7)))
+        x = lerp(980, 770, ease_out(seg(t, 0.0, 0.6)))
         rat_side(g, x, DESK_Y + 40, 1.7, c.gt, flip=True, run=1.0 - seg(t, 0.55, 0.2), skid=seg(t, 0.45, 0.25) * (1 - seg(t, 0.75, 0.2)),
                  tail=0, expr="shock" if t < 0.9 else "deadpan")
     else:
@@ -456,9 +456,9 @@ def shakecam(z, focus, t0, amp=16, d=0.3, z1=None):
 
 
 def hook_cam(c):
-    z = 1.3 - 0.12 * ease_out(seg(c.t, 0, 1.4))
+    z = 1.42 - 0.14 * ease_out(seg(c.t, 0, 1.4))
     sh = 26 * (1 - seg(c.t, 0.12, 0.3)) * (c.t > 0.12)
-    x, y = 540 + sh * wig(c.gt, 23, 1), 960 + sh * wig(c.gt, 19, 2)
+    x, y = 540 + sh * wig(c.gt, 23, 1), 820 + sh * wig(c.gt, 19, 2)
     mx, my = W / (2 * z), H / (2 * z)
     return (clamp(x, mx, W - mx), clamp(y, my, H - my), z, 0.0)
 
@@ -499,7 +499,7 @@ S("L15", (0, 1), s_farm, [(0.2, "crickets", 0.35), ("farms", "rat_squeaks", 0.5)
   amb="amb_countryside", music="none")
 S("L16", (0, 1), s_horror3, [(0.12, "cloth_flap", 0.5), (0.3, "coins_handful", 0.4)], cam=shakecam(1.4, (540, 700), 0.15, amp=16, z1=1.7),
   amb="amb_office")
-S("L17", (0, 1), s_button, [(0.2, "rat_squeak", 0.35)], cam=cpush(1.12, 1.3, (540, 960)), music="curious/mischief_maker", name="loop")
+S("L17", (0, 1), s_button, [(0.2, "rat_squeak", 0.35)], cam=cpush(1.2, 1.42, (540, 860), (540, 820)), music="curious/mischief_maker", name="loop")
 V.build()
 
 if __name__ == "__main__":
