@@ -90,3 +90,8 @@
 {"day": "2026-12-12", "t": "09:12", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "A-040-candle-smoke", "take": "ch0_L2_b76f9c", "chars": 1557, "ok": true, "acct": "A"}
 {"day": "2026-12-12", "t": "09:12", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "A-040-candle-smoke", "take": "ch0_L3_010b77", "chars": 1498, "ok": false, "acct": "B"}
 {"day": "2026-12-12", "t": "09:12", "model": "gemini-3.8-flash-tts", "voice": "Achird", "ep": "A-040-candle-smoke", "take": "ch0_L3_010b77", "chars": 1498, "ok": true, "acct": "A"}
+{"day": "2026-12-13", "t": "08:31", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "A-041-rat-tails", "take": "ch0_H1_32124a", "chars": 1601, "ok": true, "acct": "B"}
+{"day": "2026-12-13", "t": "08:31", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "A-041-rat-tails", "take": "ch1_L02_dc22b3", "chars": 1784, "ok": true, "acct": "A"}
+{"day": "2026-12-13", "t": "08:31", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "A-041-rat-tails", "take": "ch2_L06_79d04f", "chars": 1829, "ok": true, "acct": "B"}
+{"day": "2026-12-13", "t": "08:31", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "A-041-rat-tails", "take": "ch3_L11_1ddc7e", "chars": 1783, "ok": true, "acct": "A"}
+{"day": "2026-12-13", "t": "08:32", "model": "gemini-3.8-flash-tts", "voice": "Charon", "ep": "A-041-rat-tails", "take": "ch4_L15_6aef38", "chars": 1640, "ok": true, "acct": "B"}

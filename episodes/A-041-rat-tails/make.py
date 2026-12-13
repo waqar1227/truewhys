@@ -157,9 +157,9 @@ def official_peek(g, c, expr, k=1.0, pl="cheeks", pr="cheeks"):
 
 
 # ------------------------------------------------------------------ shots
-V = Video(EP, title=None, keys=set(), gap=0.12, music="curious/mischief_maker", amb="amb_office", badge=0.7, captions=False)
+V = Video(EP, title=None, keys=set(), gap=0.05, music="curious/mischief_maker", amb="amb_office", badge=0.7, captions=False)
 V.music_changes = True       # one track (Mischief Maker) that drops out on the hook, the tailless reveal and the farm reveal, then resumes
-V.pause.update({"H1": 0.1, "L08": 0.1, "L12": 0.15, "L14": 0.1, "L17": 0.1})
+# Gemini takes already hold 0.5-0.6 s pauses before the punchlines (voice_human_check 13 Dec): no extra V.pause
 
 
 def s_hook(g, c):
@@ -483,9 +483,9 @@ S("L07", (0, 1), s_offer, [(0.23, "stamp", 0.8), ("cent", "coins_handful", 0.45)
 S("L08", (0, "Nobody"), s_proof, [(0.2, "cloth_rustle", 0.3), ("tail", "rubber_squeak", 0.2)], cam=cpush(1.05, 1.18, (620, 760)))
 S("L08", ("Nobody", 1), s_whole_rat, [(0.38, "impact_soft", 0.5), (0.45, "rat_squeak", 0.45), (0.5, "paper_rustle", 0.4)],
   cam=shakecam(1.18, (540, 900), 0.4, amp=10))
-S("L09", (0, 1), s_pour, [(0.2, "stamp", 0.45), (0.65, "stamp", 0.45), (1.1, "stamp", 0.45), (0.3, "paper_rustle", 0.35)],
+S("L09", (0, "Thousands"), s_pour, [(0.2, "stamp", 0.45), (0.65, "stamp", 0.45), (0.3, "paper_rustle", 0.35)],
   cam=cpush(1.0, 1.1, (540, 900)))
-S("L10", (0, 1), s_thrilled, [(0.14, "hand_clap", 0.4), (0.25, "coins_handful", 0.5), (0.8, "wood_thud", 0.45)],
+S("L09", ("Thousands", 1), s_thrilled, [(0.14, "hand_clap", 0.4), (0.25, "coins_handful", 0.5), (0.8, "wood_thud", 0.45)],
   cam=shakecam(1.05, (540, 960), 0.78, z1=1.15))
 S("L11", (0, 1), s_streets, [(0.5, "rat_squeak", 0.25)], cam=cpush(1.0, 1.12, (480, 1300)), amb="amb_street", music="none")
 S("L12", (0, "With"), s_three, [("Rats", "rat_squeak", 0.4), ("Alive", "rat_squeaks", 0.4)], cam=cpush(1.05, 1.2, (760, 1450)))

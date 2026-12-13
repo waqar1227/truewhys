@@ -3,7 +3,7 @@
   "id": "H1",
   "chapter": 0,
   "text": "This rat lost its tail... on purpose.",
-  "dur": 2.601,
+  "dur": 3.53,
   "words": [
    {
     "w": "This",
@@ -13,857 +13,875 @@
    {
     "w": "rat",
     "s": 0.2,
-    "e": 0.48
+    "e": 0.6
    },
    {
     "w": "lost",
-    "s": 0.48,
-    "e": 0.8
+    "s": 0.6,
+    "e": 1.02
    },
    {
     "w": "its",
-    "s": 0.8,
-    "e": 0.98
+    "s": 1.02,
+    "e": 1.28
    },
    {
     "w": "tail...",
-    "s": 0.98,
-    "e": 1.72
+    "s": 1.28,
+    "e": 2.54
    },
    {
     "w": "on",
-    "s": 1.72,
-    "e": 1.84
+    "s": 2.54,
+    "e": 2.7
    },
    {
     "w": "purpose.",
-    "s": 1.84,
-    "e": 2.26
+    "s": 2.7,
+    "e": 3.2
    }
   ],
-  "heard": "This rat lost its tail... on purpose."
+  "heard": "This rat lost its tail... on purpose.",
+  "match": 1.0
  },
  {
   "id": "L01",
   "chapter": 0,
   "text": "Because somebody got paid for that tail.",
-  "dur": 2.338,
+  "dur": 2.17,
   "words": [
    {
     "w": "Because",
-    "s": 0.0,
-    "e": 0.3
+    "s": 0.03,
+    "e": 0.33
    },
    {
     "w": "somebody",
-    "s": 0.3,
-    "e": 0.74
+    "s": 0.33,
+    "e": 0.69
    },
    {
     "w": "got",
-    "s": 0.74,
-    "e": 1.04
+    "s": 0.69,
+    "e": 0.95
    },
    {
     "w": "paid",
-    "s": 1.04,
-    "e": 1.32
+    "s": 0.95,
+    "e": 1.29
    },
    {
     "w": "for",
-    "s": 1.32,
-    "e": 1.58
+    "s": 1.29,
+    "e": 1.59
    },
    {
     "w": "that",
-    "s": 1.58,
-    "e": 1.78
+    "s": 1.59,
+    "e": 1.77
    },
    {
     "w": "tail.",
-    "s": 1.78,
-    "e": 2.08
+    "s": 1.77,
+    "e": 1.99
    }
   ],
-  "heard": "Because somebody got paid for that tail."
+  "heard": "Because somebody got paid for that tail.",
+  "match": 1.0
  },
  {
   "id": "L02",
   "chapter": 1,
   "text": "Hanoi, 1902. The city has shiny new sewers...",
-  "dur": 3.968,
+  "dur": 4.68,
   "words": [
    {
     "w": "Hanoi,",
     "s": 0.0,
-    "e": 0.5
+    "e": 0.64
    },
    {
     "w": "1902.",
-    "s": 0.5,
-    "e": 1.26
+    "s": 0.68,
+    "e": 1.32
    },
    {
     "w": "The",
-    "s": 2.02,
-    "e": 2.08
+    "s": 2.2,
+    "e": 2.22
    },
    {
     "w": "city",
-    "s": 2.08,
-    "e": 2.28
+    "s": 2.22,
+    "e": 2.38
    },
    {
     "w": "has",
-    "s": 2.28,
-    "e": 2.56
+    "s": 2.38,
+    "e": 2.6
    },
    {
     "w": "shiny",
-    "s": 2.56,
-    "e": 2.94
+    "s": 2.6,
+    "e": 3.0
    },
    {
     "w": "new",
-    "s": 2.94,
-    "e": 3.22
+    "s": 3.0,
+    "e": 3.32
    },
    {
     "w": "sewers...",
-    "s": 3.22,
-    "e": 3.94
+    "s": 3.32,
+    "e": 4.68
    }
   ],
-  "heard": "Hanoi, 1902. The city has shiny new sewers..."
+  "heard": "Hanoi, 1902. The city has shiny new sewers...",
+  "match": 1.0
  },
  {
   "id": "L03",
   "chapter": 1,
   "text": "and the rats absolutely love them.",
-  "dur": 1.968,
+  "dur": 3.43,
   "words": [
    {
     "w": "and",
     "s": 0.0,
-    "e": 0.16
+    "e": 0.02
    },
    {
     "w": "the",
-    "s": 0.16,
-    "e": 0.24
+    "s": 0.02,
+    "e": 0.74
    },
    {
     "w": "rats",
-    "s": 0.24,
-    "e": 0.5
+    "s": 0.74,
+    "e": 1.08
    },
    {
     "w": "absolutely",
-    "s": 0.5,
-    "e": 1.12
+    "s": 1.08,
+    "e": 2.34
    },
    {
     "w": "love",
-    "s": 1.12,
-    "e": 1.56
+    "s": 2.34,
+    "e": 2.9
    },
    {
     "w": "them.",
-    "s": 1.56,
-    "e": 1.82
+    "s": 2.9,
+    "e": 3.3
    }
   ],
-  "heard": "And the rats absolutely love them."
+  "heard": "and the rats absolutely love them.",
+  "match": 1.0
  },
  {
   "id": "L04",
   "chapter": 1,
   "text": "Officials fear the plague, so they hire rat catchers.",
-  "dur": 3.206,
+  "dur": 2.53,
   "words": [
    {
     "w": "Officials",
-    "s": 0.0,
-    "e": 0.4
+    "s": 0.08,
+    "e": 0.28
    },
    {
     "w": "fear",
-    "s": 0.4,
-    "e": 0.72
+    "s": 0.28,
+    "e": 0.62
    },
    {
     "w": "the",
-    "s": 0.72,
-    "e": 0.9
+    "s": 0.62,
+    "e": 0.78
    },
    {
     "w": "plague,",
-    "s": 0.9,
-    "e": 1.18
+    "s": 0.78,
+    "e": 1.0
    },
    {
     "w": "so",
-    "s": 1.6,
-    "e": 1.66
+    "s": 1.18,
+    "e": 1.22
    },
    {
     "w": "they",
-    "s": 1.66,
-    "e": 1.8
+    "s": 1.22,
+    "e": 1.32
    },
    {
     "w": "hire",
-    "s": 1.8,
-    "e": 2.12
+    "s": 1.32,
+    "e": 1.54
    },
    {
     "w": "rat",
-    "s": 2.12,
-    "e": 2.44
+    "s": 1.54,
+    "e": 1.84
    },
    {
     "w": "catchers.",
-    "s": 2.44,
-    "e": 2.94
+    "s": 1.84,
+    "e": 2.32
    }
   ],
-  "heard": "Officials fear the plague, so they hire rat catchers."
+  "heard": "Officials fear the plague, so they hire rat catchers.",
+  "match": 1.0
  },
  {
   "id": "L05",
   "chapter": 1,
   "text": "Over twenty thousand rats. In one day.",
-  "dur": 2.525,
+  "dur": 3.43,
   "words": [
    {
     "w": "Over",
-    "s": 0.0,
-    "e": 0.24
+    "s": 0.09,
+    "e": 0.27
    },
    {
     "w": "twenty",
-    "s": 0.24,
-    "e": 0.54
+    "s": 0.27,
+    "e": 0.73
    },
    {
     "w": "thousand",
-    "s": 0.54,
-    "e": 0.9
+    "s": 0.73,
+    "e": 1.57
    },
    {
     "w": "rats.",
-    "s": 0.9,
-    "e": 1.34
+    "s": 1.57,
+    "e": 2.11
    },
    {
     "w": "In",
-    "s": 1.72,
-    "e": 1.84
+    "s": 2.71,
+    "e": 2.83
    },
    {
     "w": "one",
-    "s": 1.84,
-    "e": 2.06
+    "s": 2.83,
+    "e": 3.05
    },
    {
     "w": "day.",
-    "s": 2.06,
-    "e": 2.34
+    "s": 3.05,
+    "e": 3.31
    }
   ],
-  "heard": "Over twenty thousand rats. In one day."
+  "heard": "Over twenty thousand rats. In one day.",
+  "match": 1.0
  },
  {
   "id": "L06",
   "chapter": 2,
   "text": "Still not enough. So, a brilliant idea:",
-  "dur": 2.718,
+  "dur": 3.53,
   "words": [
    {
     "w": "Still",
     "s": 0.0,
-    "e": 0.28
-   },
-   {
-    "w": "not",
-    "s": 0.28,
     "e": 0.5
    },
    {
-    "w": "enough.",
+    "w": "not",
     "s": 0.5,
-    "e": 0.84
+    "e": 0.82
+   },
+   {
+    "w": "enough.",
+    "s": 0.82,
+    "e": 1.2
    },
    {
     "w": "So,",
-    "s": 1.2,
-    "e": 1.42
+    "s": 1.92,
+    "e": 1.94
    },
    {
     "w": "a",
-    "s": 1.52,
-    "e": 1.62
+    "s": 2.42,
+    "e": 2.54
    },
    {
     "w": "brilliant",
-    "s": 1.62,
-    "e": 1.9
+    "s": 2.54,
+    "e": 2.92
    },
    {
     "w": "idea:",
-    "s": 1.9,
-    "e": 2.42
+    "s": 2.92,
+    "e": 3.32
    }
   ],
-  "heard": "Still not enough. So, a brilliant idea."
+  "heard": "Still not enough. So, a brilliant idea.",
+  "match": 1.0
  },
  {
   "id": "L07",
   "chapter": 2,
   "text": "anyone can bring in a rat. One cent each.",
-  "dur": 2.876,
+  "dur": 2.62,
   "words": [
    {
     "w": "anyone",
-    "s": 0.0,
+    "s": 0.22,
     "e": 0.36
    },
    {
     "w": "can",
     "s": 0.36,
-    "e": 0.6
+    "e": 0.74
    },
    {
     "w": "bring",
-    "s": 0.6,
-    "e": 0.86
+    "s": 0.74,
+    "e": 0.92
    },
    {
     "w": "in",
-    "s": 0.86,
-    "e": 1.0
+    "s": 0.92,
+    "e": 1.04
    },
    {
     "w": "a",
-    "s": 1.0,
-    "e": 1.1
+    "s": 1.04,
+    "e": 1.18
    },
    {
     "w": "rat.",
-    "s": 1.1,
-    "e": 1.36
+    "s": 1.18,
+    "e": 1.28
    },
    {
     "w": "One",
-    "s": 1.84,
-    "e": 2.02
+    "s": 1.86,
+    "e": 1.98
    },
    {
     "w": "cent",
-    "s": 2.02,
-    "e": 2.26
+    "s": 1.98,
+    "e": 2.16
    },
    {
     "w": "each.",
-    "s": 2.26,
-    "e": 2.6
+    "s": 2.16,
+    "e": 2.38
    }
   ],
-  "heard": "Anyone can bring in a rat. One cent each."
+  "heard": "Anyone can bring in a rat. One cent each.",
+  "match": 1.0
  },
  {
   "id": "L08",
   "chapter": 2,
   "text": "Proof? Just the tail. Nobody wants a whole rat on the desk.",
-  "dur": 3.797,
+  "dur": 3.9,
   "words": [
    {
     "w": "Proof?",
-    "s": 0.0,
-    "e": 0.3
+    "s": 0.19,
+    "e": 0.25
    },
    {
     "w": "Just",
-    "s": 0.54,
-    "e": 0.66
+    "s": 0.93,
+    "e": 1.15
    },
    {
     "w": "the",
-    "s": 0.66,
-    "e": 0.84
+    "s": 1.15,
+    "e": 1.35
    },
    {
     "w": "tail.",
-    "s": 0.84,
-    "e": 1.18
+    "s": 1.35,
+    "e": 1.53
    },
    {
     "w": "Nobody",
-    "s": 1.72,
-    "e": 1.94
+    "s": 2.53,
+    "e": 2.53
    },
    {
     "w": "wants",
-    "s": 1.94,
-    "e": 2.28
+    "s": 2.53,
+    "e": 2.75
    },
    {
     "w": "a",
-    "s": 2.28,
-    "e": 2.44
+    "s": 2.75,
+    "e": 2.89
    },
    {
     "w": "whole",
-    "s": 2.44,
-    "e": 2.62
+    "s": 2.89,
+    "e": 3.01
    },
    {
     "w": "rat",
-    "s": 2.62,
-    "e": 2.96
+    "s": 3.01,
+    "e": 3.27
    },
    {
     "w": "on",
-    "s": 2.96,
-    "e": 3.14
+    "s": 3.27,
+    "e": 3.43
    },
    {
     "w": "the",
-    "s": 3.14,
-    "e": 3.26
+    "s": 3.43,
+    "e": 3.53
    },
    {
     "w": "desk.",
-    "s": 3.26,
-    "e": 3.54
+    "s": 3.53,
+    "e": 3.75
    }
   ],
-  "heard": "Proof? Just the tail. Nobody wants a whole rat on the desk."
+  "heard": "Proof? Just the tail. Nobody wants a whole rat on the desk.",
+  "match": 1.0
  },
  {
   "id": "L09",
   "chapter": 2,
   "text": "Tails pour in. Thousands of them.",
-  "dur": 2.318,
+  "dur": 2.95,
   "words": [
    {
     "w": "Tails",
-    "s": 0.0,
-    "e": 0.3
+    "s": 0.24,
+    "e": 0.5
    },
    {
     "w": "pour",
-    "s": 0.3,
-    "e": 0.6
+    "s": 0.5,
+    "e": 1.1
    },
    {
     "w": "in.",
-    "s": 0.6,
-    "e": 0.96
+    "s": 1.1,
+    "e": 1.44
    },
    {
     "w": "Thousands",
-    "s": 1.32,
-    "e": 1.5
+    "s": 2.08,
+    "e": 2.24
    },
    {
     "w": "of",
-    "s": 1.5,
-    "e": 1.94
+    "s": 2.24,
+    "e": 2.62
    },
    {
     "w": "them.",
-    "s": 1.94,
-    "e": 2.14
+    "s": 2.62,
+    "e": 2.78
    }
   ],
-  "heard": "Tails pour in. Thousands of them."
+  "heard": "Tails pour in. Thousands of them.",
+  "match": 1.0
  },
  {
   "id": "L10",
   "chapter": 2,
   "text": "The official is thrilled.",
-  "dur": 1.501,
+  "dur": 2.27,
   "words": [
    {
     "w": "The",
-    "s": 0.0,
-    "e": 0.18
+    "s": 0.03,
+    "e": 0.27
    },
    {
     "w": "official",
-    "s": 0.18,
-    "e": 0.54
+    "s": 0.27,
+    "e": 0.49
    },
    {
     "w": "is",
-    "s": 0.54,
-    "e": 0.82
+    "s": 1.2,
+    "e": 1.45
    },
    {
     "w": "thrilled.",
-    "s": 0.82,
-    "e": 1.16
+    "s": 1.45,
+    "e": 2.09
    }
   ],
-  "heard": "The official is thrilled."
+  "heard": "The official is thrilled.",
+  "match": 1.0
  },
  {
   "id": "L11",
   "chapter": 3,
   "text": "Then officials notice something in the streets...",
-  "dur": 2.709,
+  "dur": 3.48,
   "words": [
    {
     "w": "Then",
     "s": 0.0,
-    "e": 0.24
+    "e": 0.26
    },
    {
     "w": "officials",
-    "s": 0.24,
-    "e": 0.72
+    "s": 0.26,
+    "e": 0.8
    },
    {
     "w": "notice",
-    "s": 0.72,
-    "e": 1.18
+    "s": 0.8,
+    "e": 1.16
    },
    {
     "w": "something",
-    "s": 1.18,
-    "e": 1.6
+    "s": 1.16,
+    "e": 1.52
    },
    {
     "w": "in",
-    "s": 1.6,
-    "e": 1.88
+    "s": 1.52,
+    "e": 1.8
    },
    {
     "w": "the",
-    "s": 1.88,
-    "e": 1.98
+    "s": 1.8,
+    "e": 1.9
    },
    {
     "w": "streets...",
-    "s": 1.98,
-    "e": 2.68
+    "s": 1.9,
+    "e": 3.48
    }
   ],
-  "heard": "Then officials notice something in the streets..."
+  "heard": "Then officials noticed something in the streets...",
+  "match": 0.857
  },
  {
   "id": "L12",
   "chapter": 3,
   "text": "rats. Alive. With no tails.",
-  "dur": 2.06,
+  "dur": 3.15,
   "words": [
    {
     "w": "rats.",
     "s": 0.0,
-    "e": 0.34
+    "e": 0.0
    },
    {
     "w": "Alive.",
-    "s": 0.34,
-    "e": 0.74
+    "s": 1.16,
+    "e": 1.16
    },
    {
     "w": "With",
-    "s": 1.06,
-    "e": 1.12
+    "s": 1.94,
+    "e": 2.04
    },
    {
     "w": "no",
-    "s": 1.12,
-    "e": 1.34
+    "s": 2.04,
+    "e": 2.46
    },
    {
     "w": "tails.",
-    "s": 1.34,
-    "e": 1.7
+    "s": 2.46,
+    "e": 2.78
    }
   ],
-  "heard": "Rats. Alive. With no tails."
+  "heard": "rats. Alive. With no tails.",
+  "match": 1.0
  },
  {
   "id": "L13",
   "chapter": 3,
   "text": "People were catching rats, taking the tail... and letting them go.",
-  "dur": 3.725,
+  "dur": 5.03,
   "words": [
    {
     "w": "People",
-    "s": 0.0,
-    "e": 0.26
+    "s": 0.03,
+    "e": 0.31
    },
    {
     "w": "were",
-    "s": 0.26,
-    "e": 0.44
+    "s": 0.31,
+    "e": 0.53
    },
    {
     "w": "catching",
-    "s": 0.44,
-    "e": 0.8
+    "s": 0.53,
+    "e": 0.83
    },
    {
     "w": "rats,",
-    "s": 0.8,
-    "e": 1.3
+    "s": 0.83,
+    "e": 1.39
    },
    {
     "w": "taking",
-    "s": 1.32,
-    "e": 1.62
+    "s": 1.79,
+    "e": 2.03
    },
    {
     "w": "the",
-    "s": 1.62,
-    "e": 1.84
+    "s": 2.03,
+    "e": 2.23
    },
    {
     "w": "tail...",
-    "s": 1.84,
-    "e": 2.64
+    "s": 2.23,
+    "e": 3.25
    },
    {
     "w": "and",
-    "s": 2.64,
-    "e": 2.74
+    "s": 3.25,
+    "e": 3.47
    },
    {
     "w": "letting",
-    "s": 2.74,
-    "e": 2.92
+    "s": 3.47,
+    "e": 4.27
    },
    {
     "w": "them",
-    "s": 2.92,
-    "e": 3.14
+    "s": 4.27,
+    "e": 4.47
    },
    {
     "w": "go.",
-    "s": 3.14,
-    "e": 3.44
+    "s": 4.47,
+    "e": 4.79
    }
   ],
-  "heard": "People were catching rats, taking the tail... and letting them go."
+  "heard": "People were catching rats, taking the tail... and letting them go.",
+  "match": 1.0
  },
  {
   "id": "L14",
   "chapter": 3,
   "text": "Why kill your income? A rat with no tail can still have babies.",
-  "dur": 4.288,
+  "dur": 3.54,
   "words": [
    {
     "w": "Why",
-    "s": 0.0,
-    "e": 0.22
+    "s": 0.3,
+    "e": 0.46
    },
    {
     "w": "kill",
-    "s": 0.22,
-    "e": 0.48
+    "s": 0.46,
+    "e": 0.66
    },
    {
     "w": "your",
-    "s": 0.48,
-    "e": 0.68
+    "s": 0.66,
+    "e": 0.82
    },
    {
     "w": "income?",
-    "s": 0.68,
-    "e": 1.16
+    "s": 0.82,
+    "e": 1.08
    },
    {
     "w": "A",
     "s": 1.72,
-    "e": 1.82
+    "e": 1.84
    },
    {
     "w": "rat",
-    "s": 1.82,
-    "e": 2.02
+    "s": 1.84,
+    "e": 2.0
    },
    {
     "w": "with",
-    "s": 2.02,
-    "e": 2.22
+    "s": 2.0,
+    "e": 2.12
    },
    {
     "w": "no",
-    "s": 2.22,
-    "e": 2.44
+    "s": 2.12,
+    "e": 2.3
    },
    {
     "w": "tail",
-    "s": 2.44,
-    "e": 2.78
+    "s": 2.3,
+    "e": 2.54
    },
    {
     "w": "can",
-    "s": 2.78,
-    "e": 3.02
+    "s": 2.54,
+    "e": 2.74
    },
    {
     "w": "still",
-    "s": 3.02,
-    "e": 3.28
+    "s": 2.74,
+    "e": 2.98
    },
    {
     "w": "have",
-    "s": 3.28,
-    "e": 3.52
+    "s": 2.98,
+    "e": 3.14
    },
    {
     "w": "babies.",
-    "s": 3.52,
-    "e": 3.86
+    "s": 3.14,
+    "e": 3.36
    }
   ],
-  "heard": "Why kill your income? A rat with no tail can still have babies."
+  "heard": "Why kill your income? A rat with no tail can still have babies.",
+  "match": 1.0
  },
  {
   "id": "L15",
   "chapter": 4,
   "text": "Then they found rat farms outside the city.",
-  "dur": 2.494,
+  "dur": 3.13,
   "words": [
    {
     "w": "Then",
     "s": 0.0,
-    "e": 0.16
+    "e": 0.36
    },
    {
     "w": "they",
-    "s": 0.16,
-    "e": 0.28
+    "s": 0.36,
+    "e": 0.8
    },
    {
     "w": "found",
-    "s": 0.28,
-    "e": 0.6
+    "s": 0.8,
+    "e": 1.1
    },
    {
     "w": "rat",
-    "s": 0.6,
-    "e": 0.92
+    "s": 1.1,
+    "e": 1.52
    },
    {
     "w": "farms",
-    "s": 0.92,
-    "e": 1.38
+    "s": 1.52,
+    "e": 2.02
    },
    {
     "w": "outside",
-    "s": 1.38,
-    "e": 1.76
+    "s": 2.02,
+    "e": 2.44
    },
    {
     "w": "the",
-    "s": 1.76,
-    "e": 2.06
+    "s": 2.44,
+    "e": 2.66
    },
    {
     "w": "city.",
-    "s": 2.06,
-    "e": 2.26
+    "s": 2.66,
+    "e": 2.94
    }
   ],
-  "heard": "Then they found rat farms outside the city."
+  "heard": "Then they found rat farms outside the city.",
+  "match": 1.0
  },
  {
   "id": "L16",
   "chapter": 4,
   "text": "The city was paying people to breed rats.",
-  "dur": 2.517,
+  "dur": 3.19,
   "words": [
    {
     "w": "The",
-    "s": 0.0,
-    "e": 0.14
+    "s": 0.03,
+    "e": 0.23
    },
    {
     "w": "city",
-    "s": 0.14,
-    "e": 0.36
+    "s": 0.23,
+    "e": 0.45
    },
    {
     "w": "was",
-    "s": 0.36,
-    "e": 0.6
+    "s": 0.45,
+    "e": 0.71
    },
    {
     "w": "paying",
-    "s": 0.6,
-    "e": 0.92
+    "s": 0.71,
+    "e": 1.13
    },
    {
     "w": "people",
-    "s": 0.92,
-    "e": 1.34
+    "s": 1.13,
+    "e": 1.63
    },
    {
     "w": "to",
-    "s": 1.34,
-    "e": 1.58
+    "s": 1.63,
+    "e": 1.95
    },
    {
     "w": "breed",
-    "s": 1.58,
-    "e": 1.84
+    "s": 1.95,
+    "e": 2.33
    },
    {
     "w": "rats.",
-    "s": 1.84,
-    "e": 2.18
+    "s": 2.33,
+    "e": 2.93
    }
   ],
-  "heard": "The city was paying people to breed rats."
+  "heard": "The city was paying people to breed rats.",
+  "match": 1.0
  },
  {
   "id": "L17",
   "chapter": 4,
   "text": "And this little guy? Back to work.",
-  "dur": 2.071,
+  "dur": 2.64,
   "words": [
    {
     "w": "And",
-    "s": 0.0,
-    "e": 0.16
+    "s": 0.09,
+    "e": 0.21
    },
    {
     "w": "this",
-    "s": 0.16,
-    "e": 0.32
+    "s": 0.21,
+    "e": 0.35
    },
    {
     "w": "little",
-    "s": 0.32,
-    "e": 0.56
+    "s": 0.35,
+    "e": 0.55
    },
    {
     "w": "guy?",
-    "s": 0.56,
-    "e": 0.9
+    "s": 0.55,
+    "e": 0.81
    },
    {
     "w": "Back",
-    "s": 1.26,
-    "e": 1.36
+    "s": 1.97,
+    "e": 2.11
    },
    {
     "w": "to",
-    "s": 1.36,
-    "e": 1.56
+    "s": 2.11,
+    "e": 2.29
    },
    {
     "w": "work.",
-    "s": 1.56,
-    "e": 1.8
+    "s": 2.29,
+    "e": 2.47
    }
   ],
-  "heard": "And this little guy? Back to work."
+  "heard": "And this little guy? Back to work.",
+  "match": 1.0
  }
 ]

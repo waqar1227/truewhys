@@ -1,0 +1,342 @@
+{
+ "verdict": "PASS",
+ "issues": [
+  [
+   "join 6.4",
+   {
+    "at": 6.4,
+    "loud_jump_db": 4.28,
+    "floor_jump_db": 53.56,
+    "pitch_jump_st": 1.99
+   },
+   "WARN"
+  ],
+  [
+   "join 38.89",
+   {
+    "at": 38.89,
+    "loud_jump_db": 1.82,
+    "floor_jump_db": 0,
+    "pitch_jump_st": 7.95
+   },
+   "WARN"
+  ],
+  [
+   "join 55.49",
+   {
+    "at": 55.49,
+    "loud_jump_db": 0.95,
+    "floor_jump_db": 54.46,
+    "pitch_jump_st": 1.01
+   },
+   "WARN"
+  ]
+ ],
+ "overall": {
+  "dur": 65.5,
+  "speech": 49.08,
+  "f0_median": 112.9,
+  "pitch_std_st": 4.21,
+  "pitch_range_st": 14.18,
+  "mono_longest_s": 0,
+  "mono_frac": 0.0,
+  "rate": 3.85,
+  "rate_cv": 0.248,
+  "pauses_per_min": 46.5,
+  "pause_mean": 0.415,
+  "pause_cv": 0.332,
+  "energy_std_db": 2.11,
+  "dyn_db": 23.04,
+  "clip_frac": 0.0,
+  "clicks": 0,
+  "dropouts": 0,
+  "contrast": 2.02,
+  "line_pitch_sd_st": 3.48,
+  "line_rate_cv": 0.17,
+  "line_loud_sd_db": 1.92,
+  "line_range_sd_st": 2.06,
+  "joins": [
+   {
+    "at": 6.4,
+    "loud_jump_db": 4.28,
+    "floor_jump_db": 53.56,
+    "pitch_jump_st": 1.99
+   },
+   {
+    "at": 21.87,
+    "loud_jump_db": 1.48,
+    "floor_jump_db": 3.92,
+    "pitch_jump_st": 0.47
+   },
+   {
+    "at": 38.89,
+    "loud_jump_db": 1.82,
+    "floor_jump_db": 0,
+    "pitch_jump_st": 7.95
+   },
+   {
+    "at": 55.49,
+    "loud_jump_db": 0.95,
+    "floor_jump_db": 54.46,
+    "pitch_jump_st": 1.01
+   }
+  ]
+ },
+ "lines": [
+  {
+   "id": "H1",
+   "direction": "low, intriguing, amused; pause before 'on purpose'",
+   "dur": 3.53,
+   "f0_med": 121.36752788671991,
+   "pitch_std_st": 3.47,
+   "pitch_range_st": 11.09,
+   "mono_longest_s": 0,
+   "rate": 3.73,
+   "loud_db": -17.59,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L01",
+   "direction": "conspiratorial, knowing",
+   "dur": 2.17,
+   "f0_med": 114.61674940952516,
+   "pitch_std_st": 3.7,
+   "pitch_range_st": 10.09,
+   "mono_longest_s": 0,
+   "rate": 4.67,
+   "loud_db": -18.35,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L02",
+   "direction": "scene-setting, a little grand",
+   "dur": 4.68,
+   "f0_med": 109.78060710447394,
+   "pitch_std_st": 3.34,
+   "pitch_range_st": 12.52,
+   "mono_longest_s": 0,
+   "rate": 2.99,
+   "loud_db": -17.26,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L03",
+   "direction": "delighted, smiling",
+   "dur": 3.43,
+   "f0_med": 87.05648996943158,
+   "pitch_std_st": 2.4,
+   "pitch_range_st": 6.61,
+   "mono_longest_s": 0,
+   "rate": 3.59,
+   "loud_db": -20.89,
+   "pauses": 3,
+   "weak": 0.59,
+   "same": 0.0
+  },
+  {
+   "id": "L04",
+   "direction": "serious, a touch urgent",
+   "dur": 2.53,
+   "f0_med": 91.82047019027175,
+   "pitch_std_st": 3.61,
+   "pitch_range_st": 11.3,
+   "mono_longest_s": 0,
+   "rate": 4.55,
+   "loud_db": -17.94,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L05",
+   "direction": "amazed, pause before 'In one day'",
+   "dur": 3.43,
+   "f0_med": 129.61990452052086,
+   "pitch_std_st": 3.75,
+   "pitch_range_st": 12.9,
+   "mono_longest_s": 0,
+   "rate": 4.59,
+   "loud_db": -17.57,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L06",
+   "direction": "mock-proud, impersonating the official",
+   "dur": 3.53,
+   "f0_med": 122.80509644821709,
+   "pitch_std_st": 3.98,
+   "pitch_range_st": 12.07,
+   "mono_longest_s": 0,
+   "rate": 3.56,
+   "loud_db": -15.78,
+   "pauses": 2,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L07",
+   "direction": "brisk, pleased",
+   "dur": 2.62,
+   "f0_med": 169.02108042439042,
+   "pitch_std_st": 4.79,
+   "pitch_range_st": 14.57,
+   "mono_longest_s": 0,
+   "rate": 4.31,
+   "loud_db": -14.87,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L08",
+   "direction": "deadpan, pause before 'Nobody'",
+   "dur": 3.9,
+   "f0_med": 90.1954516149402,
+   "pitch_std_st": 4.21,
+   "pitch_range_st": 14.84,
+   "mono_longest_s": 0,
+   "rate": 4.9,
+   "loud_db": -19.54,
+   "pauses": 2,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L09",
+   "direction": "building excitement",
+   "dur": 2.95,
+   "f0_med": 113.07309804138657,
+   "pitch_std_st": 4.43,
+   "pitch_range_st": 12.82,
+   "mono_longest_s": 0,
+   "rate": 4.12,
+   "loud_db": -16.5,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L10",
+   "direction": "gently ironic",
+   "dur": 2.27,
+   "f0_med": 91.45756270252225,
+   "pitch_std_st": 3.49,
+   "pitch_range_st": 12.11,
+   "mono_longest_s": 0,
+   "rate": 3.01,
+   "loud_db": -18.91,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L11",
+   "direction": "hushed suspense, slower",
+   "dur": 3.48,
+   "f0_med": 142.68624644783807,
+   "pitch_std_st": 3.54,
+   "pitch_range_st": 13.7,
+   "mono_longest_s": 0,
+   "rate": 3.75,
+   "loud_db": -19.95,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L12",
+   "direction": "three slow words, pauses between",
+   "dur": 3.15,
+   "f0_med": 93.28768678101441,
+   "pitch_std_st": 4.55,
+   "pitch_range_st": 15.14,
+   "mono_longest_s": 0,
+   "rate": 2.84,
+   "loud_db": -23.65,
+   "pauses": 3,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L13",
+   "direction": "sly admiration, pause before 'and letting them go'",
+   "dur": 5.03,
+   "f0_med": 132.7903508475173,
+   "pitch_std_st": 4.68,
+   "pitch_range_st": 15.57,
+   "mono_longest_s": 0,
+   "rate": 2.88,
+   "loud_db": -19.59,
+   "pauses": 3,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L14",
+   "direction": "dry, smiling punchline",
+   "dur": 3.54,
+   "f0_med": 121.06663900899208,
+   "pitch_std_st": 3.73,
+   "pitch_range_st": 12.0,
+   "mono_longest_s": 0,
+   "rate": 4.29,
+   "loud_db": -18.28,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L15",
+   "direction": "calm disbelief",
+   "dur": 3.13,
+   "f0_med": 95.24657288723834,
+   "pitch_std_st": 4.46,
+   "pitch_range_st": 14.43,
+   "mono_longest_s": 0,
+   "rate": 3.65,
+   "loud_db": -19.03,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L16",
+   "direction": "slow, dry, savouring",
+   "dur": 3.19,
+   "f0_med": 110.39053362673403,
+   "pitch_std_st": 3.68,
+   "pitch_range_st": 12.76,
+   "mono_longest_s": 0,
+   "rate": 3.91,
+   "loud_db": -17.94,
+   "pauses": 0,
+   "weak": 0.0,
+   "same": 0.0
+  },
+  {
+   "id": "L17",
+   "direction": "warm, smiling, affectionate; pause after the question",
+   "dur": 2.64,
+   "f0_med": 172.2421430140451,
+   "pitch_std_st": 3.98,
+   "pitch_range_st": 13.43,
+   "mono_longest_s": 0,
+   "rate": 4.85,
+   "loud_db": -17.49,
+   "pauses": 1,
+   "weak": 0.0,
+   "same": 0.0
+  }
+ ],
+ "weakest": [
+  "L03"
+ ]
+}

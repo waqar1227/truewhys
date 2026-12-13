@@ -9,7 +9,7 @@ L06|2|Still not enough. So, a brilliant idea:
 L07|2|anyone can bring in a rat. One cent each.
 L08|2|Proof? Just the tail. Nobody wants a whole rat on the desk.
 L09|2|Tails pour in. Thousands of them.
-L10|2|The official is thrilled.
+# L10 "The official is thrilled." voiced 13 Dec but cut for length (63 s > 60 s Story limit): the jump plays on "Thousands of them"
 L11|3|Then officials notice something in the streets...
 L12|3|rats. Alive. With no tails.
 L13|3|People were catching rats, taking the tail... and letting them go.
