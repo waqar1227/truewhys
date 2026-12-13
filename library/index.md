@@ -279,3 +279,16 @@ All original (TrueWhys). One episode = `episodes/<ep>/make.py` (`sheet` | `big <
 - **2D (episodes/A-039-fake-town/make.py):** map-style `tag()` label with a self-drawing dotted road, `stamp()` rubber-stamp slam,
   `pen()` giant fountain pen + `ink_splash()`, road-map drawing over a blank sheet (`map_lines`), toon `crow()`.
 - lib/audio.py: music mood "none" = a silent stretch; `V.music_changes = True` lets a Short's one track drop out on gags and resume.
+
+## Added 8–13 Dec 2026 (A-041 rat tails, Style T, audit NEW-4)
+- **Toon rats (lib/flat_rat.py, flat2d, original, cute — never gross):** `rat_side` (side view; run gallop, skid, tail or tail-less stump with a plaster,
+  expr deadpan/smug/grin/wink/shock/panic/happy) · `rat_front` (upright, facing camera; poses idle/wave/salute/thumbs/shrug/hips/coin/cheer, hop) ·
+  `tail_pile` (heap of pink cartoon tails that grows with k) · `crate_eyes` (blinking eyes in a dark gap). `from flat_rat import *`.
+- **Sets (lib/sets41.py):** `bounty` (day[_bg|_fg]: 1902 office, aqua walls, green louvred shutters onto a street of terracotta roofs, ceiling fan,
+  wall chart, ledger shelf; FG big desk with brass rubber stamp, ink pad, ledger, coin tray, wicker tray) · `sewer` (lamp: arched brick tunnel,
+  water channel, walkways, pipes, hanging lanterns, far grate light) · `street` (noon: two rows of generic two-storey shophouses with terracotta
+  roofs, balconies, green shutters, street trees, hand cart, gutter + drain grate) · `farm` (dusk: open plank shed full of slatted crates,
+  banana plants, lane, hills). Helpers `_shutter_window`, `_shophouse`, `_fan`, `_stamp`. Plates + cameras: episodes/A-041-rat-tails/plates.py.
+- **Cast (lib/cast2.py):** official (linen waistcoat, terracotta bow tie, boater, glasses), bao (rat catcher, lantern), lan (terracotta blouse,
+  tally book), minh (tamarind vest, flat cap). New: hair "boater"; props "lantern", "tally".
+- **Real SFX (Freesound CC0):** rat_squeak, rat_squeaks, crate_wood, ambience amb_sewer.
