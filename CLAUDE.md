@@ -94,9 +94,10 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
   Shorts: a strong frame + 2–4 words that are not the title (no clickbait lies). Long (1280×720): a new composition each time, one big face with an
   extreme emotion (≥ 35 % of height) + ONE strange object + max 3 giant words (Lilita One, outline), readable at 168×94. ONE thumbnail only
   (owner does Test & Compare himself; no B/C thumbnails or alt titles).
-- **SEO on every video (owner 6 Dec):** `tools/seo_research.py` → seo.md. Title ≤ 60 chars, honest, searched phrase near the front. Description:
-  line 1 hook as a statement + main keyword, line 2 twist teaser, then sources/credits. 15–25 researched tags. 6–10 hashtags incl. #shorts
-  (never > 15; never creator names in any metadata). It is hygiene: spend the effort on the first 2 seconds.
+- **SEO on every video (owner 6 Dec + 15 Dec):** `tools/seo_research.py` → seo.md. Title ≤ 60 chars, honest, searched phrase near the front. Description:
+  line 1 hook as a statement + main keyword, line 2 twist teaser, then sources/credits; chapters on long videos (never "#1"-style labels:
+  YouTube reads them as hashtags). 15–25 researched tags. **3–5 relevant hashtags** incl. #shorts on Shorts (owner 15 Dec; no creator names in any
+  metadata). It is hygiene: spend the effort on the first 2 seconds.
 - **Category (per video, `categoryId` required):** body, nature, animals, science, inventions → 28; history stories, jobs, myths, "Would you
   survive" → 24; dry how-it-works → 27. Cut Shorts take their long's category. Change existing: `tools/yt_category.py`.
 - **No burned-in captions (owner 22 Nov):** upload an SRT for every video (`tools/make_srt.py --upload <id>`); in-picture English only for the
@@ -111,6 +112,31 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
 - Every episode ends with: approved animatic, Kaggle render log, `final/` MP4, thumbnail, `upload_meta.json`, `credits.md`, `sources.md`, `qa.md`,
   registers updated, and a short message to the owner (what was made, what to check, when it is scheduled).
 - Paused/stopped: teaser Community posts (owner 26 Nov), Facebook, TikTok/Metricool (owner 13 Nov) — details in docs/rules_history.md.
+
+## YouTube research & optimization (owner PERMANENT instruction, 15 Dec 2026; applies to all current and future YouTube work)
+- **Step 0 each new session:** check which tools exist (vidIQ connector/skills, TubeLab, Descript, Social Media Skills plugin); say in the report
+  which are missing and carry on. Never install paid tools. Check credits with `vidiq_balance` and TubeLab `get_credits_balance` (both free).
+- **YouTube Data + Analytics API (our OAuth):** the ONLY source for our own analytics (views, CTR, retention, traffic) and the ONLY way to apply
+  metadata changes (videos.update, snippet only: `tools/yt_meta_refresh.py`). Watch the daily quota; don't use the API for searching.
+- **vidIQ: RESEARCH ONLY.** Never connect/authorize a channel to vidIQ; never call vidiq_update_video, vidiq_update_video_thumbnail or any tool that
+  changes a channel. Skip skills that need a linked channel. Use keyword_research, outliers, trending_videos, youtube_search, video_stats,
+  score_title, generate_titles and the skills trend-radar, video-ideas, packaging-studio, packaging-comparison, comment-insights, shorts-inspiration.
+  **150 credits/month SHARED by all the owner's channels and sessions** (most calls 5): check the cost first, never repeat a saved call, save every
+  result in `research/vidiq/<date>_*.md`; spend mainly on keyword demand and scoring final titles.
+- **TubeLab: free tools only** (get_channel, get_channel_videos, get_channel_shorts, get_video, get_video_transcript, get_video_comments,
+  get_credits_balance). Never search_outliers / search_channels / search_related_* / search_trending_formats / search_sponsors / analyze_niche
+  unless get_credits_balance shows credits.
+- **Social Media Skills plugin:** free writing guides (youtube-publishing-and-metadata, youtube-long-form, youtube-shorts, hook-writer,
+  thumbnail-design, social-seo, hashtag-strategy, content-research-and-sourcing); ignore their WoopSocial publishing steps. Descript only if a
+  transcript/caption job really needs it and the free allowance covers it.
+- **Scheduled videos:** before any change save the current metadata to `research/snapshots/<date>_*.json`; apply only justified changes (title,
+  description, tags, hashtags); **never change publishAt, privacy, playlists or the channel's language/identity** through this work.
+- **Before every new video:** check trends, outliers, competitors and keyword demand before the script; write a short note in `research/` on why
+  the topic was chosen; optimize title/description/tags/hashtags before scheduling (priority: CTR, retention, search, then monetization).
+- **Learn from results:** ~7 and ~28 days after a video goes live, read its YouTube Analytics and note what worked in `research/performance-log.md`.
+- Real data only: no misleading titles, irrelevant hashtags or keyword stuffing; "Made for kids" and "altered or synthetic content" set truthfully;
+  if a tool is missing or out of credits, say so and never fake data. Report: tools + credits before/after, each video old → new and why,
+  findings + 3–5 next topics, access problems.
 
 ## Keys and services
 - Keys live only in the environment: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, `FREESOUND_API_KEY`, `KAGGLE_USERNAME`,
@@ -136,7 +162,7 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
 ## Owner and usage
 - Owner is not a programmer: simple English, one step at a time, short messages (what was done, what's next, what he must do).
 - Only paid tool is the Claude plan: free tools and free, licensed assets only. Weak laptop: never ask him to install software.
-- **No scheduled checks (owner 7 Dec):** no heartbeat, growth review or analytics task; measure and decide only when the owner asks.
+- **No scheduled checks (owner 7 Dec):** no heartbeat, growth review or analytics task; no scheduled task runs on its own. The 7- and 28-day analytics reads (research section above) happen whenever a session is working or the owner asks.
 - Usage is shared with other projects: a fresh session per new episode (repo + branch, full brief); read only what the task needs (STATUS NEXT,
   the episode folder, files a script names); scripts for deterministic work, AI for judgement; no polling loops (one background waiter per job);
   look at images only for the animatic/stills check and final QA via one small contact sheet; don't re-read, re-research or re-generate what is saved.
