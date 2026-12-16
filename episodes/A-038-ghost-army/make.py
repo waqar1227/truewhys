@@ -463,7 +463,7 @@ S("L02", (0, "the"), binoc, [(0.1, "cloth_rustle", 0.3)], cam=still(540, 960, 1.
 S("L02", ("the", 1), s_stakes, [("dead", "gulp", 0.4)], cam=cpush(1.05, 1.14, (560, 760)), tr="cut", amb="amb_park")
 S("L03", (0, "Full"), poke, [("Rubber", "balloon_squeak", 0.7)], cam=cpush(1.0, 1.05, (520, 1060)), tr="cut")
 S("L03", ("Full", 1), fall, [(0.2, "air_hiss", 0.5), (0.72, "body_fall", 0.6), (0.78, "bicycle", 0.35)], cam=cpush(1.0, 1.04, (540, 1000)))
-S("L04", (0, "About"), meadow_wide, [("France", "whoosh_cloth", 0.25)], cam=push(1.18, 1.0, (540, 700), (540, 960)), tr="cut", amb="amb_wind",
+S("L04", (0, "About"), meadow_wide, [("France", "whoosh_cloth", 0.25)], cam=cpush(1.15, 1.0, (540, 900)), tr="cut", amb="amb_wind",
   music="mysterious/hard_boiled")
 S("L04", ("About", 1), army, [(0.2, "air_compressor", 0.45), ("thirty", "balloon_squeak", 0.3)], cam=cpush(1.0, 1.06, (560, 1100)), tr="cut")
 S("L05", (0, 1), balloons3, [("tanks", "balloon_squeak", 0.5), ("trucks", "balloon_squeak", 0.45), ("cannons", "balloon_squeak", 0.5)],
@@ -481,6 +481,7 @@ S("L10", (0, 1), secret, [(0.1, "drawer_open", 0.5), (0.45, "stamp", 0.5), (0.9,
 S("L11", (0, 1), question, [(0.1, "birds_chirp", 0.25)], cam=cpush(1.0, 1.06, (540, 1100)), tr="cut", amb="amb_park", music="mysterious/hard_boiled")
 S("L12", (0, "strong"), answer, [("strong", "cloth_rustle", 0.3)], cam=cpush(1.0, 1.04, (560, 820)), tr="cut")
 S("L12", ("strong", 1), k_loop, [(0.05, "balloon_squeak", 0.3)], cam=cpush(1.0, 1.07, (560, 1000)), tr="cut", name="loop")
+V.pause["L12"] = 1.0          # hold the frame-0 composition after the button so the loop reads (~1.4 s)
 V.build()
 
 if __name__ == "__main__":

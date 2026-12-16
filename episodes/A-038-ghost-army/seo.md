@@ -17,5 +17,5 @@ Research 2026-12-07 (owner 6 Dec rule) · tool: tools/seo_research.py "ghost arm
 - **Tags (24):** ghost army, ghost army ww2, ghost army inflatable tanks, inflatable tanks ww2, inflatable tanks, inflatable tanks used in ww2, ghost army world war 2,
   ghost army wwii, ghost army documentary, 23rd headquarters special troops, ww2 deception, fake army ww2, fake tanks ww2, dummy tanks, sherman tank, military deception,
   ww2 history, world war 2 facts, history facts, true story, secret army, ww2 secrets, congressional gold medal ghost army, TrueWhys
-- **Hashtags (8):** #shorts #ghostarmy #ww2 #history #worldwar2 #militaryhistory #wwii #historyfacts (relevant, popular history tags; no creator names; ≤ 15)
+- **Hashtags (5, owner rule 15 Dec: 3–5):** #shorts #ghostarmy #ww2 #history #militaryhistory (relevant, popular history tags; no creator names)
 - Weight: we say "30-ton" (Sherman ~30–33 t, sources.md), never the anecdote's "40-ton".
