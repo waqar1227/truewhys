@@ -25,6 +25,8 @@ TAGS = {
  "5XdQYTPzwxU": ("A-009", "A standalone", "2 Rules", "F-v2.1", "Why …"), "AshEYTYzMyI": ("A-010 (A/B: A1)", "A standalone", "7 Body", "F-v2.1", "Why …"),
  "yyBUc7aM2lA": ("A-011", "A standalone", "1 History", "F-v2.1", "The … That/Why …"), "1r8faDAYoTQ": ("A-012 (A/B: A2)", "A standalone", "10 Objects", "F-v2.1", "Why …"),
  "bHC7F6nNwWM": ("A-013", "A standalone", "8 Nature", "F-v2.1", "Why …"),
+ # audit 7 Dec: NEW-formula Story Shorts (Quality standard v3)
+ "WiDF-lHSmKc": ("A-038 NEW-1", "A standalone (Story lane)", "1 History", "T", "The … That …"),
 }
 snaps = {}
 for p in sorted(glob.glob(str(ROOT / "research/stats/*.json"))):

@@ -628,5 +628,13 @@
   "synthetic": true,
   "reason": "Yes by the docs/ai_disclosure.md test: photoreal CG of a real physical experiment (magnet in copper pipe) that viewers could take for real footage; no people, generic prebuilt TTS voice; unsure → Yes.",
   "decided": "2026-12-04"
+ },
+ "WiDF-lHSmKc": {
+  "episode": "A-038",
+  "title": "The Fake Army That Lifted Tanks With Their Hands 🎈",
+  "style": "T: 3D toon sets (Kaggle GPU) + 2D cartoon cast",
+  "synthetic": false,
+  "reason": "No by the docs/ai_disclosure.md test: clearly stylised toon sets and cartoon characters, no photoreal people/places/events, the real soldier is not drawn or named on screen, no real footage, generic prebuilt TTS (Puck), real-instrument CC BY music.",
+  "decided": "2026-12-16"
  }
 }

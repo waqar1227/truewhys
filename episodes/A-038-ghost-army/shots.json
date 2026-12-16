@@ -1,0 +1,407 @@
+{
+ "fps": 30,
+ "resolution": [
+  1080,
+  1920
+ ],
+ "style": "F",
+ "episode": "A-038",
+ "duration": 54.46666666666667,
+ "shots": [
+  {
+   "id": "A-038_00",
+   "kind": "3d",
+   "start": 0.0,
+   "dur": 4.333333333333333,
+   "line": "H1",
+   "line_start": 0.07,
+   "sfx": [
+    [
+     0.0,
+     "bike_brakes",
+     0.9
+    ],
+    [
+     0.03461538461538462,
+     "balloon_squeak",
+     0.35
+    ]
+   ],
+   "music": "mysterious/hard_boiled",
+   "amb": null
+  },
+  {
+   "id": "A-038_01",
+   "kind": "3d",
+   "start": 4.333333333333333,
+   "dur": 2.7333333333333334,
+   "line": "L01",
+   "line_start": 4.35,
+   "sfx": [
+    [
+     0.13902439024390245,
+     "whoosh_cloth",
+     0.35
+    ],
+    [
+     0.22682926829268293,
+     "bike_bell",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-038_02",
+   "kind": "3d",
+   "start": 7.066666666666666,
+   "dur": 2.033333333333333,
+   "line": "L01",
+   "line_start": 4.35,
+   "sfx": [
+    [
+     0.5770491803278691,
+     "gulp",
+     0.45
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-038_03",
+   "kind": "3d",
+   "start": 9.1,
+   "dur": 0.43333333333333357,
+   "line": "L02",
+   "line_start": 9.09,
+   "sfx": [
+    [
+     0.23076923076923064,
+     "cloth_rustle",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": "amb_wind"
+  },
+  {
+   "id": "A-038_04",
+   "kind": "3d",
+   "start": 9.533333333333333,
+   "dur": 2.5999999999999996,
+   "line": "L02",
+   "line_start": 9.09,
+   "sfx": [
+    [
+     0.8064102564102569,
+     "gulp",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": "amb_park"
+  },
+  {
+   "id": "A-038_05",
+   "kind": "3d",
+   "start": 12.133333333333333,
+   "dur": 1.700000000000001,
+   "line": "L03",
+   "line_start": 12.138,
+   "sfx": [
+    [
+     0.749803921568628,
+     "balloon_squeak",
+     0.7
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-038_06",
+   "kind": "3d",
+   "start": 13.833333333333334,
+   "dur": 0.6999999999999993,
+   "line": "L03",
+   "line_start": 12.138,
+   "sfx": [
+    [
+     0.28571428571428603,
+     "air_hiss",
+     0.5
+    ],
+    [
+     1,
+     "body_fall",
+     0.6
+    ],
+    [
+     1,
+     "bicycle",
+     0.35
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-038_07",
+   "kind": "3d",
+   "start": 14.533333333333333,
+   "dur": 3.8666666666666654,
+   "line": "L04",
+   "line_start": 14.524,
+   "sfx": [
+    [
+     0.5018965517241382,
+     "whoosh_cloth",
+     0.25
+    ]
+   ],
+   "music": "mysterious/hard_boiled",
+   "amb": "amb_wind"
+  },
+  {
+   "id": "A-038_08",
+   "kind": "3d",
+   "start": 18.4,
+   "dur": 4.800000000000001,
+   "line": "L04",
+   "line_start": 14.524,
+   "sfx": [
+    [
+     0.041666666666666664,
+     "air_compressor",
+     0.45
+    ],
+    [
+     0.7195833333333341,
+     "balloon_squeak",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-038_09",
+   "kind": "3d",
+   "start": 23.2,
+   "dur": 4.533333333333335,
+   "line": "L05",
+   "line_start": 23.186,
+   "sfx": [
+    [
+     0.28808823529411776,
+     "balloon_squeak",
+     0.5
+    ],
+    [
+     0.5351470588235296,
+     "balloon_squeak",
+     0.45
+    ],
+    [
+     0.7777941176470585,
+     "balloon_squeak",
+     0.5
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-038_10",
+   "kind": "3d",
+   "start": 27.733333333333334,
+   "dur": 4.199999999999999,
+   "line": "L06",
+   "line_start": 27.724,
+   "sfx": [
+    [
+     0.09523809523809526,
+     "engine_rumble",
+     0.55
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-038_11",
+   "kind": "3d",
+   "start": 31.933333333333334,
+   "dur": 3.599999999999998,
+   "line": "L07",
+   "line_start": 31.934,
+   "sfx": [
+    [
+     0.013888888888888899,
+     "radio_static",
+     0.35
+    ],
+    [
+     0.16666666666666677,
+     "morse_key",
+     0.3
+    ],
+    [
+     0.7779629629629639,
+     "crickets",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": "amb_night"
+  },
+  {
+   "id": "A-038_12",
+   "kind": "3d",
+   "start": 35.53333333333333,
+   "dur": 3.4666666666666686,
+   "line": "L08",
+   "line_start": 35.522,
+   "sfx": [
+    [
+     0.07211538461538458,
+     "air_hiss",
+     0.6
+    ],
+    [
+     0.346153846153846,
+     "balloon_squeak",
+     0.5
+    ],
+    [
+     0.4986538461538445,
+     "cloth_flap",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": "amb_night"
+  },
+  {
+   "id": "A-038_13",
+   "kind": "3d",
+   "start": 39.0,
+   "dur": 1.8333333333333357,
+   "line": "L08",
+   "line_start": 35.522,
+   "sfx": [
+    [
+     0.10909090909090896,
+     "air_compressor",
+     0.35
+    ],
+    [
+     0.3272727272727268,
+     "balloon_squeak",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": "amb_park"
+  },
+  {
+   "id": "A-038_14",
+   "kind": "3d",
+   "start": 40.833333333333336,
+   "dur": 4.599999999999994,
+   "line": "L09",
+   "line_start": 40.848,
+   "sfx": [
+    [
+     0.603188405797101,
+     "crowd_cheer",
+     0.3
+    ]
+   ],
+   "music": "warm/wholesome",
+   "amb": null
+  },
+  {
+   "id": "A-038_15",
+   "kind": "3d",
+   "start": 45.43333333333333,
+   "dur": 2.8333333333333357,
+   "line": "L10",
+   "line_start": 45.426,
+   "sfx": [
+    [
+     0.035294117647058795,
+     "drawer_open",
+     0.5
+    ],
+    [
+     0.15882352941176459,
+     "stamp",
+     0.5
+    ],
+    [
+     0.31764705882352917,
+     "page_flip",
+     0.25
+    ]
+   ],
+   "music": null,
+   "amb": "amb_room_quiet"
+  },
+  {
+   "id": "A-038_16",
+   "kind": "3d",
+   "start": 48.266666666666666,
+   "dur": 2.4666666666666686,
+   "line": "L11",
+   "line_start": 48.256,
+   "sfx": [
+    [
+     0.040540540540540515,
+     "birds_chirp",
+     0.25
+    ]
+   ],
+   "music": "mysterious/hard_boiled",
+   "amb": "amb_park"
+  },
+  {
+   "id": "A-038_17",
+   "kind": "3d",
+   "start": 50.733333333333334,
+   "dur": 1.9666666666666686,
+   "line": "L12",
+   "line_start": 50.736,
+   "sfx": [
+    [
+     1,
+     "cloth_rustle",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-038_18",
+   "kind": "3d",
+   "start": 52.7,
+   "dur": 1.7666666666666657,
+   "line": "L12",
+   "line_start": 50.736,
+   "sfx": [
+    [
+     0.028301886792452848,
+     "balloon_squeak",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": null
+  }
+ ],
+ "music": "mysterious/hard_boiled",
+ "amb": "amb_park"
+}

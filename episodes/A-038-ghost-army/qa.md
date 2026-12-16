@@ -26,21 +26,24 @@ Contact sheets checked: preview plates (3 rounds), animatic (guide voice + real 
       balloon rub, air hiss, compressor, engine, radio static, Morse, crickets, stamp, cheer…) + ambience under every scene; ONE music track "Hard Boiled"
       (Kevin MacLeod, CC BY 4.0, not used before on the channel), ducked under the voice; 0 synth fallbacks.
 - [x] G5 variety: channel-grid test animatic/grid_g5.jpg (frame 1 vs the last 9 Shorts): the only outdoor deep-perspective road, crowd + a lifted tank, two huge
-      foreground faces → cannot be mistaken for any. Variety check (last 3 uploads in calendar order: A-026 tongue pole Tue 15 Dec F · A-036 knuckle Sat 12 Dec T ·
-      A-030 lights Thu 10 Dec F): vs A-026 differs in style (T vs F), lead (new Sarge + GIs + French cyclists), set (Normandy road/meadow/tent/archive), camera
+      foreground faces → cannot be mistaken for any. Variety check for the NEW slot Thu 14 Jan (last 3 uploads in calendar order: A-019 ambulance Tue 12 Jan R · A-032 bubble wrap Sat 9 Jan F ·
+      L5-C2 spaghetti Thu 7 Jan F): vs A-019 differs in style (T vs R), lead (new Sarge + GIs + French cyclists), set (Normandy road/meadow/tent/archive), camera
       (low road wides, binocular POV, macro poke, crane over the meadow), music (noir "Hard Boiled"), structure (true story with stakes + twist + button vs why-explainer),
-      title shape ("The Fake Army That…" vs a Why), thumbnail layout → 8 of 8. Not 3 of one style in a row (F, T? no: T, F, T); not the same lead twice; title not "Why".
+      title shape ("The Fake Army That…" vs a Why), thumbnail layout → 8 of 8. Not 3 of one style in a row (L5-C2 F, A-032 F, A-019 R, A-038 T); not the same lead twice; title not "Why".
 - [x] G6 compliance: AI disclosure test (docs/ai_disclosure.md) → NO: clearly stylised 3D toon sets and 2D cartoon characters, no photoreal people/places/events,
       the real soldier (Arthur Shilstone) not drawn or named on screen, no real footage, no voice clone (prebuilt Gemini "Puck"), real-instrument CC BY music →
       upload_meta.json ai_disclosure + register. No copyrighted characters/footage, no insignia, flags or enemy symbols, no weapons fired, no violence/gore. sources.md, credits.md.
 - [ ] G7 measure: 48 h / 7 d after 17 Dec (when the owner asks).
 
 ### Skill QA (§9)
-- [x] Look: look.md (straw / hedgerow olive / cornflower / rubber slate / heather) checked vs the last 5 uploads; logged in docs/looks_register.md
+- [x] Look: look.md (straw / hedgerow olive / cornflower / rubber slate / heather) checked vs the last 5 uploads (re-checked for 14 Jan: A-041 terracotta/banana green/aqua/tamarind/pink,
+      A-019, A-032, L5-C2, L7-C1 — no shared main colour); logged in docs/looks_register.md
 - [x] Final frames are full-resolution Kaggle GPU plates (no CPU render shipped); composited at 1080×1920
 - [x] No burned-in captions (SRT uploaded); in-picture English only short labels (30 TONS?, RUBBER, 1944, 1,100, = 30,000, 15 MILES, ?, THOUSANDS SAVED, year counter, SECRET)
 - [x] Shorts end: no end card; last shot = frame-0 composition held 1.4 s (loop); small Wy ✓ badge in the corner during the final line (≤ 0.7 s)
 - [x] Thumbnail final/thumb_v1.jpg: hook frame + "…OF AIR!" under "30 TONS?" (not the title, true, readable at 94×168)
 - [x] SEO: seo.md (tools/seo_research.py), title 50 chars (audit brief, not "Why"), description line 1 hook + "Ghost Army", line 2 twist, 24 tags, 5 hashtags incl. #shorts (owner 15 Dec)
-- [x] Category 24, publishAt 2026-12-17T13:00:00Z (Thu slot; ≥ 6 h from L6 Fri 18 Dec 14:00 and from A-026 Tue 15 Dec)
+- [x] Category 24. Uploaded 16 Dec 07:07 UTC as WiDF-lHSmKc (private, thumbnail true, SRT up) for Thu 17 Dec; the owner had meanwhile given Thu 17 Dec to A-022 and moved
+      Ghost Army to **Thu 14 Jan 2027 13:00 UTC** (owner OK 16 Dec, STATUS) → rescheduled at once with tools/yt_reschedule.py, verified with videos.list (private, publishAt 2027-01-14T13:00:00Z).
+      ≥ 6 h from Tue 12 Jan A-019 and Fri 15 Jan 14:00 L8.
 - [x] Library: acting pack + GI/French cast (lib/cast2.py), lib/sets38.py, 12 new real SFX → library/index.md
