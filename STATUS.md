@@ -25,6 +25,7 @@ Tue 16 Feb FREE · Thu 18 NEW-10 · free: Sat 20 Feb 13:00, Fri 26 Feb 14:00 (L1
 NEW titles never start with "Why". NEW-5…10 topics: audit Part 8 backup list or the 9 Jan winner. Spare (made, not scheduled): L4-C3 caps, L4-C4 manholes.
 
 TASKS in order:
+0. Studio upgrade P1 (docs/studio_research/IMPLEMENTATION_PLAN.md): WanGP I2V test kernel on Kaggle T4 ONLY when no episode render needs the GPU; record real results in BENCHMARK_RESULTS.md.
 1. NEW-1…NEW-4 started 7 Dec, each in its own session (briefs = audit Part 8): NEW-1 A-038 Ghost Army session_01BQj2DeDQJmjyVHga77mAQV (voice 8–9 Dec) ·
    NEW-2 A-039 Fake Town session_01BQj2DccUa7jCnUJFdpPUv8 (voice 10–11 Dec) · NEW-3 A-040 candle session_01BQj2DdVoG2sUfJHH6MZosh (voice 12 Dec, Kaggle by 26 Dec) ·
    NEW-4 A-041 Rat Bounty session_01BQj2DcePAah8SWme4ixtNG (voice 13–14 Dec+; the Pigeon session was blocked by the safety filter and archived 8 Dec). Each reports to this production session when uploaded.

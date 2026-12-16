@@ -77,6 +77,8 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
   it for final frames or enable its paid providers. Optional only, from our own clips + voice: `docs/moneyprinterturbo_eval.md`,
   restore `bash tools/mpt/setup_mpt.sh`. Our pipeline (Blender/Kaggle, F style, Gemini/Kokoro, lib/compose.py) stays the production system.
 - **Paid/credit connectors (vidIQ video gen, Faceless, OpusClip, Video2Prompt, Adobe Firefly):** never spend credits or enable billing on them.
+- **Studio research 16 Dec (17 repos scored):** `docs/studio_research/` (scorecard, plan). Next upgrade = WanGP (Wan 2.2/LTX-2.x) image-to-video
+  from OUR rendered frames on Kaggle T4, only after episode renders; untested until BENCHMARK_RESULTS.md says so. Kokoro Hindi voices tested OK.
 - Tools: `/opt/c3d/bin/python` (Blender bpy, Kokoro, Pillow, numpy, soundfile, yt-dlp, faster-whisper), Kokoro files in `/opt/kokoro/`, ffmpeg,
   espeak-ng; installed by `tools/setup_env.sh`. Missing → install it and tell the owner in one line. Procedural music: `python lib/music.py library/music/procedural`.
 
