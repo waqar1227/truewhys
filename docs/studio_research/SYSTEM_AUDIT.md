@@ -15,7 +15,6 @@
 | No lip-sync for on-screen speakers | narrator-only format so far | P2: Rhubarb for toon mouths |
 | Gemini TTS quota (~18 req/day shared) | STATUS history | Kokoro fallback; batch voicing |
 | No single orchestrator command | many per-step scripts | P3: `tools/episode.py` stage runner with resume |
-| Hindi/Urdu, child voices | not needed for TrueWhys; needed for other channels | Kokoro hi tested; UR/child to test |
 
 ## Not a weakness (checked)
 - Auto stock-footage tools (MPT etc.) would lower quality and add YPP risk; do not add.

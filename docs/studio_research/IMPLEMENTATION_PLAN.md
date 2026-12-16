@@ -10,7 +10,6 @@ Free tools only; nothing paid; experiments stay out of production paths until th
 | P2 | Rhubarb Lip Sync (MIT, CPU) → visemes for toon cast mouths | `lib/` | free | one test shot |
 | P3 | `tools/episode.py`: stage runner (voice→animatic→render→compose→QA) with resume checkpoints | repo | free | used on next episode |
 | P4 | Real-ESRGAN / RIFE post pass for Kaggle plates (only if P1 shows a need) | Kaggle | small GPU | A/B contact sheet |
-| P5 | Other channels: Urdu + child voice test (Gemini TTS 1–2 requests on a spare-quota day; Indic Parler-TTS on Kaggle) | their repos | quota | needs those repos attached |
 | P6 | ACE-Step music test (Apache-2.0) | Kaggle | ~0.5 GPU h | compare vs real CC0 music |
 
 Not planned: stock-footage generators (MPT, purffle, MPV2, ShortGPT), paid video APIs, voice cloning, non-commercial models.

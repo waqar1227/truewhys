@@ -6,3 +6,4 @@
 - Tested Kokoro Hindi voices (pass); samples in `docs/voice_samples/`.
 - Wrote RESEARCH_REPORT, REPOSITORY_COMPARISON, SYSTEM_AUDIT, SYSTEM_ARCHITECTURE, IMPLEMENTATION_PLAN, BENCHMARK_RESULTS.
 - No production code or config changed; nothing paid enabled.
+- Owner: scope = TrueWhys only; other-channel items removed from the plan.
