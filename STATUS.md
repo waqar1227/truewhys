@@ -1,7 +1,7 @@
 # STATUS (read the NEXT list first)
 
 ## NEXT (keep this list short; heartbeat does only these)
-PAUSED 9 Dec (owner): production manager paused until the owner says resume. Open issue: Kaggle account anam318 runs no jobs (even a CPU test stays QUEUED, render_log 9 Dec); owner to check kaggle.com. Fallback if not fixed by Sat 12 Dec: backlog Shorts on Thu 17 / Tue 22 Dec, NEW-1/NEW-2 to later Thursdays.
+HANDOVER 16 Dec (old production manager session_01BQj2DfPxazR4xdmJixWC8F → new PM session): owner saved a NEW Kaggle API key 16 Dec. In the old session the key still failed (api.kaggle.com 401 'Unauthenticated'; kernels status 'kernels.get denied'), probably because a running session does not pick up a new secret. FIRST: check Kaggle (`/opt/c3d/bin/python tools/kaggle_px.py kernels status anam318/truewhys-render-a038`). If OK → tell the 4 episode sessions (ids in TASKS 1) your new session id and that Kaggle works; they re-push/download their renders (a038, a039, a040 queued since 7–8 Dec; a041 ready, not pushed). If still 401 → tell the owner in one line which secret to fix (network secret 'Kaggle API token', host api.kaggle.com, header Authorization: Bearer KGAT_… new-style token). Thu 17 Dec has NO video (Ghost Army not rendered); filling it needs the owner's OK (moving a backlog Short changes a publish date). 15 Dec research audit done: research/2026-12-15_research_audit.md.
 Read only: this list, CLAUDE.md, and the files a task names. Plan source: docs/audit/2026-12-07_growth_audit.md (Parts 6–11) + docs/audit/2026-12-07_schedule.json.
 Old NEXT list (stale, history only): docs/status_archive_2026-12-07.md.
 
