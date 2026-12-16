@@ -1,7 +1,7 @@
 # STATUS (read the NEXT list first)
 
 ## NEXT (keep this list short; heartbeat does only these)
-KAGGLE FIXED 16 Dec (PM session_01BQj2Det4V2YirRAq2pxwwF): owner re-saved the token via the secure form; api.kaggle.com auth OK. Old kernels a038/a039/a040 ended ERROR; all 4 episode sessions told to re-push in slot order (a038, a039 first; max 2 GPU). NEW-1 Ghost Army lost Thu 17 (owner chose a backlog Short): finish render+QA, upload only after the owner OKs a new Thursday (proposed Thu 14 Jan = NEW-5 slot). Sat 26 Dec free (proposed: A-017 from Tue 16 Feb, needs owner OK). 15 Dec research audit: research/2026-12-15_research_audit.md.
+KAGGLE FIXED 16 Dec (PM session_01BQj2Det4V2YirRAq2pxwwF): owner re-saved the token via the secure form; api.kaggle.com auth OK. Old kernels a038/a039/a040 ended ERROR; all 4 episode sessions told to re-push in slot order (a038, a039 first; max 2 GPU). NEW-1 Ghost Army lost Thu 17 (owner chose a backlog Short): finish render+QA, upload for Thu 14 Jan 13:00 UTC (owner OK 16 Dec; NEW-5…10 shift one Thursday later). Sat 26 Dec = A-017. 15 Dec research audit: research/2026-12-15_research_audit.md.
 Read only: this list, CLAUDE.md, and the files a task names. Plan source: docs/audit/2026-12-07_growth_audit.md (Parts 6–11) + docs/audit/2026-12-07_schedule.json.
 Old NEXT list (stale, history only): docs/status_archive_2026-12-07.md.
 
@@ -13,15 +13,15 @@ out (one Short ≥ 10,000 views or 3 in one theme ≥ 5,000); decide L11 (Fri 26
 CALENDAR (UTC, verified with videos.list 7 Dec after the 8 audit moves):
 Tue 8 Dec A-035 paper moon (R, AI Yes) · Thu 10 A-030 Christmas lights (F) · Sat 12 A-036 knuckle (T) ·
 Tue 15 A-026 tongue pole (F) · Thu 17 A-022 padlock (R; owner-authorised move from Sat 26 Dec, 16 Dec) · FRI 18 Dec 14:00 L6 brain glitches · Sat 19 L6-C1 phantom buzz ·
-TUE 22 NEW-2 A-039 "The Fake Town That Trapped Its Own Mapmaker" (T; Kaggle a039 queued 8 Dec) · Thu 24 A-027 reindeer (F) · Sat 26 FREE ·
+TUE 22 NEW-2 A-039 "The Fake Town That Trapped Its Own Mapmaker" (T; Kaggle a039 queued 8 Dec) · Thu 24 A-027 reindeer (F) · Sat 26 A-017 cloudy ice (R; moved from 16 Feb, owner OK 16 Dec) ·
 Tue 29 A-031 ball drop (F) · THU 31 NEW-3 candle smoke (R objects, Kaggle by Sat 26 Dec) · FRI 1 Jan 14:00 L7 cats vs dogs · Sat 2 L7-C1 puppy eyes ·
 TUE 5 Jan NEW-4 A-041 "The Rats That Lost Their Tails On Purpose" (Hanoi 1902, T; replaced Pigeon missile 8 Dec) · Thu 7 L5-C2 spaghetti (F) · Sat 9 A-032 bubble wrap (F) ·
-Tue 12 A-019 ambulance (R) · Thu 14 NEW-5 (T or R, not F) · FRI 15 Jan 14:00 L8 inventions · Sat 16 L8-C1 microwave candy ·
+Tue 12 A-019 ambulance (R) · Thu 14 NEW-1 A-038 Ghost Army (T; moved from 17 Dec, owner OK 16 Dec) · FRI 15 Jan 14:00 L8 inventions · Sat 16 L8-C1 microwave candy ·
 Tue 19 A-033 plane ashtray (R, AI Yes) · Thu 21 NEW-6 · Sat 23 L4-C2 stop signs (F) ·
 Tue 26 A-024 microwave mesh (R) · Thu 28 NEW-7 (R or F, not T) · FRI 29 Jan 14:00 L9 flight secrets (T) · Sat 30 L9-C1 mask first (T) ·
 Tue 2 Feb A-023 foot asleep (F) · Thu 4 NEW-8 (T or R) · Sat 6 A-034 bell (F) ·
 Tue 9 A-010 wrinkly fingers (F) · Thu 11 NEW-9 (T or R) · FRI 12 Feb 14:00 L10 pitch drop · Sat 13 L10-C1 pitch drop ·
-Tue 16 A-017 cloudy ice (R) · Thu 18 NEW-10 · free: Sat 20 Feb 13:00, Fri 26 Feb 14:00 (L11, decide 20 Jan).
+Tue 16 Feb FREE · Thu 18 NEW-10 · free: Sat 20 Feb 13:00, Fri 26 Feb 14:00 (L11, decide 20 Jan).
 NEW titles never start with "Why". NEW-5…10 topics: audit Part 8 backup list or the 9 Jan winner. Spare (made, not scheduled): L4-C3 caps, L4-C4 manholes.
 
 TASKS in order:
