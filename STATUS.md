@@ -1,7 +1,7 @@
 # STATUS (read the NEXT list first)
 
 ## NEXT (keep this list short; heartbeat does only these)
-KAGGLE FIXED 16 Dec (PM session_01BQj2Det4V2YirRAq2pxwwF): owner re-saved the token via the secure form; api.kaggle.com auth OK. Old kernels a038/a039/a040 ended ERROR; all 4 episode sessions told to re-push in slot order (a038, a039 first; max 2 GPU). Thu 17 Dec: Ghost Army may miss the slot; filling it with a backlog Short needs the owner's OK (asked 16 Dec). 15 Dec research audit: research/2026-12-15_research_audit.md.
+KAGGLE FIXED 16 Dec (PM session_01BQj2Det4V2YirRAq2pxwwF): owner re-saved the token via the secure form; api.kaggle.com auth OK. Old kernels a038/a039/a040 ended ERROR; all 4 episode sessions told to re-push in slot order (a038, a039 first; max 2 GPU). NEW-1 Ghost Army lost Thu 17 (owner chose a backlog Short): finish render+QA, upload only after the owner OKs a new Thursday (proposed Thu 14 Jan = NEW-5 slot). Sat 26 Dec free (proposed: A-017 from Tue 16 Feb, needs owner OK). 15 Dec research audit: research/2026-12-15_research_audit.md.
 Read only: this list, CLAUDE.md, and the files a task names. Plan source: docs/audit/2026-12-07_growth_audit.md (Parts 6–11) + docs/audit/2026-12-07_schedule.json.
 Old NEXT list (stale, history only): docs/status_archive_2026-12-07.md.
 
@@ -12,8 +12,8 @@ out (one Short ≥ 10,000 views or 3 in one theme ≥ 5,000); decide L11 (Fri 26
 
 CALENDAR (UTC, verified with videos.list 7 Dec after the 8 audit moves):
 Tue 8 Dec A-035 paper moon (R, AI Yes) · Thu 10 A-030 Christmas lights (F) · Sat 12 A-036 knuckle (T) ·
-Tue 15 A-026 tongue pole (F) · THU 17 NEW-1 Ghost Army (T, produce) · FRI 18 Dec 14:00 L6 brain glitches · Sat 19 L6-C1 phantom buzz ·
-TUE 22 NEW-2 A-039 "The Fake Town That Trapped Its Own Mapmaker" (T; Kaggle a039 queued 8 Dec) · Thu 24 A-027 reindeer (F) · Sat 26 A-022 padlock (R) ·
+Tue 15 A-026 tongue pole (F) · Thu 17 A-022 padlock (R; owner-authorised move from Sat 26 Dec, 16 Dec) · FRI 18 Dec 14:00 L6 brain glitches · Sat 19 L6-C1 phantom buzz ·
+TUE 22 NEW-2 A-039 "The Fake Town That Trapped Its Own Mapmaker" (T; Kaggle a039 queued 8 Dec) · Thu 24 A-027 reindeer (F) · Sat 26 FREE ·
 Tue 29 A-031 ball drop (F) · THU 31 NEW-3 candle smoke (R objects, Kaggle by Sat 26 Dec) · FRI 1 Jan 14:00 L7 cats vs dogs · Sat 2 L7-C1 puppy eyes ·
 TUE 5 Jan NEW-4 A-041 "The Rats That Lost Their Tails On Purpose" (Hanoi 1902, T; replaced Pigeon missile 8 Dec) · Thu 7 L5-C2 spaghetti (F) · Sat 9 A-032 bubble wrap (F) ·
 Tue 12 A-019 ambulance (R) · Thu 14 NEW-5 (T or R, not F) · FRI 15 Jan 14:00 L8 inventions · Sat 16 L8-C1 microwave candy ·
