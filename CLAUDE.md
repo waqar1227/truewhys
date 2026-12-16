@@ -72,6 +72,11 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
   `episodes/<id>/renders/`. < 12 h per run, ~30 GPU h/week, log in `render_log.md`; submit ≥ 2 days before the slot (queues reached 20 h).
   Animate only where it matters. **Shared with other sessions:** touch only your own dataset/kernel; at the 2-GPU-session limit, wait.
 - Compose Shorts with `--w 1080 --h 1920` (mkdir `final/` first).
+- **MoneyPrinterTurbo (evaluated 16 Dec, owner request; github.com/harry0703/MoneyPrinterTurbo):** tested and inspected; it FAILS our
+  standard (stock-clip montage = reused content, real people, can't stage the phenomenon; its AI-video providers are all paid). Never use
+  it for final frames or enable its paid providers. Optional only, from our own clips + voice: `docs/moneyprinterturbo_eval.md`,
+  restore `bash tools/mpt/setup_mpt.sh`. Our pipeline (Blender/Kaggle, F style, Gemini/Kokoro, lib/compose.py) stays the production system.
+- **Paid/credit connectors (vidIQ video gen, Faceless, OpusClip, Video2Prompt, Adobe Firefly):** never spend credits or enable billing on them.
 - Tools: `/opt/c3d/bin/python` (Blender bpy, Kokoro, Pillow, numpy, soundfile, yt-dlp, faster-whisper), Kokoro files in `/opt/kokoro/`, ffmpeg,
   espeak-ng; installed by `tools/setup_env.sh`. Missing → install it and tell the owner in one line. Procedural music: `python lib/music.py library/music/procedural`.
 
