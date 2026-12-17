@@ -139,3 +139,4 @@
 - 13 Dec 08:40 UTC: A-041 (NEW-4 rat tails, Style T plates, 9 plates 1080×1920 ×1.0–1.5, 128 spp) job ready in notebooks/kaggle_jobs/a041 (dataset anam318/truewhys-ep-a041 + kernel truewhys-render-a041) but NOT pushed: Kaggle API still rejects the token (kernels.get permission denied on a040; 401 on 12 Dec). Needs the owner's Kaggle fix. Latest useful submit: Sat 2 Jan (slot Tue 5 Jan 13:00 UTC; queues reached 20 h).
 - 16 Dec 07:01 UTC: a038 v2 (P100) never started (Kaggle token outage 9–16 Dec, status ERROR); v3 pushed on T4 16 Dec after the new token → COMPLETE, 20/20 plates (9 sets 1080×1920 + 11 dummy cut-outs RGBA), Cycles 128 spp, 2×T4, wall 2.4 min → episodes/A-038-ghost-army/renders/plates (not in git).
 - 17 Dec 02:06 UTC: a039 v2 pushed (dataset re-versioned, same 12 plates, Cycles 128 spp, T4) after the account fix; v1 had ended ERROR.
+- 17 Dec 04:00 UTC: a039 v2 still QUEUED after ~2 h; waiter restarted.
