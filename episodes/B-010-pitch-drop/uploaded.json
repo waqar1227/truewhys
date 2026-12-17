@@ -1,6 +1,10 @@
 {
  "video_id": "bWbn2fX5fPs",
  "publishAt": "2027-02-12T14:00:00Z",
- "title": "This Drop Takes 10 Years to Fall: The Pitch Drop Experiment",
- "thumbnail": true
+ "title": "The Pitch Drop Experiment: One Drop Every Decade",
+ "thumbnail": true,
+ "thumbnail_file": "final/thumb_v2.jpg",
+ "meta_updates": [
+  "2026-12-17 thumb_v2 + title (research/thumbnail_tests.md)"
+ ]
 }

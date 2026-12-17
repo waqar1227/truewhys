@@ -12,6 +12,18 @@ EDITS = {
  "MC19B4dK33U": {"add_tags": ["ball drop"], "why": "vidIQ: 'ball drop' 206k searches/month (+58 %), not yet a tag"},
  "NcqUJHj9Sd8": {"chapters_fix": True, "why": "chapter labels '#7 … #1' were read by YouTube as hashtags; changed to 'No. 7 … No. 1'"},
 }
+# 17 Dec 2026 (owner: new thumbnail format + improved title per long; research/thumbnail_tests.md). vidIQ had 0 credits:
+# based on the 15 Dec vidIQ file + each episode's seo.md YouTube-autocomplete data. Run with the 2026-12-17_longs snapshot.
+EDITS_1217 = {
+ "NcqUJHj9Sd8": {"title": "Accidental Inventions: 7 Everyday Things Made by Mistake",
+                 "why": "YouTube autocomplete tops: 'accidental inventions', 'inventions made by mistake'; searched phrase now first"},
+ "XD-bFzgixPw": {"title": "Airplane Secrets: Why the Lights Dim When You Land ✈️",
+                 "why": "autocomplete: 'airplane secrets', 'why planes dim lights'; searched phrase first, title no longer starts with 'Why'"},
+ "bWbn2fX5fPs": {"title": "The Pitch Drop Experiment: One Drop Every Decade",
+                 "why": "searched phrase 'pitch drop experiment' moved from the end to the front; 9 drops 1938-2014 ≈ one per decade (honest)"},
+}
+if "--1217" in sys.argv:
+    EDITS = EDITS_1217
 def pick(tags, short):
     seen, out = set(), []
     for t in tags:

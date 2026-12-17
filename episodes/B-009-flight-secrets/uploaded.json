@@ -1,6 +1,10 @@
 {
  "video_id": "XD-bFzgixPw",
  "publishAt": "2027-01-29T14:00:00Z",
- "title": "Why Planes Dim the Lights for Landing + 6 Flight Secrets ✈️",
- "thumbnail": true
+ "title": "Airplane Secrets: Why the Lights Dim When You Land ✈️",
+ "thumbnail": true,
+ "thumbnail_file": "final/thumb_v2.jpg",
+ "meta_updates": [
+  "2026-12-17 thumb_v2 + title (research/thumbnail_tests.md)"
+ ]
 }

@@ -1,9 +1,13 @@
 {
  "video_id": "NcqUJHj9Sd8",
  "publishAt": "2027-01-15T14:00:00Z",
- "title": "How 7 Everyday Things Were Invented by Accident",
+ "title": "Accidental Inventions: 7 Everyday Things Made by Mistake",
  "thumbnail": true,
  "reschedules": [
   "2026-11-30T03:05:31+00:00"
+ ],
+ "thumbnail_file": "final/thumb_v2.jpg",
+ "meta_updates": [
+  "2026-12-17 thumb_v2 + title (research/thumbnail_tests.md)"
  ]
 }
