@@ -99,7 +99,8 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
   Never keep a QA-passed video unscheduled. Verify publishAt with videos.list.
 - **Custom thumbnail on every video (owner 3 Dec):** QA fails unless uploaded.json "thumbnail" is true (re-set it; tell the owner if YouTube refuses).
   Shorts: a strong frame + 2–4 words that are not the title (no clickbait lies). Long (1280×720): a new composition each time, one big face with an
-  extreme emotion (≥ 35 % of height) + ONE strange object + max 3 giant words (Lilita One, outline), readable at 168×94. ONE thumbnail only
+  extreme emotion (≥ 35 % of height) + ONE strange object + max 3 giant words (Lilita One, outline), readable at 168×94.
+  **Owner 17 Dec: test a DIFFERENT format per long video** from `research/2026-12-17_thumbnail_formats_brief.md`; log each in `research/thumbnail_tests.md`. ONE thumbnail only
   (owner does Test & Compare himself; no B/C thumbnails or alt titles).
 - **SEO on every video (owner 6 Dec + 15 Dec):** `tools/seo_research.py` → seo.md. Title ≤ 60 chars, honest, searched phrase near the front. Description:
   line 1 hook as a statement + main keyword, line 2 twist teaser, then sources/credits; chapters on long videos (never "#1"-style labels:
