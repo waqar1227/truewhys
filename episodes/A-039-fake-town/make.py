@@ -514,6 +514,33 @@ S("L14", (0, 1), s_list, [(0.3, "page_flip", 0.4), ("list", "pencil_writing", 0.
   amb="amb_library", tr="cut")
 S("L15", (0, 1), s_stamp, [("not", "slap_table", 0.8)], cam=shakecam(1.55, (670, 1010), 0.25), tr="cut", music="none")
 S("L16", (0, 1), s_button, [], cam=button_cam, amb="amb_office", tr="cut", name="loop")
+
+def thumbnail(out):
+    """Custom Shorts thumbnail (owner 16 Nov / 3 Dec): Otis's extreme gasp, big, + the pen on the AGLOE dot + 2 words (not the title)."""
+    import cairocffi as cairo
+    from PIL import Image
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); g = G(surf)
+    c = g.c
+    c.set_matrix(g.base)
+    with g.at(W / 2, H / 2, 0, 1.5), g.at(-540, -1010):
+        plate(g, "office_bg")
+    with g.screen():
+        g.rect(0, 0, W, H, OXB_D, None, a=0.35)
+        # the map corner with the dot + pen, lower right
+        with g.at(830, 1500, -0.08, 0.9):
+            g.rc(0, 0, 520, 520, PAPER, INK, lw=10, r=14)
+            g.line("M-260 40 C-120 20 40 50 260 10", OCHRE, w=26)
+            g.line("M-40 -260 C-20 -100 10 60 -10 260", OCHRE, w=26)
+            g.circle(-25, 30, 30, OXB, INK, lw=6)
+            g.text("AGLOE", 110, -40, 70, OXB, stroke=None)
+        pen(g, 805, 1530, lift=60, s=1.25)
+        char2(g, "otis", 470, 2520, 1900, "gasp", "cheeks", "cheeks", t=None, view="front")
+        g.text("IT", W / 2, 200, 170, OCHRE, stroke=OXB_D, sw=34, depth=12, rot=-0.04)
+        g.text("BACKFIRED", W / 2, 380, 170, OCHRE, stroke=OXB_D, sw=34, depth=12, rot=-0.04)
+    im = Image.frombuffer("RGBA", (W, H), bytes(surf.get_data()), "raw", "BGRA", 0, 1).convert("RGB")
+    im.save(out, quality=92)
+    return out
+
 V.build()
 
 if __name__ == "__main__":
@@ -527,6 +554,9 @@ if __name__ == "__main__":
     elif cmd == "anim":
         V.load_env(); V.mix()
         V.render(str(EP / "animatic/animatic.mp4"), crf=26, preset="veryfast")
+    elif cmd == "thumb":
+        (EP / "final").mkdir(exist_ok=True)
+        thumbnail(str(EP / "final/thumb.jpg"))
     elif cmd == "render":
         V.load_env(); V.mix()
         (EP / "final").mkdir(exist_ok=True)
