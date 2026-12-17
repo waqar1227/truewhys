@@ -25,6 +25,7 @@ Tue 16 Feb FREE · Thu 18 NEW-10 · free: Sat 20 Feb 13:00, Fri 26 Feb 14:00 (L1
 NEW titles never start with "Why". NEW-5…10 topics: audit Part 8 backup list or the 9 Jan winner. Spare (made, not scheduled): L4-C3 caps, L4-C4 manholes.
 
 TASKS in order:
+000. Owner 17 Dec: archive finished sessions; run pending episodes one at a time: A-039 Fake Town (Tue 22 Dec, woken 17 Dec) → A-040 Candle (Thu 31 Dec) → A-041 Rat Tails (Tue 5 Jan). Then STOP until the owner says resume.
 00. 16 Dec diagnosis (research/2026-12-16_performance_diagnosis.md): first-second swipe is the bottleneck; magnet-style Wow lane retains 2x. NEW-5 (Thu 21 Jan) + NEW-6 (Thu 28 Jan) = Wow lane, Style R Blender physics, 10-20 s, phenomenon from frame 0.
 0. Studio upgrade P1 (docs/studio_research/IMPLEMENTATION_PLAN.md): WanGP I2V test kernel on Kaggle T4 ONLY when no episode render needs the GPU; record real results in BENCHMARK_RESULTS.md.
 1. NEW-1…NEW-4 started 7 Dec, each in its own session (briefs = audit Part 8): NEW-1 A-038 Ghost Army session_01BQj2DeDQJmjyVHga77mAQV (voice 8–9 Dec) ·

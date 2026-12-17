@@ -175,6 +175,8 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
   the episode folder, files a script names); scripts for deterministic work, AI for judgement; no polling loops (one background waiter per job);
   look at images only for the animatic/stills check and final QA via one small contact sheet; don't re-read, re-research or re-generate what is saved.
 - Models: normal model for scripts, research, voice, animatics, compose and QA; Sonnet for routine chores.
+- **Sessions (owner 17 Dec):** the production manager archives every TrueWhys session as soon as its job is done (archive_session), wakes
+  pending episode sessions one at a time (saves usage), and when all pending episodes are done it stops and waits until the owner says resume.
 
 ## Git
 - Commit and push to the session branch given in the session instructions (`git pull --rebase` first; other sessions share it). Never commit secrets.
