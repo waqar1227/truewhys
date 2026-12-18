@@ -500,6 +500,26 @@ S("L15", (0, 1), s_farm, [(0.2, "crickets", 0.35), ("farms", "rat_squeaks", 0.5)
 S("L16", (0, 1), s_horror3, [(0.12, "cloth_flap", 0.5), (0.3, "coins_handful", 0.4)], cam=shakecam(1.4, (540, 700), 0.15, amp=16, z1=1.7),
   amb="amb_office")
 S("L17", (0, 1), s_button, [(0.2, "rat_squeak", 0.35)], cam=cpush(1.2, 1.42, (540, 860), (540, 820)), music="curious/mischief_maker", name="loop")
+def thumbnail(out):
+    """Custom Shorts thumbnail: the official's extreme panic (big) + a smug tailless rat with a coin on the tail heap + 3 words (not the title)."""
+    import cairocffi as cairo
+    from PIL import Image
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); g = G(surf)
+    g.c.set_matrix(g.base)
+    with g.at(W / 2, H / 2, 0, 1.3), g.at(-540, -900):
+        plate(g, "official_bg")
+    with g.screen():
+        g.rect(0, 0, W, H, TAMA, None, a=0.3)
+        char2(g, "official", 540, 3350, 2900, "panic", "cheeks", "cheeks", t=None, view="front")
+        tail_pile(g, 560, 1900, 60, 1.9, seed=3)
+        rat_front(g, 760, 1880, 1.9, 0.4, expr="smug", pose="coin", k=1.0, tail=0)
+        g.text("THEY FARMED", W / 2, 170, 150, PINK, stroke=TAMA, sw=32, depth=12, rot=-0.04)
+        g.text("RATS", W / 2, 350, 190, CREAM, stroke=TAMA, sw=36, depth=12, rot=-0.04)
+    im = Image.frombuffer("RGBA", (W, H), bytes(surf.get_data()), "raw", "BGRA", 0, 1).convert("RGB")
+    im.save(out, quality=92)
+    return out
+
+
 V.build()
 
 if __name__ == "__main__":
@@ -513,7 +533,12 @@ if __name__ == "__main__":
     elif cmd == "anim":
         V.load_env(); V.mix()
         V.render(str(EP / "animatic/animatic.mp4"), crf=26, preset="veryfast")
+    elif cmd == "thumb":
+        (EP / "final").mkdir(exist_ok=True)
+        thumbnail(str(EP / "final/thumb.jpg"))
     elif cmd == "render":
+        import json as _json
+        (EP / "shots.json").write_text(_json.dumps(V.plan(), indent=1))
         V.load_env(); V.mix()
         (EP / "final").mkdir(exist_ok=True)
         V.render(str(EP / "final/A-041.mp4"))
