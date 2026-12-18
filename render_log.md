@@ -147,3 +147,4 @@
 - 18 Dec 04:45 UTC: CPU Cycles, Kaggle stuck (PM bypass): same plates.py job 1080x1920 128 spp on session CPU → renders/plates.
 - 18 Dec 08:33 UTC: 12/12 plates done on CPU Cycles (Kaggle stuck), 1080x1920 128 spp, ~78 min total; final compose started.
 - 18 Dec ~09:10 UTC: A-039 final composed (57.77 s, −14.8 LUFS), QA passed, uploaded L4bu3ZANZz0 private, publishAt 2027-01-14T13:00Z, SRT uploaded.
+- 18 Dec 08:39 UTC: a040 v1 had ended in ERROR (during the token outage). Dataset re-versioned (same scene) + kernel v2 pushed (T4, 64 spp + mblur, 423 frames). CPU bypass timing test of one 1080×1920 64-spp frame started.
