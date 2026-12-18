@@ -141,3 +141,4 @@
 - 17 Dec 02:06 UTC: a039 v2 pushed (dataset re-versioned, same 12 plates, Cycles 128 spp, T4) after the account fix; v1 had ended ERROR.
 - 17 Dec 04:00 UTC: a039 v2 still QUEUED after ~2 h; waiter restarted.
 - 18 Dec 01:06 UTC: a039 v2 still QUEUED (~23 h); PM told; quiet waiter relaunched.
+- 18 Dec 01:10 UTC: a039 v3 re-pushed (v2 stuck QUEUED 23 h; PM: no other kernel running). T4.
