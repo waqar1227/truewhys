@@ -13,7 +13,7 @@ out (one Short ≥ 10,000 views or 3 in one theme ≥ 5,000); decide L11 (Fri 26
 CALENDAR (UTC, verified with videos.list 7 Dec after the 8 audit moves):
 Tue 8 Dec A-035 paper moon (R, AI Yes) · Thu 10 A-030 Christmas lights (F) · Sat 12 A-036 knuckle (T) ·
 Tue 15 A-026 tongue pole (F) · Thu 17 A-022 padlock (R; owner-authorised move from Sat 26 Dec, 16 Dec) · FRI 18 Dec 14:00 L6 brain glitches · Sat 19 L6-C1 phantom buzz ·
-TUE 22 NEW-2 A-039 "The Fake Town That Trapped Its Own Mapmaker" (T; Kaggle a039 queued 8 Dec) · Thu 24 A-027 reindeer (F) · Sat 26 A-017 cloudy ice (R; moved from 16 Feb, owner OK 16 Dec) ·
+Tue 22 A-038 Ghost Army (T; moved from 14 Jan, 18 Dec: a039 Kaggle stuck) · Thu 24 A-027 reindeer (F) · Sat 26 A-017 cloudy ice (R; moved from 16 Feb, owner OK 16 Dec) ·
 Tue 29 A-031 ball drop (F) · THU 31 NEW-3 candle smoke (R objects, Kaggle by Sat 26 Dec) · FRI 1 Jan 14:00 L7 cats vs dogs · Sat 2 L7-C1 puppy eyes ·
 TUE 5 Jan NEW-4 A-041 "The Rats That Lost Their Tails On Purpose" (Hanoi 1902, T; replaced Pigeon missile 8 Dec) · Thu 7 L5-C2 spaghetti (F) · Sat 9 A-032 bubble wrap (F) ·
 Tue 12 A-019 ambulance (R) · Thu 14 NEW-1 A-038 Ghost Army WiDF-lHSmKc (T, uploaded + scheduled 16 Dec, AI No; moved from 17 Dec, owner OK 16 Dec) · FRI 15 Jan 14:00 L8 inventions · Sat 16 L8-C1 microwave candy ·
