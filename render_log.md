@@ -144,3 +144,4 @@
 - 18 Dec 01:10 UTC: a039 v3 re-pushed (v2 stuck QUEUED 23 h; PM: no other kernel running). T4.
 - 18 Dec 04:14 UTC: a039 v3 still QUEUED after 3 h; PM told (slot move).
 - 18 Dec 04:16 UTC: PM moved A-039 to Thu 14 Jan 2027 13:00 UTC; publishAt updated.
+- 18 Dec 04:45 UTC: CPU Cycles, Kaggle stuck (PM bypass): same plates.py job 1080x1920 128 spp on session CPU → renders/plates.
