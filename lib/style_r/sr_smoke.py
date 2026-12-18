@@ -114,9 +114,9 @@ def smoke_material(ev, color="#F2EEE6", dens=900.0, ems=260.0):
     wu = b.mul(w, b.add(1.0, b.mul(h, 1.6)))                     # wide across the sheet higher up ...
     wv = b.mul(w, b.sub(1.0, b.mul(h, 0.55)))                    # ... and thin through it
     g = b.m("EXPONENT", b.mul(b.add(b.div(b.mul(ua, ua), b.mul(wu, wu)), b.div(b.mul(va, va), b.mul(wv, wv))), -1.0))
-    fine = b.noise(adv, w=b.mul(T, 0.5), scale=520.0, detail=2.0, rough=0.6, dim="4D")
+    fine = b.noise(adv, w=b.mul(T, 0.5), scale=150.0, detail=1.0, rough=0.4, dim="4D")       # soft density variation (a finer one reads as grain)
     body = b.mul(g, b.pw(b.div(0.0009, w), 0.9))
-    body = b.mul(body, b.pw(b.add(0.25, b.mul(fine, 1.2)), 2.0))          # streaky, sheet-like density
+    body = b.mul(body, b.add(0.55, b.mul(fine, 0.9)))
     body = b.mul(body, b.ramp(z, 0.25, 0.15))                    # thins out near the top of the box
     body = b.mul(body, b.ramp(z, 0.0, 0.0015))
     body = b.mul(body, b.add(0.30, b.mul(b.ramp(z, 0.004, 0.03), 0.70)))
