@@ -16,7 +16,7 @@ Tue 15 A-026 tongue pole (F) · Thu 17 A-022 padlock (R; owner-authorised move f
 Tue 22 A-038 Ghost Army (T; moved from 14 Jan, 18 Dec: a039 Kaggle stuck) · Thu 24 A-027 reindeer (F) · Sat 26 A-017 cloudy ice (R; moved from 16 Feb, owner OK 16 Dec) ·
 Tue 29 A-031 ball drop (F) · THU 31 NEW-3 candle smoke (R objects, Kaggle by Sat 26 Dec) · FRI 1 Jan 14:00 L7 cats vs dogs · Sat 2 L7-C1 puppy eyes ·
 TUE 5 Jan NEW-4 A-041 "The Rats That Lost Their Tails On Purpose" (Hanoi 1902, T; replaced Pigeon missile 8 Dec) · Thu 7 L5-C2 spaghetti (F) · Sat 9 A-032 bubble wrap (F) ·
-Tue 12 A-019 ambulance (R) · Thu 14 NEW-1 A-038 Ghost Army WiDF-lHSmKc (T, uploaded + scheduled 16 Dec, AI No; moved from 17 Dec, owner OK 16 Dec) · FRI 15 Jan 14:00 L8 inventions · Sat 16 L8-C1 microwave candy ·
+Tue 12 A-019 ambulance (R) · Thu 14 NEW-2 A-039 Fake Town (T; render stuck on Kaggle 17–18 Dec, everything else ready) · FRI 15 Jan 14:00 L8 inventions · Sat 16 L8-C1 microwave candy ·
 Tue 19 A-033 plane ashtray (R, AI Yes) · Thu 21 NEW-6 · Sat 23 L4-C2 stop signs (F) ·
 Tue 26 A-024 microwave mesh (R) · Thu 28 NEW-7 (R or F, not T) · FRI 29 Jan 14:00 L9 flight secrets (T) · Sat 30 L9-C1 mask first (T) ·
 Tue 2 Feb A-023 foot asleep (F) · Thu 4 NEW-8 (T or R) · Sat 6 A-034 bell (F) ·
@@ -25,7 +25,7 @@ Tue 16 Feb FREE · Thu 18 NEW-10 · free: Sat 20 Feb 13:00, Fri 26 Feb 14:00 (L1
 NEW titles never start with "Why". NEW-5…10 topics: audit Part 8 backup list or the 9 Jan winner. Spare (made, not scheduled): L4-C3 caps, L4-C4 manholes.
 
 TASKS in order:
-000. Owner 17 Dec: archive finished sessions; run pending episodes one at a time: A-039 Fake Town (Tue 22 Dec, woken 17 Dec) → A-040 Candle (Thu 31 Dec) → A-041 Rat Tails (Tue 5 Jan). Then STOP until the owner says resume.
+000. Owner 17 Dec: archive finished sessions; run pending episodes one at a time: A-039 Fake Town (now Thu 14 Jan; waiting for Kaggle) → A-040 Candle (Thu 31 Dec) → A-041 Rat Tails (Tue 5 Jan). Then STOP until the owner says resume.
 00. 16 Dec diagnosis (research/2026-12-16_performance_diagnosis.md): first-second swipe is the bottleneck; magnet-style Wow lane retains 2x. NEW-5 (Thu 21 Jan) + NEW-6 (Thu 28 Jan) = Wow lane, Style R Blender physics, 10-20 s, phenomenon from frame 0.
 0. Studio upgrade P1 (docs/studio_research/IMPLEMENTATION_PLAN.md): WanGP I2V test kernel on Kaggle T4 ONLY when no episode render needs the GPU; record real results in BENCHMARK_RESULTS.md.
 1. NEW-1…NEW-4 started 7 Dec, each in its own session (briefs = audit Part 8): NEW-1 A-038 Ghost Army session_01BQj2DeDQJmjyVHga77mAQV (voice 8–9 Dec) ·
