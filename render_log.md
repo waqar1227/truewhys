@@ -140,3 +140,4 @@
 - 16 Dec 07:01 UTC: a038 v2 (P100) never started (Kaggle token outage 9–16 Dec, status ERROR); v3 pushed on T4 16 Dec after the new token → COMPLETE, 20/20 plates (9 sets 1080×1920 + 11 dummy cut-outs RGBA), Cycles 128 spp, 2×T4, wall 2.4 min → episodes/A-038-ghost-army/renders/plates (not in git).
 - 17 Dec 02:06 UTC: a039 v2 pushed (dataset re-versioned, same 12 plates, Cycles 128 spp, T4) after the account fix; v1 had ended ERROR.
 - 17 Dec 04:00 UTC: a039 v2 still QUEUED after ~2 h; waiter restarted.
+- 18 Dec 01:06 UTC: a039 v2 still QUEUED (~23 h); PM told; quiet waiter relaunched.
