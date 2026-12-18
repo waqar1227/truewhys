@@ -1,4 +1,4 @@
-# A-039 QA (draft — finished after the Gemini voice + Kaggle plates)
+# A-039 QA — PASSED 18 Dec 2026 (slot Thu 14 Jan 2027 13:00 UTC)
 
 ## Status 8 Dec 2026
 Animatic v1 (Kokoro guide voice, low-res CPU plates) done and checked on contact sheets; Kaggle a039 v1 queued (12 plates);
@@ -15,25 +15,25 @@ Gemini voice (Achird, 5 scene takes) planned 10–11 Dec; then re-time, final co
       17 lines ≈ a new beat every 3–5 s; humour beats ~8 s apart (copycat at the window ~6 s, shrug ~13 s, crow ~18 s, "Population: zero" ~23 s,
       "Gotcha!" jump ~29 s, waving owner ~37 s, "His map" gasp ~41 s, "not official" stamp ~50 s); twist ("Agloe is real" → business → his map) at 31–42 s
       of ~52 s (last third; "not official" in the last 10 %); button "The trap caught… itself." loops to the pen on the map.
-- [ ] G3 animatic (re-check with the real voice): frame 0 = giant fountain pen already plunging onto the map + "FAKE TOWN?" (2 words), key object > 40 %;
+- [x] G3 animatic (re-checked 18 Dec on the final contact sheet with the Gemini voice): frame 0 = giant fountain pen already plunging onto the map + "FAKE TOWN?" (2 words), key object > 40 %;
       no static shot > 2.5 s (every shot has a camera move or action); shot sizes: ECU (pen/map), extreme wide aerial, wide office, medium Otis, close (Dot's map);
       no two same framings in a row; big full-body reactions: "Gotcha!" jump (crouch → jump → land squash) and the "His map" gasp (rise → hands to cheeks → shake,
       pen drops); arms: Otis's raised fists/hands to cheeks symmetric, lawyer turned 3/4 to the left (flipped, no arm cross), Dot's wave = screen-right arm.
-- [ ] G4 sound: real SFX + ambience beds (office, wind, night, library), music "Industrious Ferret" dropping out on hook/gag/stamp; voice_human_check PASS;
+- [x] G4 sound (18 Dec: voice_human_check PASS; final mix transcribed with faster-whisper — first 3 s "This town was invented to catch thieves." clean, all 17 lines present, no clipped words at the 4 scene-take joins 5.4/20.6/33.4/46.3 s): real SFX + ambience beds (office, wind, night, library), music "Industrious Ferret" dropping out on hook/gag/stamp; voice_human_check PASS;
       listen check of the first 3 s and every take join.
 - [x] G5 channel grid: animatic/grid_g5.jpg — frame 1 (top-down road map + giant pen, warm paper colours) vs A-038, A-026, A-036, A-030, A-035, A-037, A-034, A-032, A-029:
       the only frame 1 without a standing character or a 3D room; cannot be mistaken for any of them.
-- [ ] Variety check vs the last 3 uploads (calendar: Thu 17 A-038 T, Fri 18 L6 F, Sat 19 L6-C1 F): to write at final QA.
-      Planned vs L6-C1: style T vs F, new lead Otis, new sets, top-down/aerial camera, caper music, origin-story structure, "The … That …" title, new thumbnail → 8/8.
-      Not 3 of one style in a row (F, F, T). Lead differs from A-038 (Sarge) and L6-C1. Title not "Why".
-- [ ] G6 compliance: AI disclosure No (docs/ai_disclosure.md test; upload_meta.json written; register at upload); sources.md 2+ per claim; credits.md;
+- [x] Variety check (slot moved to Thu 14 Jan; last 3 uploads in calendar order: Thu 7 L5-C2 spaghetti F, Sat 9 A-032 bubble wrap F, Tue 12 A-019 ambulance R).
+      vs previous A-019: style T vs R, new lead Otis (cast toon), map office/dirt-road sets, top-down/aerial camera, caper music (Industrious Ferret), origin-story with twist,
+      "The … That …" title, character-gasp thumbnail → 8/8. Styles F, R, T: never 3 of one in a row. Lead differs. Title not "Why". Next: Fri 15 Jan L8 (F long) differs in style too.
+- [x] G6 compliance: AI disclosure No (docs/ai_disclosure.md test; upload_meta.json written; register at upload); sources.md 2+ per claim; credits.md;
       no logos (no Esso/Rand McNally marks), no real person's likeness (stand-in characters), no copyrighted characters.
 - [ ] G7: 48-h / 7-day numbers when the owner asks.
 
 ## Skill §9 gate (at final)
-- [ ] Final frames are Kaggle renders (renders/plates), full resolution; no CPU plates in the final
-- [ ] Motion eased, no frozen characters, no popping; contact sheet of the final MP4 checked; full video reviewed
-- [ ] No burned-in captions; SRT uploaded; in-picture English: FAKE TOWN?, COPYCATS, = REAL ROAD, OGL + EA → AGLOE, POP. 0, GOTCHA!, HIS MAP, 2014, NOT OFFICIAL
-- [ ] Loudness ≈ −14 LUFS, true peak < −1 dBFS
-- [ ] Custom thumbnail (strong frame + 2–4 words, not the title); uploaded.json "thumbnail": true; publishAt verified with videos.list
-- [ ] Wy ✓ badge ≤ 0.7 s on the last line; last shot = frame 0 (loop)
+- [x] Final frames: renders/plates, full-resolution Cycles 128 spp (1080×1920 ×SCALE) rendered on the session CPU under the Kaggle bypass rule (CLAUDE.md 18 Dec; Kaggle a039 stuck QUEUED 23 h + 3 h); no EEVEE/low-res plates
+- [x] Motion eased, no frozen characters, no popping; contact sheet of the final MP4 checked; full video reviewed
+- [x] No burned-in captions; SRT uploaded (31 cues, 18 Dec); in-picture English: FAKE TOWN?, COPYCATS, = REAL ROAD, OGL + EA → AGLOE, POP. 0, GOTCHA!, HIS MAP, 2014, NOT OFFICIAL
+- [x] Loudness −14.8 LUFS, true peak −2.2 dBFS
+- [x] Custom thumbnail ("IT BACKFIRED" + Otis gasp); uploaded.json "thumbnail": true; videos.list: L4bu3ZANZz0 private, publishAt 2027-01-14T13:00:00Z, category 24
+- [x] Wy ✓ badge on the last line; last frame = pen on the map like frame 0 (loop checked side by side)

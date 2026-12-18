@@ -146,3 +146,4 @@
 - 18 Dec 04:16 UTC: PM moved A-039 to Thu 14 Jan 2027 13:00 UTC; publishAt updated.
 - 18 Dec 04:45 UTC: CPU Cycles, Kaggle stuck (PM bypass): same plates.py job 1080x1920 128 spp on session CPU → renders/plates.
 - 18 Dec 08:33 UTC: 12/12 plates done on CPU Cycles (Kaggle stuck), 1080x1920 128 spp, ~78 min total; final compose started.
+- 18 Dec ~09:10 UTC: A-039 final composed (57.77 s, −14.8 LUFS), QA passed, uploaded L4bu3ZANZz0 private, publishAt 2027-01-14T13:00Z, SRT uploaded.

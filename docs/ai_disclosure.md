@@ -105,6 +105,7 @@ Unsure → **Yes** (disclosing never hurts reach or money; a missing disclosure 
 | WrvjIFGQsoU | B-010-pitch-drop C1 | He Waited 52 Years to See One Drop Fall 💧 | F | **No** (cut Short of L10, flat 2D; generic TTS; real music) |
 | Q2e9foBEd98 | A-037-magnet-pipe | This Magnet Falls in Slow Motion Through a Copper Pipe 🧲 | R | **Yes** (photoreal 3D render of a real physics experiment, could be taken for real footage; unsure → Yes) |
 | WiDF-lHSmKc | A-038-ghost-army | The Fake Army That Lifted Tanks With Their Hands 🎈 | T | **No** (clearly stylised toon sets + 2D cartoon cast; real soldier not drawn or named; generic TTS; real-instrument music) |
+| L4bu3ZANZz0 | A-039-fake-town | The Fake Town That Trapped Its Own Mapmaker 🗺️ | T | **No** (clearly stylised toon sets + 2D cartoon cast; real mapmakers not drawn or named; generic TTS; real-instrument music) |
 
 ## Second check, 19 Nov 2026 (owner: "double check ... I just not want any trouble")
 - Re-read YouTube Help 14328491 + "How this content was made" 15447836: no 2026 change; disclosure is for content that **seems realistic**;

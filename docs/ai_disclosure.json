@@ -636,5 +636,13 @@
   "synthetic": false,
   "reason": "No by the docs/ai_disclosure.md test: clearly stylised toon sets and cartoon characters, no photoreal people/places/events, the real soldier is not drawn or named on screen, no real footage, generic prebuilt TTS (Puck), real-instrument CC BY music.",
   "decided": "2026-12-16"
+ },
+ "L4bu3ZANZz0": {
+  "episode": "A-039",
+  "title": "The Fake Town That Trapped Its Own Mapmaker 🗺️",
+  "style": "T: 3D toon sets (Cycles, CPU under the Kaggle bypass) + 2D cartoon cast",
+  "synthetic": false,
+  "reason": "No by the docs/ai_disclosure.md test: clearly stylised toon sets and cartoon characters, no photoreal people/places/events, the real mapmakers are not drawn or named on screen (stand-in characters), no real footage, generic prebuilt TTS (Achird), real-instrument CC BY music.",
+  "decided": "2026-12-18"
  }
 }
