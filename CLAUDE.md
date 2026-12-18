@@ -61,7 +61,9 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
   quiet last resort. Engine: lib/audio.py real mode, library/index.md "Audio — REAL SOUND".
 
 ## Styles and rendering
-- **Style T (toon 3D):** original cast in real 3D toon sets. Final frames render on Kaggle GPU; here only previews/stills. Never ship a CPU render as final.
+- **Style T (toon 3D):** original cast in real 3D toon sets. Final frames render on Kaggle GPU. **Kaggle bypass (18 Dec, tested):** if a Kaggle job is
+  stuck QUEUED > 6 h, render the SAME Cycles job (same samples/resolution, no --gpu) on the session CPU: identical quality, ~10 min per
+  1080×1920 128-spp still on 4 cores (A-039 office_bg 587 s). Never ship EEVEE/low-sample previews as final.
 - **Style F (flat 2D):** code-drawn flat vector animation, CPU-rendered here, allowed as final (docs/fable_sprint.md).
 - **Style R (realistic 3D, Kaggle):** objects and environments (the magnet Short is the model). No R humans on plain backdrops. If people are
   needed: stylised Blender/MPFB 2, Sketchfab CC0/CC-BY, or CC0 packs (Quaternius). **No Mixamo.**
