@@ -136,6 +136,10 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
 - **TubeLab: free tools only** (get_channel, get_channel_videos, get_channel_shorts, get_video, get_video_transcript, get_video_comments,
   get_credits_balance). Never search_outliers / search_channels / search_related_* / search_trending_formats / search_sponsors / analyze_niche
   unless get_credits_balance shows credits.
+- **youtube-agent skills (MIT, github.com/Jakeschincariol/youtube-agent-skill, installed 19 Dec in .claude/skills/yt-*):** write-only helpers, never
+  publish. Use as EXTRA checks, our rules win on conflict: `yt-script/hookscore.py` to score 5 hook options per video (our G2 rule: line 1 ≤ 9
+  spoken words, ignore its 9–24-word band for Shorts); `yt-package/title.py` to lint title+thumbnail text; `yt-chapters/chapters.py` for long-video
+  chapters; `yt-retention/retention.py` on Studio retention exports; `yt-viral` for outlier research. Voice = our narrator persona, not its voice.md.
 - **Social Media Skills plugin:** free writing guides (youtube-publishing-and-metadata, youtube-long-form, youtube-shorts, hook-writer,
   thumbnail-design, social-seo, hashtag-strategy, content-research-and-sourcing); ignore their WoopSocial publishing steps. Descript only if a
   transcript/caption job really needs it and the free allowance covers it.
