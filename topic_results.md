@@ -20,6 +20,7 @@ CTR/impressions: only from Studio numbers the owner pastes.
 | scheduled | A-008 | (scheduled) | A standalone | 9 Science | F | The … That … | - | - | 71.1 | 53.8 | - | - |
 | scheduled | A-038 NEW-1 | (scheduled) | A standalone (Story lane) | 1 History | T | The … That … | - | - | - | - | - | - |
 | scheduled | A-039 NEW-2 | (scheduled) | A standalone (Story lane) | 1 History | T | The … That … | - | - | - | - | - | - |
+| scheduled | A-041 NEW-4 | (scheduled) | A standalone (Story lane) | 1 History | T | The … That … | - | - | - | - | - | - |
 | scheduled | B-001 C | (scheduled) | C cut | 1 History | T | The … That … | - | - | 40.0 | 61.9 | - | - |
 | scheduled | B-001 C | (scheduled) | C cut | 1 History | T | The … That … | - | - | 62.7 | 68.8 | - | - |
 | scheduled | B-001 C | (scheduled) | C cut | 1 History | T | The … Who … | - | - | 41.0 | 53.1 | - | - |

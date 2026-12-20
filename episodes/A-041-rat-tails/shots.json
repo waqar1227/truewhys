@@ -1,0 +1,528 @@
+{
+ "fps": 30,
+ "resolution": [
+  1080,
+  1920
+ ],
+ "style": "F",
+ "episode": "A-041",
+ "duration": 59.06666666666667,
+ "shots": [
+  {
+   "id": "A-041_00",
+   "kind": "3d",
+   "start": 0.0,
+   "dur": 3.7,
+   "line": "H1",
+   "line_start": 0.07,
+   "sfx": [
+    [
+     0.03243243243243243,
+     "stamp",
+     0.9
+    ],
+    [
+     0.03243243243243243,
+     "slap_table",
+     0.5
+    ],
+    [
+     0.08108108108108107,
+     "rat_squeak",
+     0.5
+    ],
+    [
+     0.27027027027027023,
+     "cloth_rustle",
+     0.3
+    ]
+   ],
+   "music": "none",
+   "amb": "amb_office"
+  },
+  {
+   "id": "A-041_01",
+   "kind": "3d",
+   "start": 3.7,
+   "dur": 2.2666666666666666,
+   "line": "L01",
+   "line_start": 3.7,
+   "sfx": [
+    [
+     0.11029411764705882,
+     "coin_drop",
+     0.45
+    ],
+    [
+     0.2647058823529412,
+     "rat_squeak",
+     0.3
+    ]
+   ],
+   "music": "curious/mischief_maker",
+   "amb": "amb_street"
+  },
+  {
+   "id": "A-041_02",
+   "kind": "3d",
+   "start": 5.966666666666667,
+   "dur": 2.166666666666666,
+   "line": "L02",
+   "line_start": 5.97,
+   "sfx": [
+    [
+     0.04615384615384617,
+     "stamp",
+     0.5
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_03",
+   "kind": "3d",
+   "start": 8.133333333333333,
+   "dur": 2.8000000000000007,
+   "line": "L02",
+   "line_start": 5.97,
+   "sfx": [
+    [
+     0.14285714285714282,
+     "rat_squeaks",
+     0.35
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_04",
+   "kind": "3d",
+   "start": 10.933333333333334,
+   "dur": 3.533333333333333,
+   "line": "L03",
+   "line_start": 10.93,
+   "sfx": [
+    [
+     0.014150943396226417,
+     "drip",
+     0.4
+    ],
+    [
+     0.6754716981132071,
+     "rat_squeaks",
+     0.45
+    ]
+   ],
+   "music": null,
+   "amb": "amb_sewer"
+  },
+  {
+   "id": "A-041_05",
+   "kind": "3d",
+   "start": 14.466666666666667,
+   "dur": 1.166666666666666,
+   "line": "L04",
+   "line_start": 14.46,
+   "sfx": [
+    [
+     0.08571428571428576,
+     "chair_creak",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": "amb_office"
+  },
+  {
+   "id": "A-041_06",
+   "kind": "3d",
+   "start": 15.633333333333333,
+   "dur": 1.4666666666666686,
+   "line": "L04",
+   "line_start": 14.46,
+   "sfx": [
+    [
+     0.0681818181818181,
+     "steps_run",
+     0.4
+    ],
+    [
+     0.20454545454545428,
+     "rat_squeaks",
+     0.5
+    ],
+    [
+     0.1363636363636362,
+     "splash",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": "amb_sewer"
+  },
+  {
+   "id": "A-041_07",
+   "kind": "3d",
+   "start": 17.1,
+   "dur": 3.5333333333333314,
+   "line": "L05",
+   "line_start": 17.09,
+   "sfx": [
+    [
+     0.042452830188679264,
+     "page_flip",
+     0.3
+    ],
+    [
+     0.7783018867924523,
+     "stamp",
+     0.5
+    ]
+   ],
+   "music": null,
+   "amb": "amb_office"
+  },
+  {
+   "id": "A-041_08",
+   "kind": "3d",
+   "start": 20.633333333333333,
+   "dur": 3.633333333333333,
+   "line": "L06",
+   "line_start": 20.62,
+   "sfx": [
+    [
+     0.709174311926605,
+     "finger_snap",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_09",
+   "kind": "3d",
+   "start": 24.266666666666666,
+   "dur": 2.6999999999999993,
+   "line": "L07",
+   "line_start": 24.25,
+   "sfx": [
+    [
+     0.08518518518518521,
+     "stamp",
+     0.8
+    ],
+    [
+     0.7456790123456787,
+     "coins_handful",
+     0.45
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_10",
+   "kind": "3d",
+   "start": 26.966666666666665,
+   "dur": 2.5,
+   "line": "L08",
+   "line_start": 26.97,
+   "sfx": [
+    [
+     0.08,
+     "cloth_rustle",
+     0.3
+    ],
+    [
+     0.561333333333333,
+     "rubber_squeak",
+     0.2
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_11",
+   "kind": "3d",
+   "start": 29.466666666666665,
+   "dur": 1.5,
+   "line": "L08",
+   "line_start": 26.97,
+   "sfx": [
+    [
+     0.25333333333333335,
+     "impact_soft",
+     0.5
+    ],
+    [
+     0.3,
+     "rat_squeak",
+     0.45
+    ],
+    [
+     0.3333333333333333,
+     "paper_rustle",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_12",
+   "kind": "3d",
+   "start": 30.966666666666665,
+   "dur": 2.0666666666666664,
+   "line": "L09",
+   "line_start": 30.97,
+   "sfx": [
+    [
+     0.09677419354838711,
+     "stamp",
+     0.45
+    ],
+    [
+     0.3145161290322581,
+     "stamp",
+     0.45
+    ],
+    [
+     0.14516129032258066,
+     "paper_rustle",
+     0.35
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_13",
+   "kind": "3d",
+   "start": 33.03333333333333,
+   "dur": 1.0,
+   "line": "L09",
+   "line_start": 30.97,
+   "sfx": [
+    [
+     0.14,
+     "hand_clap",
+     0.4
+    ],
+    [
+     0.25,
+     "coins_handful",
+     0.5
+    ],
+    [
+     0.8,
+     "wood_thud",
+     0.45
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_14",
+   "kind": "3d",
+   "start": 34.03333333333333,
+   "dur": 3.7333333333333343,
+   "line": "L11",
+   "line_start": 34.02,
+   "sfx": [
+    [
+     0.1339285714285714,
+     "rat_squeak",
+     0.25
+    ]
+   ],
+   "music": "none",
+   "amb": "amb_street"
+  },
+  {
+   "id": "A-041_15",
+   "kind": "3d",
+   "start": 37.766666666666666,
+   "dur": 1.9333333333333371,
+   "line": "L12",
+   "line_start": 37.78,
+   "sfx": [
+    [
+     0.03275862068965104,
+     "rat_squeak",
+     0.4
+    ],
+    [
+     0.632758620689648,
+     "rat_squeaks",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_16",
+   "kind": "3d",
+   "start": 39.7,
+   "dur": 1.3333333333333286,
+   "line": "L12",
+   "line_start": 37.78,
+   "sfx": [
+    [
+     0.07500000000000027,
+     "cloth_flap",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": "amb_office"
+  },
+  {
+   "id": "A-041_17",
+   "kind": "3d",
+   "start": 41.03333333333333,
+   "dur": 3.2333333333333343,
+   "line": "L13",
+   "line_start": 41.03,
+   "sfx": [
+    [
+     0.030927835051546386,
+     "crate_wood",
+     0.4
+    ],
+    [
+     0.5680412371133995,
+     "pop_cork",
+     0.45
+    ]
+   ],
+   "music": "curious/mischief_maker",
+   "amb": "amb_street"
+  },
+  {
+   "id": "A-041_18",
+   "kind": "3d",
+   "start": 44.266666666666666,
+   "dur": 1.8999999999999986,
+   "line": "L13",
+   "line_start": 41.03,
+   "sfx": [
+    [
+     0.10526315789473693,
+     "rat_squeak",
+     0.35
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_19",
+   "kind": "3d",
+   "start": 46.166666666666664,
+   "dur": 1.7000000000000028,
+   "line": "L14",
+   "line_start": 46.16,
+   "sfx": [
+    [
+     0.11764705882352922,
+     "coins_handful",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": null
+  },
+  {
+   "id": "A-041_20",
+   "kind": "3d",
+   "start": 47.86666666666667,
+   "dur": 1.93333333333333,
+   "line": "L14",
+   "line_start": 46.16,
+   "sfx": [
+    [
+     0.767241379310343,
+     "rat_squeaks",
+     0.5
+    ],
+    [
+     0.05172413793103457,
+     "drip",
+     0.3
+    ]
+   ],
+   "music": null,
+   "amb": "amb_sewer"
+  },
+  {
+   "id": "A-041_21",
+   "kind": "3d",
+   "start": 49.8,
+   "dur": 3.2333333333333343,
+   "line": "L15",
+   "line_start": 49.8,
+   "sfx": [
+    [
+     0.06185567010309277,
+     "crickets",
+     0.35
+    ],
+    [
+     0.4855670103092783,
+     "rat_squeaks",
+     0.5
+    ]
+   ],
+   "music": "none",
+   "amb": "amb_countryside"
+  },
+  {
+   "id": "A-041_22",
+   "kind": "3d",
+   "start": 53.03333333333333,
+   "dur": 3.3000000000000043,
+   "line": "L16",
+   "line_start": 53.03,
+   "sfx": [
+    [
+     0.03636363636363631,
+     "cloth_flap",
+     0.5
+    ],
+    [
+     0.09090909090909079,
+     "coins_handful",
+     0.4
+    ]
+   ],
+   "music": null,
+   "amb": "amb_office"
+  },
+  {
+   "id": "A-041_23",
+   "kind": "3d",
+   "start": 56.333333333333336,
+   "dur": 2.7333333333333343,
+   "line": "L17",
+   "line_start": 56.32,
+   "sfx": [
+    [
+     0.07317073170731705,
+     "rat_squeak",
+     0.35
+    ]
+   ],
+   "music": "curious/mischief_maker",
+   "amb": null
+  }
+ ],
+ "music": "curious/mischief_maker",
+ "amb": "amb_office",
+ "music_changes": true
+}
