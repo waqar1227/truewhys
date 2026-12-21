@@ -1,6 +1,7 @@
 # STATUS (read the NEXT list first)
 
 ## NEXT (keep this list short; heartbeat does only these)
+PM 21 Dec 06:06 UTC (manager session_01BQj2DckwZ4MvmS8fQ7c8Tu, on Default env: no Kaggle/YouTube access here): A-040 Candle moved to a FRESH session session_01BQj2DcLUeUGd6Zskasbnm9 (Truewhys env; old one archived at ~497k tokens). It checks Kaggle a040, CPU-renders if still QUEUED, uploads for Thu 31 Dec (or reports by Wed 30 Dec 12:00 UTC to move the slot), and checks/posts the B-006 pinned comment. Character-upgrade test waits (2-session cap: Candle + EconFable EF006 running).
 KAGGLE FIXED 16 Dec (PM session_01BQj2Det4V2YirRAq2pxwwF): owner re-saved the token via the secure form; api.kaggle.com auth OK. Old kernels a038/a039/a040 ended ERROR; all 4 episode sessions told to re-push in slot order (a038, a039 first; max 2 GPU). NEW-1 Ghost Army lost Thu 17 (owner chose a backlog Short): finish render+QA, upload for Thu 14 Jan 13:00 UTC (owner OK 16 Dec; NEW-5…10 shift one Thursday later). Sat 26 Dec = A-017. 15 Dec research audit: research/2026-12-15_research_audit.md.
 Read only: this list, CLAUDE.md, and the files a task names. Plan source: docs/audit/2026-12-07_growth_audit.md (Parts 6–11) + docs/audit/2026-12-07_schedule.json.
 Old NEXT list (stale, history only): docs/status_archive_2026-12-07.md.
@@ -29,7 +30,7 @@ TASKS in order:
 00. 16 Dec diagnosis (research/2026-12-16_performance_diagnosis.md): first-second swipe is the bottleneck; magnet-style Wow lane retains 2x. NEW-5 (Thu 21 Jan) + NEW-6 (Thu 28 Jan) = Wow lane, Style R Blender physics, 10-20 s, phenomenon from frame 0.
 0. Studio upgrade P1 (docs/studio_research/IMPLEMENTATION_PLAN.md): WanGP I2V test kernel on Kaggle T4 ONLY when no episode render needs the GPU; record real results in BENCHMARK_RESULTS.md.
 1. NEW-1…NEW-4 started 7 Dec, each in its own session (briefs = audit Part 8): NEW-1 A-038 Ghost Army session_01BQj2DeDQJmjyVHga77mAQV (voice 8–9 Dec) ·
-   NEW-2 A-039 Fake Town session_01BQj2DccUa7jCnUJFdpPUv8 (voice 10–11 Dec) · NEW-3 A-040 candle session_01BQj2DdVoG2sUfJHH6MZosh (voice 12 Dec, Kaggle by 26 Dec) ·
+   NEW-2 A-039 Fake Town session_01BQj2DccUa7jCnUJFdpPUv8 (voice 10–11 Dec) · NEW-3 A-040 candle session_01BQj2DcLUeUGd6Zskasbnm9 (was …DdVoG2…; voice 12 Dec) ·
    NEW-4 A-041 Rat Bounty session_01BQj2DcePAah8SWme4ixtNG (voice 13–14 Dec+; the Pigeon session was blocked by the safety filter and archived 8 Dec). Each reports to this production session when uploaded.
 2. Measurement: 48-h checks (stayed %, rel. retention 10 %, avg % viewed, likes/view, shares → topic_results.md, one lesson line):
    A-037 magnet 8–9 Dec (judge by stayed %, not views; 7 Dec: 2,851 views, 8 likes = 0.28 %, analytics not in yet) · A-036 14 Dec · A-035 10 Dec · then every new upload 2 days after it goes public.
