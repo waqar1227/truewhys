@@ -68,6 +68,11 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
 - **Style R (realistic 3D, Kaggle):** objects and environments (the magnet Short is the model). No R humans on plain backdrops. If people are
   needed: stylised Blender/MPFB 2, Sketchfab CC0/CC-BY, or CC0 packs (Quaternius). **No Mixamo.**
 - Cast v2.1 (approved 15 Nov): library/cast/cast_v2_sheet.jpg, lib/cast2.py; acting packs (extreme expressions, dynamic poses, turns) for new leads.
+- **Character upgrade (owner 21 Dec, fixes the stiff-character problem):** Style R people: free Standard Quaternius Universal Animation Library
+  (45 CC0 animations) on the MPFB 2 rig instead of hand-set bone poses; CMU Graphics Lab motion capture (BVH) for falls/reactions ONLY after
+  confirming its terms on CMU's site. Cast v2 + Style F acting: cinetic `skills/cinetic/references/motion/camera.md` sections 1, 2, 4 only
+  (github.com/Leonxlnx/cinetic, MIT) and EconFable's cast README (anamizhere/econ, studio/src/lib/cast/README.md) for gesture, reach and walk
+  keyframes: rebuild the ideas in Python, never copy EconFable's look. Test on one shot of a FUTURE episode; never touch scheduled videos.
 - Kaggle (account **anam318**; `/opt/c3d/bin/python tools/kaggle_px.py`, token proxy-injected): private dataset `anam318/truewhys-ep-<id>` +
   private GPU kernel `truewhys-render-<id>` (`is_private`, `enable_gpu`, `enable_internet`, dataset source), `kaggle kernels push -p <dir>
   --accelerator NvidiaTeslaT4`; copy the latest `notebooks/kaggle_jobs/<ep>/`. One background waiter, then `kaggle kernels output` into
@@ -183,6 +188,11 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
   the episode folder, files a script names); scripts for deterministic work, AI for judgement; no polling loops (one background waiter per job);
   look at images only for the animatic/stills check and final QA via one small contact sheet; don't re-read, re-research or re-generate what is saved.
 - Models: normal model for scripts, research, voice, animatics, compose and QA; Sonnet for routine chores.
+- **Usage rules (owner 21 Dec, binding, never cut quality):** (1) max 2 production sessions at once across all 5 channels; TrueWhys production
+  block 06:00–11:00 UTC (shared with Talent Source); outside it only background renders, scheduled uploads, one daily check. (2) one fresh session
+  per video, archive once scheduled; restart any session (manager too) with a handover past ~150k tokens. (3) quality gate on script + rough
+  animatic before full render. (4) read little (grep, line ranges); frames only as one contact sheet, max twice per video. (5) background
+  renders, one wait, no polling; re-render only what changed. (6) Sonnet for routine chores. (7) max one scheduled wake-up a day.
 - **Sessions (owner 17 Dec):** the production manager archives every TrueWhys session as soon as its job is done (archive_session), wakes
   pending episode sessions one at a time (saves usage), and when all pending episodes are done it stops and waits until the owner says resume.
 
