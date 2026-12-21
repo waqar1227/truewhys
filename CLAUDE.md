@@ -119,6 +119,8 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
 - YouTube quota resets 08:00 UTC: on `quotaExceeded`, list the job under "AFTER YOUTUBE QUOTA RESET" at the top of STATUS.md NEXT and do it
   first after the reset. Do YouTube API work in one batch; never run the same update twice. On `invalid_grant`: tell the owner the token needs renewing (guide Part 10.4).
 - Rendered MP4s and files > 25 MB are not committed (say where to re-download or how to rebuild).
+- **Pre-upload policy check (owner 21 Dec):** run `/preupload` (pre-upload-checklist.md, YT-Channel-Saver, MIT) on every new video before upload;
+  write PASS/FAIL per section in qa.md; any FAIL blocks the upload. Last audit: research/2026-12-21_youtube_compliance_check.md.
 - Every episode ends with: approved animatic, Kaggle render log, `final/` MP4, thumbnail, `upload_meta.json`, `credits.md`, `sources.md`, `qa.md`,
   registers updated, and a short message to the owner (what was made, what to check, when it is scheduled).
 - Paused/stopped: teaser Community posts (owner 26 Nov), Facebook, TikTok/Metricool (owner 13 Nov) — details in docs/rules_history.md.
