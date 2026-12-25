@@ -190,9 +190,10 @@ Current plan + quality standard: `docs/audit/2026-12-07_growth_audit.md` (Part 6
 - Models: normal model for scripts, research, voice, animatics, compose and QA; Sonnet for routine chores.
 - **Usage rules (owner 21 Dec, binding, never cut quality):** (1) max 2 production sessions at once across all 5 channels; TrueWhys production
   block 06:00–11:00 UTC (shared with Talent Source); outside it only background renders, scheduled uploads, one daily check. (2) one fresh session
-  per video, archive once scheduled; restart any session (manager too) with a handover past ~150k tokens. (3) quality gate on script + rough
+  per video, archive once scheduled; restart size: next line. (3) quality gate on script + rough
   animatic before full render. (4) read little (grep, line ranges); frames only as one contact sheet, max twice per video. (5) background
   renders, one wait, no polling; re-render only what changed. (6) Sonnet for routine chores. (7) max one scheduled wake-up a day.
+- **Session size (owner, 25 Dec 2026).** `python3 tools/usage.py` shows it; a new session already starts near 110,000 tokens. **Manager: at about 200,000 in total, start a fresh manager session** at the next calm moment. Video session: hand over after growing by 150,000. Order: update `STATUS.md`, commit, push, start the fresh session, move the scheduled tasks to it, archive the old one. Best moment: before a pause of more than 1 hour (after it the whole chat is paid again). Never in the middle of a quality check or an upload. Never save on facts, script, quality gates or looking at the pictures. Switched off on purpose in `.claude/settings.json`, do not report as missing: Adobe, Descript, HyperFrames, Metricool, OpusClip, Faceless, Video2Prompt, and the plugins Small Business, Social Media Skills, vidIQ (its connector stays), Meshy, Headroom, Omniout, Frontend Design.
 - **Sessions (owner 17 Dec):** the production manager archives every TrueWhys session as soon as its job is done (archive_session), wakes
   pending episode sessions one at a time (saves usage), and when all pending episodes are done it stops and waits until the owner says resume.
 
